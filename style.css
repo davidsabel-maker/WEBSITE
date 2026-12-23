@@ -1164,19 +1164,22 @@ footer {
   gap: 1.25rem !important;
 }
 .praise-card {
-  padding: 1.15rem 1.35rem !important;
-  gap: 0.85rem !important;
+  padding: 0.9rem 1.25rem 0.85rem !important;
+  gap: 0.45rem !important;
   justify-content: space-between !important;
   text-align: left !important;
 }
 .praise-card p {
   margin: 0 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.48 !important;
   text-align: left !important;
 }
 .praise-card footer {
   text-align: left !important;
   align-items: flex-start !important;
-  margin-top: 0.25rem !important;
+  margin-top: 0 !important;
+  gap: 0.1rem !important;
 }
 
 /* Travel Photos Page Layout with Country Sidebar */
