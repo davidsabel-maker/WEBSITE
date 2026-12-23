@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1722"/>
+      <stop offset="100%" stop-color="#1a2433"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7faec2"/>
+      <stop offset="100%" stop-color="#4d7b91"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8b98a"/>
+      <stop offset="100%" stop-color="#b87c64"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
+  <path d="M4 11h17c11.8 0 18.2 7 18.2 21S32.8 53 21 53H4v-8.5h16.2c6.4 0 9.8-4.2 9.8-12.5s-3.4-12.5-9.8-12.5H12.5v11.5H4V11z" fill="url(#ocean)"/>
+  <path d="M3 42c6-1.8 10-10.5 17-10.5 3.8 0 6 1.8 7 4.4-2.3-1-4.6-.4-5.9 1.4-1.4 2.1-.5 5.1 2.2 5.9 4.5 1.4 9.5-2.3 13.8-9.2l3.4 4.3C34.5 47.8 26.8 52 18.5 50.8 11.8 49.8 7.5 45.8 3 42z" fill="#6b9db0"/>
+  <path d="M42.5 11h7.6L61.5 53h-8.8l-2.2-8.8H40.2L38 53h-8.4L42.5 11zm5.8 24.5-3.1-12.8-3.2 12.8h6.3z" fill="url(#sunset)"/>
+</svg>
