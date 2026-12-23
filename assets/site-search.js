@@ -192,6 +192,139 @@
       window.openSiteSearch();
     } else if (e.key === 'Escape') {
       closePanel();
+      var navList = document.querySelector('.nav-links');
+      if (navList) navList.classList.remove('open');
     }
   });
+
+  // =========================================================================
+  // MOBILE NAVIGATION, ACCORDION FOLDERS & STORY/CATEGORY SWIPERS (<= 920px)
+  // =========================================================================
+  function initMobileUX() {
+    var nav = document.querySelector('header nav');
+    var navLinks = document.querySelector('.nav-links');
+    if (nav && navLinks) {
+      // 1. Add always-visible top-right Search button in the mobile header bar
+      if (!nav.querySelector('.mobile-search-trigger')) {
+        var mSearch = document.createElement('button');
+        mSearch.type = 'button';
+        mSearch.className = 'mobile-search-trigger';
+        mSearch.setAttribute('aria-label', 'Search site');
+        mSearch.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>';
+        mSearch.addEventListener('click', function (e) {
+          e.stopPropagation();
+          navLinks.classList.remove('open');
+          window.openSiteSearch();
+        });
+        nav.appendChild(mSearch);
+      }
+
+      // 2. Tap-to-expand accordion dropdowns on mobile (<= 920px)
+      var dropdowns = navLinks.querySelectorAll('.dropdown');
+      for (var i = 0; i < dropdowns.length; i++) {
+        (function (li) {
+          var trigger = li.querySelector(':scope > a');
+          if (!trigger) return;
+          trigger.addEventListener('click', function (e) {
+            if (window.innerWidth > 920) return;
+            e.preventDefault();
+            var isOpen = li.classList.contains('mobile-open');
+            for (var j = 0; j < dropdowns.length; j++) {
+              dropdowns[j].classList.remove('mobile-open');
+            }
+            if (!isOpen) li.classList.add('mobile-open');
+          });
+        })(dropdowns[i]);
+      }
+
+      // 3. Close mobile menu when tapping outside header
+      document.addEventListener('click', function (e) {
+        if (window.innerWidth > 920) return;
+        if (!navLinks.classList.contains('open')) return;
+        if (!nav.contains(e.target)) {
+          navLinks.classList.remove('open');
+        }
+      });
+    }
+
+    // 4. Mobile Story Switcher + Prev/Next buttons on every story page
+    var articleWrap = document.querySelector('.article-wrap');
+    var sidebar = document.querySelector('.story-sidebar');
+    if (articleWrap && sidebar) {
+      var sideHeading = sidebar.querySelector('h3');
+      var sideLinks = sidebar.querySelectorAll('.sidebar-list a');
+      if (sideLinks.length > 1) {
+        var catName = sideHeading ? sideHeading.textContent.trim() : 'This Section';
+        var activeIdx = -1;
+        var listHtml = '';
+        for (var k = 0; k < sideLinks.length; k++) {
+          var a = sideLinks[k];
+          var isAct = a.classList.contains('active');
+          if (isAct) activeIdx = k;
+          listHtml += '<li><a href="' + escapeHtml(a.getAttribute('href')) + '"' + (isAct ? ' class="active"' : '') + '>' + escapeHtml(a.textContent.trim()) + '</a></li>';
+        }
+        // Top expandable switcher right below breadcrumb
+        var crumb = articleWrap.querySelector('.breadcrumb');
+        if (crumb && !articleWrap.querySelector('.mobile-story-switcher')) {
+          var det = document.createElement('details');
+          det.className = 'mobile-story-switcher';
+          det.innerHTML =
+            '<summary>More in ' + escapeHtml(catName) + ' (' + sideLinks.length + ' stories)</summary>' +
+            '<ul class="mobile-story-switcher-list">' + listHtml + '</ul>';
+          crumb.insertAdjacentElement('afterend', det);
+        }
+        // Bottom Previous / Next story navigation
+        if (!articleWrap.querySelector('.mobile-story-prevnext')) {
+          var pn = document.createElement('nav');
+          pn.className = 'mobile-story-prevnext';
+          pn.setAttribute('aria-label', 'Adjacent stories');
+          var prevA = activeIdx > 0 ? sideLinks[activeIdx - 1] : null;
+          var nextA = (activeIdx >= 0 && activeIdx < sideLinks.length - 1) ? sideLinks[activeIdx + 1] : null;
+          pn.innerHTML =
+            (prevA
+              ? '<a href="' + escapeHtml(prevA.getAttribute('href')) + '"><span class="pn-label">&larr; Previous</span><span class="pn-title">' + escapeHtml(prevA.textContent.trim()) + '</span></a>'
+              : '<div></div>') +
+            (nextA
+              ? '<a class="next-link" href="' + escapeHtml(nextA.getAttribute('href')) + '"><span class="pn-label">Next &rarr;</span><span class="pn-title">' + escapeHtml(nextA.textContent.trim()) + '</span></a>'
+              : '<div></div>');
+          articleWrap.appendChild(pn);
+        }
+      }
+    }
+
+    // 5. Horizontal swipeable Category Pills bar on every category-*.html page
+    var pathFile = location.pathname.split('/').pop() || '';
+    if (pathFile.indexOf('category-') === 0) {
+      var catMenuLinks = document.querySelectorAll('.journalism-dropdown a');
+      var mainEl = document.querySelector('main.container');
+      if (catMenuLinks.length && mainEl && !mainEl.querySelector('.mobile-cat-strip')) {
+        var strip = document.createElement('div');
+        strip.className = 'mobile-cat-strip';
+        strip.setAttribute('aria-label', 'Journalism categories');
+        var stripHtml = '';
+        for (var m = 0; m < catMenuLinks.length; m++) {
+          var href = catMenuLinks[m].getAttribute('href') || '';
+          var label = catMenuLinks[m].textContent.trim();
+          var act = href === pathFile ? ' active' : '';
+          stripHtml += '<a class="mobile-cat-pill' + act + '" href="' + escapeHtml(href) + '">' + escapeHtml(label) + '</a>';
+        }
+        strip.innerHTML = stripHtml;
+        var hero = mainEl.querySelector('.category-hero-banner');
+        if (hero) hero.insertAdjacentElement('afterend', strip);
+        else mainEl.insertAdjacentElement('afterbegin', strip);
+        var activePill = strip.querySelector('.mobile-cat-pill.active');
+        if (activePill && activePill.scrollIntoView) {
+          setTimeout(function () {
+            activePill.scrollIntoView({ behavior: 'instant', inline: 'center', block: 'nearest' });
+          }, 50);
+        }
+      }
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initMobileUX);
+  } else {
+    initMobileUX();
+  }
 })();
