@@ -328,12 +328,12 @@
     initMobileUX();
   }
 
-  // Make entire story cards clickable (homepage + all journalism category pages)
+  // Make entire story & category cards clickable across homepage and all journalism pages
   document.addEventListener('click', function (e) {
     if (e.target.closest('a, button, input, select, textarea, label')) return;
-    var card = e.target.closest('.card.story-card-bg');
+    var card = e.target.closest('.card');
     if (!card) return;
-    var link = card.querySelector('h3 a[href], a.watch-inline[href], a[href]');
+    var link = card.querySelector('h3 a[href], h2 a[href], a.watch-inline[href], a[href]');
     if (!link) return;
     if (e.metaKey || e.ctrlKey) window.open(link.href, '_blank', 'noopener');
     else window.location.href = link.href;

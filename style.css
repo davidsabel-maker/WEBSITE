@@ -1393,17 +1393,16 @@ footer {
 .doc-masthead {
   background: transparent;
   border: none;
-  border-bottom: 3px solid var(--accent);
   border-radius: 0;
-  padding: 0.5rem 0 1.25rem;
+  padding: 0.25rem 0 0.9rem;
   text-align: center;
   box-shadow: none;
 }
 .doc-logo-wrap { max-width: 780px; margin: 0 auto; }
 .doc-logo-img { display: block; width: 100%; height: auto; border-radius: 4px; border: none; }
 .doc-contact-row {
-  display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
-  gap: 0.35rem 0.9rem; margin-top: 1rem; font-size: 0.98rem; font-weight: 500; letter-spacing: 0.02em;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  gap: 0.18rem; margin-top: 0.65rem; font-size: 0.98rem; font-weight: 500; letter-spacing: 0.02em;
 }
 .doc-contact-link { color: #f3f4f6; text-decoration: none; transition: color 0.15s ease; }
 .doc-contact-link:hover { color: var(--accent-hover); }
@@ -1448,7 +1447,9 @@ footer {
   body { background: #fff !important; color: #1e293b !important; font-size: 8.75pt; line-height: 1.44; }
   .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
   .doc-shell { max-width: 100% !important; }
-  .doc-masthead { background: transparent !important; border: none !important; border-bottom: 2.5pt solid #38bdf8 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 0 0.12in !important; margin-bottom: 0.17in !important; }
+  .doc-masthead { background: transparent !important; border: none !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 0 0.08in !important; margin-bottom: 0.14in !important; }
+  .doc-contact-row { flex-direction: column !important; align-items: center !important; gap: 0.03in !important; margin-top: 0.07in !important; }
+  .doc-contact-link { color: #0f172a !important; font-size: 9.2pt !important; font-weight: 600 !important; }
   .doc-section-header { border-bottom: 1.25pt solid #0f172a !important; }
   .doc-section-header h2 { color: #0f172a !important; font-size: 12pt !important; }
   .doc-entry { border-left: none !important; padding-left: 0 !important; break-inside: avoid; }
@@ -2311,13 +2312,19 @@ html, body {
 }
 
 /* =========================================================================
-   FULL-CARD CLICKABILITY, BOOK REVIEW COVERS & UNIFORM LEAD STORY IMAGES
+   FULL-CARD CLICKABILITY, BOOK REVIEW COVERS & SMART LEAD STORY IMAGES
    ========================================================================= */
-.card.story-card-bg {
+.card.story-card-bg,
+.card.cat-card-bg,
+#story-grid .card,
+.grid .card {
   cursor: pointer;
   transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
-.card.story-card-bg:hover {
+.card.story-card-bg:hover,
+.card.cat-card-bg:hover,
+#story-grid .card:hover,
+.grid .card:hover {
   transform: translateY(-2px);
   border-color: rgba(56, 189, 248, 0.55);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
@@ -2342,16 +2349,13 @@ html, body {
   }
 }
 
-/* Larger, uniform lead photos at the top of story pages (matching Norfolk inmate story) */
+/* High-res horizontal lead photos: uniform full-width 16:10 (4:3 on mobile), matching Norfolk inmate story */
 .article-body .story-figure {
   width: 100%;
-  margin: 0 0 1.65rem;
+  margin: 0 0 1.45rem;
 }
-.article-body .story-lead-img,
-.article-body .story-figure img.story-lead-img,
-.article-body > img:not(.book-review-cover):first-child,
-.article-body > p:first-child > img:not(.book-review-cover):only-child,
-.article-body > a:first-child > img:not(.book-review-cover):only-child {
+.article-body .story-lead-img:not(.story-lead-floated),
+.article-body .story-lead-landscape {
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
@@ -2361,17 +2365,83 @@ html, body {
   object-position: center 22%;
   border-radius: 8px;
   display: block;
-  margin: 0 0 1.4rem;
+  margin: 0 0 1.35rem;
 }
-.article-body .story-figure img.story-lead-img {
+.article-body .story-figure img.story-lead-img:not(.story-lead-floated) {
   margin-bottom: 0.45rem;
 }
+
+/* Portrait or archival-thumbnail lead photos: floated cleanly with text wrap (never stretched/chopped) */
+.article-body .story-figure.story-figure-floated {
+  float: left;
+  width: 290px;
+  max-width: 45%;
+  margin: 0.25rem 1.6rem 1rem 0;
+}
+.article-body img.story-lead-floated {
+  float: left;
+  width: 290px !important;
+  max-width: 45% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  margin: 0.25rem 1.6rem 1rem 0;
+  display: block;
+}
+.article-body .story-figure.story-figure-floated img.story-lead-floated {
+  float: none;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 0.4rem 0;
+}
+
+/* Wrapped inline travel photos & "Click here for more photos" link below lead image */
+.travel-more-photos-link {
+  margin: -0.55rem 0 1.45rem !important;
+  font-size: 0.96rem !important;
+  font-weight: 600;
+  clear: both;
+}
+.travel-more-photos-link a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.story-inline-travel-right {
+  float: right;
+  width: 320px;
+  max-width: 46%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0.35rem 0 1rem 1.6rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+.story-inline-travel-left {
+  float: left;
+  width: 320px;
+  max-width: 46%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0.35rem 1.6rem 1rem 0;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+
 @media (max-width: 640px) {
-  .article-body .story-lead-img,
-  .article-body .story-figure img.story-lead-img,
-  .article-body > img:not(.book-review-cover):first-child,
-  .article-body > p:first-child > img:not(.book-review-cover):only-child {
+  .article-body .story-lead-img:not(.story-lead-floated),
+  .article-body .story-lead-landscape {
     aspect-ratio: 4 / 3;
     max-height: 360px;
+  }
+  .article-body .story-figure.story-figure-floated,
+  .article-body img.story-lead-floated,
+  .story-inline-travel-right,
+  .story-inline-travel-left {
+    float: none;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0.5rem 0 1.15rem !important;
   }
 }
