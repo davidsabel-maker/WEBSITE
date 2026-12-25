@@ -184,10 +184,10 @@ nav {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  padding: 0.72rem 1.45rem;
+  padding: 0.48rem 1.05rem;
   border: none;
-  border-radius: 8px;
-  font-size: 0.88rem;
+  border-radius: 7px;
+  font-size: 0.8rem;
   cursor: pointer;
 }
 .btn:hover { background: var(--accent-hover); color: #061018; }
@@ -1391,16 +1391,16 @@ footer {
 /* === v54: AP-Style Editorial CV & Resume Design (Centered Logo, Unboxed Education, No Hairlines/Vertical Lines, Uniform Print Margins) === */
 .doc-shell { max-width: 920px; margin: 0 auto; }
 .doc-masthead {
-  background: linear-gradient(180deg, #06080c 0%, #0b111c 100%);
-  border: 1px solid var(--border);
+  background: transparent;
+  border: none;
   border-bottom: 3px solid var(--accent);
-  border-radius: 14px;
-  padding: 2rem 2rem 1.35rem;
+  border-radius: 0;
+  padding: 0.5rem 0 1.25rem;
   text-align: center;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: none;
 }
 .doc-logo-wrap { max-width: 780px; margin: 0 auto; }
-.doc-logo-img { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid rgba(255, 255, 255, 0.14); }
+.doc-logo-img { display: block; width: 100%; height: auto; border-radius: 4px; border: none; }
 .doc-contact-row {
   display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
   gap: 0.35rem 0.9rem; margin-top: 1rem; font-size: 0.98rem; font-weight: 500; letter-spacing: 0.02em;
@@ -1448,7 +1448,7 @@ footer {
   body { background: #fff !important; color: #1e293b !important; font-size: 8.75pt; line-height: 1.44; }
   .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
   .doc-shell { max-width: 100% !important; }
-  .doc-masthead { background: #07090d !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; border: none !important; border-bottom: 2.5pt solid #38bdf8 !important; border-radius: 3pt 3pt 0 0 !important; box-shadow: none !important; padding: 0.15in 0.19in 0.12in !important; margin-bottom: 0.17in !important; }
+  .doc-masthead { background: transparent !important; border: none !important; border-bottom: 2.5pt solid #38bdf8 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 0 0.12in !important; margin-bottom: 0.17in !important; }
   .doc-section-header { border-bottom: 1.25pt solid #0f172a !important; }
   .doc-section-header h2 { color: #0f172a !important; font-size: 12pt !important; }
   .doc-entry { border-left: none !important; padding-left: 0 !important; break-inside: avoid; }
@@ -1959,8 +1959,8 @@ footer {
 .mailing-list-form .btn {
   margin: 0;
   white-space: nowrap;
-  padding: 1rem 2rem;
-  font-size: 1.05rem;
+  padding: 0.68rem 1.4rem;
+  font-size: 0.9rem;
 }
 .ml-status {
   display: none;
@@ -2307,5 +2307,71 @@ html, body {
     right: 10px !important;
     width: auto !important;
     max-width: none !important;
+  }
+}
+
+/* =========================================================================
+   FULL-CARD CLICKABILITY, BOOK REVIEW COVERS & UNIFORM LEAD STORY IMAGES
+   ========================================================================= */
+.card.story-card-bg {
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.card.story-card-bg:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.book-review-cover {
+  float: left;
+  width: 245px;
+  max-width: 44%;
+  height: auto;
+  margin: 0.35rem 1.65rem 1rem 0;
+  border-radius: 6px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+  display: block;
+}
+@media (max-width: 600px) {
+  .book-review-cover {
+    float: none;
+    width: 190px;
+    max-width: 72%;
+    margin: 0.5rem auto 1.15rem;
+  }
+}
+
+/* Larger, uniform lead photos at the top of story pages (matching Norfolk inmate story) */
+.article-body .story-figure {
+  width: 100%;
+  margin: 0 0 1.65rem;
+}
+.article-body .story-lead-img,
+.article-body .story-figure img.story-lead-img,
+.article-body > img:not(.book-review-cover):first-child,
+.article-body > p:first-child > img:not(.book-review-cover):only-child,
+.article-body > a:first-child > img:not(.book-review-cover):only-child {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 540px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: 8px;
+  display: block;
+  margin: 0 0 1.4rem;
+}
+.article-body .story-figure img.story-lead-img {
+  margin-bottom: 0.45rem;
+}
+@media (max-width: 640px) {
+  .article-body .story-lead-img,
+  .article-body .story-figure img.story-lead-img,
+  .article-body > img:not(.book-review-cover):first-child,
+  .article-body > p:first-child > img:not(.book-review-cover):only-child {
+    aspect-ratio: 4 / 3;
+    max-height: 360px;
   }
 }
