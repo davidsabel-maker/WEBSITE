@@ -2330,31 +2330,32 @@ html, body {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
-.book-review-cover {
-  float: left;
-  width: 245px;
-  max-width: 44%;
-  height: auto;
-  margin: 0.35rem 1.65rem 1rem 0;
+.article-body img.book-review-cover {
+  float: left !important;
+  width: 245px !important;
+  max-width: 44% !important;
+  height: auto !important;
+  margin: 0.35rem 1.85rem 1.2rem 0 !important;
   border-radius: 6px;
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
-  display: block;
+  display: block !important;
 }
 @media (max-width: 600px) {
-  .book-review-cover {
-    float: none;
-    width: 190px;
-    max-width: 72%;
-    margin: 0.5rem auto 1.15rem;
+  .article-body img.book-review-cover {
+    float: none !important;
+    width: 195px !important;
+    max-width: 72% !important;
+    margin: 0.5rem auto 1.25rem !important;
   }
 }
 
-/* High-res horizontal lead photos: uniform full-width 16:10 (4:3 on mobile), matching Norfolk inmate story */
+/* High-res & standard horizontal lead photos: uniform full-width 16:10 (4:3 on mobile) */
 .article-body .story-figure {
   width: 100%;
-  margin: 0 0 1.45rem;
+  margin: 0 0 1.5rem;
+  clear: both;
 }
-.article-body .story-lead-img:not(.story-lead-floated),
+.article-body .story-lead-img,
 .article-body .story-lead-landscape {
   width: 100% !important;
   max-width: 100% !important;
@@ -2364,84 +2365,114 @@ html, body {
   object-fit: cover;
   object-position: center 22%;
   border-radius: 8px;
-  display: block;
-  margin: 0 0 1.35rem;
+  display: block !important;
+  float: none !important;
+  margin: 0 0 1.35rem 0 !important;
 }
-.article-body .story-figure img.story-lead-img:not(.story-lead-floated) {
-  margin-bottom: 0.45rem;
+.article-body .story-figure img.story-lead-img,
+.article-body .story-figure img.story-lead-landscape {
+  margin: 0 0 0.45rem 0 !important;
 }
 
-/* Portrait or archival-thumbnail lead photos: floated cleanly with text wrap (never stretched/chopped) */
-.article-body .story-figure.story-figure-floated {
-  float: left;
-  width: 290px;
-  max-width: 45%;
-  margin: 0.25rem 1.6rem 1rem 0;
-}
-.article-body img.story-lead-floated {
-  float: left;
-  width: 290px !important;
+/* Seamless text wrapping around ALL floated figures & bio photos (zero collapsed containers, zero zero-margin bleed) */
+.article-body figure.story-float-right {
+  float: right !important;
+  width: 340px;
   max-width: 45% !important;
+  margin: 0.35rem 0 1.3rem 1.9rem !important;
+  overflow: hidden;
+}
+.article-body figure.story-float-right.story-frontpage {
+  width: 270px;
+  max-width: 42% !important;
+}
+.article-body figure.story-float-left {
+  float: left !important;
+  width: 300px;
+  max-width: 44% !important;
+  margin: 0.35rem 1.9rem 1.3rem 0 !important;
+  overflow: hidden;
+}
+.article-body .bio-photo-left {
+  float: left !important;
+  width: 320px;
+  max-width: 46% !important;
+  margin: 0.25rem 2rem 1.3rem 0 !important;
+  overflow: hidden;
+}
+.article-body .bio-photo-right {
+  float: right !important;
+  width: 340px;
+  max-width: 46% !important;
+  margin: 0.25rem 0 1.3rem 2rem !important;
+  overflow: hidden;
+}
+/* Prevent inner <img> inside any floated wrapper from ever floating or collapsing parent height */
+.article-body figure.story-float-right img,
+.article-body figure.story-float-left img,
+.article-body .bio-photo-left img,
+.article-body .bio-photo-right img,
+.article-body img.story-floated-inner {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
   height: auto !important;
   aspect-ratio: auto !important;
   object-fit: contain !important;
-  border-radius: 8px;
-  margin: 0.25rem 1.6rem 1rem 0;
-  display: block;
-}
-.article-body .story-figure.story-figure-floated img.story-lead-floated {
-  float: none;
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 0 0.4rem 0;
+  margin: 0 !important;
+  display: block !important;
 }
 
 /* Wrapped inline travel photos & "Click here for more photos" link below lead image */
-.travel-more-photos-link {
-  margin: -0.55rem 0 1.45rem !important;
+.article-body .travel-more-photos-link {
+  margin: -0.5rem 0 1.45rem 0 !important;
   font-size: 0.96rem !important;
   font-weight: 600;
-  clear: both;
 }
-.travel-more-photos-link a {
+.article-body .travel-more-photos-link a {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.story-inline-travel-right {
-  float: right;
-  width: 320px;
-  max-width: 46%;
+.article-body img.story-inline-travel-right {
+  float: right !important;
+  width: 330px !important;
+  max-width: 46% !important;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 8px;
-  margin: 0.35rem 0 1rem 1.6rem;
+  margin: 0.4rem 0 1.25rem 1.9rem !important;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  display: block !important;
 }
-.story-inline-travel-left {
-  float: left;
-  width: 320px;
-  max-width: 46%;
+.article-body img.story-inline-travel-left {
+  float: left !important;
+  width: 330px !important;
+  max-width: 46% !important;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 8px;
-  margin: 0.35rem 1.6rem 1rem 0;
+  margin: 0.4rem 1.9rem 1.25rem 0 !important;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  display: block !important;
 }
 
-@media (max-width: 640px) {
-  .article-body .story-lead-img:not(.story-lead-floated),
+@media (max-width: 680px) {
+  .article-body .story-lead-img,
   .article-body .story-lead-landscape {
     aspect-ratio: 4 / 3;
     max-height: 360px;
   }
-  .article-body .story-figure.story-figure-floated,
-  .article-body img.story-lead-floated,
-  .story-inline-travel-right,
-  .story-inline-travel-left {
-    float: none;
+  .article-body figure.story-float-right,
+  .article-body figure.story-float-right.story-frontpage,
+  .article-body figure.story-float-left,
+  .article-body .bio-photo-left,
+  .article-body .bio-photo-right,
+  .article-body img.story-inline-travel-right,
+  .article-body img.story-inline-travel-left {
+    float: none !important;
     width: 100% !important;
     max-width: 100% !important;
-    margin: 0.5rem 0 1.15rem !important;
+    margin: 0.65rem 0 1.25rem 0 !important;
   }
 }
