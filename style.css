@@ -1916,9 +1916,8 @@ footer {
 
 /* Mailing List Signup Strip */
 .mailing-list-box {
-  margin: 2.25rem auto 0;
-  max-width: 760px;
-  padding: 1.25rem 1.65rem;
+  margin-top: 2rem;
+  padding: 0.95rem 1.5rem;
   background: linear-gradient(145deg, rgba(19, 21, 27, 0.96), rgba(14, 24, 38, 0.92));
   border: 1px solid rgba(56, 189, 248, 0.28);
   border-radius: 12px;
