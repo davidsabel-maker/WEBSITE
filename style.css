@@ -2483,3 +2483,17 @@ html, body {
 
 /* Uniform non-italicized story sidebars */
 .story-sidebar, .story-sidebar * { font-style: normal; }
+
+/* Single-row compact social icons on mobile */
+@media (max-width: 600px) {
+  footer { padding: 1.5rem 0.65rem 2rem !important; }
+  .social-icons {
+    flex-wrap: nowrap !important;
+    gap: 0.35rem !important;
+    justify-content: center;
+  }
+  .social-icons a { width: 32px; height: 32px; flex-shrink: 0; }
+  .social-icons a svg { width: 16px; height: 16px; }
+  .social-icons a.home-pill { padding: 0 0.55rem; font-size: 0.68rem; gap: 0.25rem; }
+  .social-icons a.imdb-badge { padding: 0 0.48rem; font-size: 0.66rem; }
+}
