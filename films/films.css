@@ -269,8 +269,8 @@
   justify-content: center;
   align-items: center;
   overflow-x: auto;
-  gap: 1.65rem;
-  padding: 0.62rem 0.4rem;
+  gap: 1.85rem;
+  padding: 0.68rem 0.4rem;
   margin: 0 0 1.35rem;
   background: rgba(8, 13, 22, 0.94);
   backdrop-filter: blur(10px);
@@ -283,12 +283,12 @@
   align-items: center;
   white-space: nowrap;
   flex-shrink: 0;
-  padding: 0.25rem 0.05rem;
+  padding: 0.28rem 0.05rem;
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
   color: #cbd5e1;
-  font-size: 0.94rem;
+  font-size: 1.06rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -326,15 +326,15 @@
 
 /* Full-width balanced 2-column About prose */
 .film-about-body {
-  font-size: 1.03rem;
+  font-size: 1.04rem;
   line-height: 1.78;
   color: #dbe4ee;
   width: 100%;
-  max-width: 82ch;
+  max-width: none;
   text-wrap: pretty;
 }
 .film-about-body.cols-2 {
-  max-width: 82ch;
+  max-width: none;
 }
 .film-about-body p {
   margin: 0 0 1.12rem;
