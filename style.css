@@ -1280,7 +1280,11 @@ footer {
 
 
 /* Keep journalism & travel sidebar links strictly on one line */
-.sidebar-list a,
+.sidebar-list a {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
 .travel-country-list a {
   white-space: nowrap;
   overflow: hidden;
