@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In the Whale — David Abel</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="films.css">
+</head>
+<body>
+<header>
+          <nav>
+            <a href="../index.html" class="logo-link" aria-label="David Abel Home">
+              <img src="../assets/abel-banner.png" alt="David Abel" class="logo-banner">
+            </a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+            <ul class="nav-links">
+              <li class="dropdown">
+                <a href="../bio.html">BIO &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../bio.html">Biography</a></li>
+                  <li><a href="../short-bio.html">Short Bio</a></li>
+                  <li><a href="../resume.html">Resume</a></li>
+                  <li><a href="../cv.html">Full CV</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../films/index.html">FILMS &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://davidabelfilms.vhx.tv/products" target="_blank" rel="noopener">Watch Films Here</a></li>
+                  <li><a href="../films/index.html">Trailers</a></li>
+                  <li><a href="../films/in-the-whale.html">In the Whale</a></li>
+                  <li><a href="../films/inundation-district.html">Inundation District</a></li>
+                  <li><a href="../films/the-petal-pusher.html">The Petal Pusher</a></li>
+                  <li><a href="../films/entangled.html">Entangled</a></li>
+                  <li><a href="../films/lobster-war.html">Lobster War</a></li>
+                  <li><a href="../films/gladesmen.html">Gladesmen</a></li>
+                  <li><a href="../films/sacred-cod.html">Sacred Cod</a></li>
+                  <li><a href="../films/undaunted.html">Undaunted</a></li>
+                  <li><a href="https://vimeo.com/65437032" target="_blank" rel="noopener">25.7: In Twice the Steps</a></li>
+                </ul>
+              </li>
+              <li><a href="../books.html">BOOKS</a></li>
+              <li class="dropdown">
+                <a href="../journalism.html">JOURNALISM &#9662;</a>
+                <ul class="dropdown-menu journalism-dropdown">
+                  <li><a href="../journalism.html"><strong>All Categories</strong></a></li>
+                  <li><a href="../category-first-person.html">First Person</a></li>
+                  <li><a href="../category-the-environment.html">The Environment</a></li>
+                  <li><a href="../category-oceans-and-fisheries.html">Oceans &amp; Fisheries</a></li>
+                  <li><a href="../category-climate-solutions.html">Climate Solutions</a></li>
+                  <li><a href="../category-toxic-chemicals.html">Toxic Chemicals</a></li>
+                  <li><a href="../category-marathon-bombings.html">Marathon Bombings</a></li>
+                  <li><a href="../category-the-pandemic.html">The Pandemic</a></li>
+                  <li><a href="../category-prisons.html">Prisons</a></li>
+                  <li><a href="../category-city-stories.html">City Stories</a></li>
+                  <li><a href="../category-the-homeless.html">The Homeless</a></li>
+                  <li><a href="../category-poverty.html">Poverty</a></li>
+                  <li><a href="../category-academia.html">Academia</a></li>
+                  <li><a href="../category-profiles-etc.html">Profiles, Etc.</a></li>
+                  <li><a href="../category-cuba.html">Cuba</a></li>
+                  <li><a href="../category-latin-america.html">Latin America</a></li>
+                  <li><a href="../category-kosovo-war.html">Kosovo War</a></li>
+                  <li><a href="../category-military.html">Military</a></li>
+                  <li><a href="../category-travel.html">Travel</a></li>
+                  <li><a href="../category-random.html">Random</a></li>
+                  <li><a href="../category-book-reviews.html">Book Reviews</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../images.html">IMAGES &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../images.html"><strong>All Photo Albums</strong></a></li>
+                  <li><a href="../album-selected-stills.html">Selected Stills</a></li>
+<li><a href="../travel-photos.html">Travel: Near &amp; Far</a></li>
+<li><a href="../album-wildlife.html">Wildlife</a></li>
+<li><a href="../album-portraits.html">Portraits</a></li>
+<li><a href="../album-skies.html">Skies</a></li>
+<li><a href="../album-sunsets-sunrises.html">Golden Hour</a></li>
+<li><a href="../album-flowers-etc.html">Flowers, etc.</a></li>
+<li><a href="../album-landscapes.html">Landscapes</a></li>
+<li><a href="../album-family.html">Family</a></li>
+<li><a href="../album-headshots-and-other-photos.html">Headshots and other photos</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#follow">FOLLOW &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener">Facebook</a></li>
+<li><a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener">Instagram</a></li>
+<li><a href="https://twitter.com/davabel" target="_blank" rel="noopener">X (Twitter)</a></li>
+<li><a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener">Bluesky</a></li>
+<li><a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener">IMDb</a></li>
+                </ul>
+              </li>
+              <li><a href="../contact.html">CONTACT</a></li>
+              <li class="nav-search-item"><button type="button" class="nav-search-btn" onclick="openSiteSearch()" aria-label="Search site" title="Search (Cmd+K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
+            </ul>
+          </nav>
+        </header>
+  <main class="container" style="max-width:1180px;margin:0 auto;padding:0.45rem 1.5rem 1.1rem;">
+    <nav class="film-switcher" aria-label="All documentary films">
+      <a class="film-thumb-link current" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+
+    <nav class="film-jump-nav" aria-label="Jump to section">
+      <a class="film-jump-btn" href="#trailer">Trailer</a> <a class="film-jump-btn" href="#about">About</a> <a class="film-jump-btn" href="#stills">Stills</a> <a class="film-jump-btn" href="#awards">Awards</a> <a class="film-jump-btn" href="#blurbs">Blurbs</a> <a class="film-jump-btn" href="#filmmakers">Filmmakers</a> <a class="film-jump-btn" href="#screenings">Screenings</a> <a class="film-jump-btn" href="#press">Press</a>
+    </nav>
+
+    <section class="film-hero">
+      <div class="film-hero-poster">
+        <img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale title slide">
+      </div>
+      <div class="film-hero-info">
+        <h1>In the Whale</h1>
+        <p class="film-subtle-meta">2023 &middot; 81 min</p>
+        <p class="film-logline">IN THE WHALE is an award-winning feature-length film about arguably the greatest fish story ever told, though this one is true. It’s the account of a man who survived to tell the tale of being swallowed by a whale, and what happened after he escaped.</p>
+        <div class="film-cta-row">
+          <a href="#trailer" class="poster-btn poster-btn-primary">&#9654; Watch Trailer</a>
+          <a href="https://davidabelfilms.vhx.tv/products/in-the-whale" target="_blank" rel="noopener" class="poster-btn poster-btn-secondary">Watch Full Film &#8599;</a>
+          <a href="https://www.inthewhalefilm.com/" target="_blank" rel="noopener" class="poster-btn poster-btn-link">Original Film Site &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="trailer">
+      <h2>Official Trailer</h2>
+      <div class="film-trailer-box">
+        <iframe src="https://embed.vhx.tv/packages/265598?buy_btn=1&color=181717&vimeo=1" title="In the Whale official trailer" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="film-section" id="about">
+      <h2>About the Film</h2>
+      <div class="film-about-body cols-2">
+      <p>In the shark-filled waters off Cape Cod, Michael Packard has long tempted fate.</p>
+      <p>For several months a year, Packard and his longtime mate, Josiah Mayo, cast off nearly every morning around dawn and navigate through the half-light to their diving grounds off Provincetown, the idiosyncratic, isolated community where they grew up at the tip of the Cape. Packard buckles on his scuba tank and plunges into the cold waters to hunt on the seafloor.</p>
+      <p>As the region’s last-remaining commercial lobster diver, the aging father has had his share of harrowing experiences, which include close encounters with great whites, nearly drowning, and having to pull up the body of a fellow diver. He even survived a plane crash in the jungles of Costa Rica, where he ran a charter fishing business. But what happened to him on a routine dive during a clear June morning was something he never imagined possible, and many around the world refused to believe.</p>
+      <p>In an experience of biblical proportions, Packard was engulfed by a humpback whale, caught in the watery cavity of its massive mouth. After some 30 seconds of a pitch-black captivity, in which he expected to die, he was spit out, fins first, to the surface, where Mayo and another fisherman rescued him.</p>
+      <p>The publicity was similarly dizzying for the reclusive fisherman, whose survival story spread around the world in news dispatches. But what came after the limelight dimmed was even more significant for Packard.</p>
+      </div>
+    </section>
+
+    <section class="film-section" id="stills">
+      <h2>Stills</h2>
+      <div class="stills-carousel-shell">
+        <button type="button" class="carousel-btn prev" onclick="nudgeCarousel(-360)" aria-label="Scroll left">&#10094;</button>
+        <div class="stills-carousel-wrap" id="stills-carousel">
+          <div class="stills-carousel-track" id="stills-track">
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1"><img src="../assets/still-in-the-whale-01.jpg" alt="In the Whale still 1" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2"><img src="../assets/still-in-the-whale-02.jpg" alt="In the Whale still 2" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3"><img src="../assets/still-in-the-whale-03.jpg" alt="In the Whale still 3" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4"><img src="../assets/still-in-the-whale-04.jpg" alt="In the Whale still 4" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5"><img src="../assets/still-in-the-whale-05.jpg" alt="In the Whale still 5" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6"><img src="../assets/still-in-the-whale-06.jpg" alt="In the Whale still 6" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7"><img src="../assets/still-in-the-whale-07.jpg" alt="In the Whale still 7" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8"><img src="../assets/still-in-the-whale-08.jpg" alt="In the Whale still 8" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9"><img src="../assets/still-in-the-whale-09.jpg" alt="In the Whale still 9" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10"><img src="../assets/still-in-the-whale-10.jpg" alt="In the Whale still 10" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(10)" aria-label="View still 11"><img src="../assets/still-in-the-whale-11.jpg" alt="In the Whale still 11" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(11)" aria-label="View still 12"><img src="../assets/still-in-the-whale-12.jpg" alt="In the Whale still 12" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(12)" aria-label="View still 13"><img src="../assets/still-in-the-whale-13.jpg" alt="In the Whale still 13" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(13)" aria-label="View still 14"><img src="../assets/still-in-the-whale-14.jpg" alt="In the Whale still 14" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(14)" aria-label="View still 15"><img src="../assets/still-in-the-whale-15.jpg" alt="In the Whale still 15" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(15)" aria-label="View still 16"><img src="../assets/still-in-the-whale-16.jpg" alt="In the Whale still 16" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(16)" aria-label="View still 17"><img src="../assets/still-in-the-whale-17.jpg" alt="In the Whale still 17" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(17)" aria-label="View still 18"><img src="../assets/still-in-the-whale-18.jpg" alt="In the Whale still 18" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(18)" aria-label="View still 19"><img src="../assets/still-in-the-whale-19.jpg" alt="In the Whale still 19" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(19)" aria-label="View still 20"><img src="../assets/still-in-the-whale-20.jpg" alt="In the Whale still 20" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(20)" aria-label="View still 21"><img src="../assets/still-in-the-whale-21.jpg" alt="In the Whale still 21" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(21)" aria-label="View still 22"><img src="../assets/still-in-the-whale-22.jpg" alt="In the Whale still 22" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(22)" aria-label="View still 23"><img src="../assets/still-in-the-whale-23.jpg" alt="In the Whale still 23" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(23)" aria-label="View still 24"><img src="../assets/still-in-the-whale-24.jpg" alt="In the Whale still 24" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(24)" aria-label="View still 25"><img src="../assets/still-in-the-whale-25.jpg" alt="In the Whale still 25" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(25)" aria-label="View still 26"><img src="../assets/still-in-the-whale-26.jpg" alt="In the Whale still 26" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(26)" aria-label="View still 27"><img src="../assets/still-in-the-whale-27.jpg" alt="In the Whale still 27" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(27)" aria-label="View still 28"><img src="../assets/still-in-the-whale-28.jpg" alt="In the Whale still 28" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(28)" aria-label="View still 29"><img src="../assets/still-in-the-whale-29.jpg" alt="In the Whale still 29" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(29)" aria-label="View still 30"><img src="../assets/still-in-the-whale-30.jpg" alt="In the Whale still 30" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1" tabindex="-1"><img src="../assets/still-in-the-whale-01.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2" tabindex="-1"><img src="../assets/still-in-the-whale-02.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3" tabindex="-1"><img src="../assets/still-in-the-whale-03.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4" tabindex="-1"><img src="../assets/still-in-the-whale-04.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5" tabindex="-1"><img src="../assets/still-in-the-whale-05.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6" tabindex="-1"><img src="../assets/still-in-the-whale-06.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7" tabindex="-1"><img src="../assets/still-in-the-whale-07.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8" tabindex="-1"><img src="../assets/still-in-the-whale-08.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9" tabindex="-1"><img src="../assets/still-in-the-whale-09.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10" tabindex="-1"><img src="../assets/still-in-the-whale-10.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(10)" aria-label="View still 11" tabindex="-1"><img src="../assets/still-in-the-whale-11.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(11)" aria-label="View still 12" tabindex="-1"><img src="../assets/still-in-the-whale-12.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(12)" aria-label="View still 13" tabindex="-1"><img src="../assets/still-in-the-whale-13.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(13)" aria-label="View still 14" tabindex="-1"><img src="../assets/still-in-the-whale-14.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(14)" aria-label="View still 15" tabindex="-1"><img src="../assets/still-in-the-whale-15.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(15)" aria-label="View still 16" tabindex="-1"><img src="../assets/still-in-the-whale-16.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(16)" aria-label="View still 17" tabindex="-1"><img src="../assets/still-in-the-whale-17.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(17)" aria-label="View still 18" tabindex="-1"><img src="../assets/still-in-the-whale-18.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(18)" aria-label="View still 19" tabindex="-1"><img src="../assets/still-in-the-whale-19.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(19)" aria-label="View still 20" tabindex="-1"><img src="../assets/still-in-the-whale-20.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(20)" aria-label="View still 21" tabindex="-1"><img src="../assets/still-in-the-whale-21.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(21)" aria-label="View still 22" tabindex="-1"><img src="../assets/still-in-the-whale-22.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(22)" aria-label="View still 23" tabindex="-1"><img src="../assets/still-in-the-whale-23.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(23)" aria-label="View still 24" tabindex="-1"><img src="../assets/still-in-the-whale-24.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(24)" aria-label="View still 25" tabindex="-1"><img src="../assets/still-in-the-whale-25.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(25)" aria-label="View still 26" tabindex="-1"><img src="../assets/still-in-the-whale-26.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(26)" aria-label="View still 27" tabindex="-1"><img src="../assets/still-in-the-whale-27.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(27)" aria-label="View still 28" tabindex="-1"><img src="../assets/still-in-the-whale-28.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(28)" aria-label="View still 29" tabindex="-1"><img src="../assets/still-in-the-whale-29.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(29)" aria-label="View still 30" tabindex="-1"><img src="../assets/still-in-the-whale-30.jpg" alt="" loading="lazy"></button>
+          </div>
+        </div>
+        <button type="button" class="carousel-btn next" onclick="nudgeCarousel(360)" aria-label="Scroll right">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="film-section" id="awards">
+      <h2>Awards &amp; Honors</h2>
+      <p class="awards-prose">The 81-minute film premiered in the fall of 2023 at the New Hampshire Film Festival, where it won the <a href="https://nhfilmfestival.com/2023-new-hampshire-film-festival-announces-awards/" target="_blank" rel="noopener" style="color:#7dd3fc;text-decoration:underline;">Audience Choice Award</a>. It also won Best Feature Film at the Green Film Festival in San Francisco, Best New England Film at the Mystic Film Festival, and the Director’s Vision Award at the Blue Water Film Festival.</p>
+    </section>
+
+    <section class="film-section" id="blurbs">
+      <h2>Critical Praise</h2>
+      <div class="blurbs-grid">
+      <div class="blurb-card">
+        <blockquote>“The film is a frontrunner for best of the year, period... Astonishing with emotional impact.”</blockquote>
+        <cite>— Moviegoing</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“A must-see film...spectacular.”</blockquote>
+        <cite>— Montauk Sun</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“In the Whale is a truly unforgettable feature film... It’s a captivating and astonishing true story of survival, resilience, and the power of nature that left us contemplating the unbelievable.”</blockquote>
+        <cite>— Key Biscayne Film Festival</cite>
+      </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0.9rem;margin-top:1.35rem;">
+        <img src="../assets/itw-review-01.gif" alt="In the Whale review 1" onclick="openLbDirect('../assets/itw-review-01.gif')" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid rgba(148,163,184,0.28);cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,0.4);">
+        <img src="../assets/itw-rev-02.jpg" alt="In the Whale review 2" onclick="openLbDirect('../assets/itw-rev-02.jpg')" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid rgba(148,163,184,0.28);cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,0.4);">
+        <img src="../assets/itw-rev-03.jpg" alt="In the Whale review 3" onclick="openLbDirect('../assets/itw-rev-03.jpg')" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid rgba(148,163,184,0.28);cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,0.4);">
+        <img src="../assets/itw-rev-04.jpg" alt="In the Whale review 4" onclick="openLbDirect('../assets/itw-rev-04.jpg')" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid rgba(148,163,184,0.28);cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,0.4);">
+      </div>
+    </section>
+
+    <section class="film-section" id="filmmakers">
+      <h2>The Filmmakers</h2>
+      <div class="filmmaker-grid">
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="../bio.html"><img class="filmmaker-avatar" src="../assets/headshot-beach-color.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="David Abel" loading="lazy"><h3>David Abel</h3></a>
+        <p>Award-winning reporter and documentary filmmaker who covers climate change and environmental issues for The Boston Globe. He is a professor of the practice in journalism at Boston University and directs creative works at BU’s Center for Media Innovation & Social Impact. Abel was the film’s producer, director, writer, and cinematographer.</p>
+        <a class="filmmaker-link" href="../bio.html">David Abel Bio &#8599;</a>
+      </div>
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener"><img class="filmmaker-avatar" src="../assets/fm-lw-01.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="Andy Laub" loading="lazy"><h3>Andy Laub</h3></a>
+        <p>Founder and director of Andy Laub Films, who has hiked more than 7,000 miles in search of compelling stories. From nature films to cultural documentaries, he works as a writer, cinematographer, editor, visual effects artist, and composer. Laub was the film’s producer, editor, and composer.</p>
+        <a class="filmmaker-link" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener">andylaubfilms.com &#8599;</a>
+      </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="screenings">
+      <h2>Screenings</h2>
+      <div class="screenings-layout">
+        <div class="screenings-main">
+      <div class="scr-subheading upcoming">Upcoming Screenings</div>
+      <ul class="screenings-list is-upcoming">
+        <li data-screening-date="2027-01-10"><span class="scr-date">1/10/27</span><a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/programs/" target="_blank" rel="noopener">The New Bedford Whaling Museum</a> at 2 p.m. in New Bedford, Mass. Director David Abel will do a Q&A afterward. More details soon <a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/programs/" target="_blank" rel="noopener">here</a>.</li>
+        <li data-screening-date="2027-02-06"><span class="scr-date">2/6/27</span><a target="_blank" rel="noopener" href="https://falmouthpubliclibrary.assabetinteractive.com/calendar/in-the-whale-documentary/" target="_blank" rel="noopener">Falmouth Public Library</a> at 2 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://falmouthpubliclibrary.assabetinteractive.com/calendar/in-the-whale-documentary/" target="_blank" rel="noopener">here</a>.</li>
+        <li data-screening-date="2027-02-21"><span class="scr-date">2/21/27</span><a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/programs/" target="_blank" rel="noopener">The New Bedford Whaling Museum</a> in New Bedford, Mass. Director David Abel will do a Q&A afterward. More details soon <a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/programs/" target="_blank" rel="noopener">here</a>.</li>
+      </ul>
+      <div class="scr-subheading">Previous Screenings</div>
+      <ul class="screenings-list">
+        <li>12/27/26: <a target="_blank" rel="noopener" href="http://google.com/url?q=https://protect.checkpoint.com/v2/r01/___https://www.whalingmuseum.org/program/in-the-whale-12-27-2026/___.YzJ1OmJvc3Rvbmdsb2JlMTpjOmc6NmJlMDQ3MDU2ZjUzOWEwODExYmI2Y2Q3NTYxYWNlNmQ6Nzo4NDU0OjllNTVkYjllNTI2MzA1NTE4YTNlZjM4YWVlNmI2MmEyMDc0MjRjYzU5Yzg5NmYwNWI3NTVmYWFmMjFiYjc3ZGI6aDpUOkY&source=gmail&ust=1793995491212000&usg=AOvVaw0DOvvDUce8S6aw8wm2gh9r" target="_blank" rel="noopener">The New Bedford Whaling Museum</a> at 3:30 p.m. in New Bedford, Mass. More details soon <a target="_blank" rel="noopener" href="http://google.com/url?q=https://protect.checkpoint.com/v2/r01/___https://www.whalingmuseum.org/program/in-the-whale-12-27-2026/___.YzJ1OmJvc3Rvbmdsb2JlMTpjOmc6NmJlMDQ3MDU2ZjUzOWEwODExYmI2Y2Q3NTYxYWNlNmQ6Nzo4NDU0OjllNTVkYjllNTI2MzA1NTE4YTNlZjM4YWVlNmI2MmEyMDc0MjRjYzU5Yzg5NmYwNWI3NTVmYWFmMjFiYjc3ZGI6aDpUOkY&source=gmail&ust=1793995491212000&usg=AOvVaw0DOvvDUce8S6aw8wm2gh9r" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">12/2/26</span><a target="_blank" rel="noopener" href="https://www.thewaldotheatre.org/film" target="_blank" rel="noopener">Waldo Theatre</a> at 6:30 p.m. in Waldoboro, Maine. Tickets available <a target="_blank" rel="noopener" href="https://www.onthestage.tickets/the-waldo-theatre/widget?widgetStyle=tile&forwardEventId=6abfe5702557c02072e56b5a&forwardProductionId=6abd429c51ee696532237eab&newTab=true&campaign=dhY4oFt#/select-tickets" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/15/26</span><a target="_blank" rel="noopener" href="https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=651580~d9433c7f-6460-4bb3-8c24-1659bd316930&" target="_blank" rel="noopener">Park Theatre</a> at 2 p.m. in Jaffrey, N.H. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=651580~d9433c7f-6460-4bb3-8c24-1659bd316930&" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/14/26</span><a target="_blank" rel="noopener" href="https://hulllifesavingmuseum.org/special-events-calendar/" target="_blank" rel="noopener">Hull Lifesaving Museum</a> at 2 p.m. in Hull, Mass. Director David Abel will be there for a Q&A. More details soon <a target="_blank" rel="noopener" href="https://hulllifesavingmuseum.org/special-events-calendar/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/13/26</span><a target="_blank" rel="noopener" href="https://ccmnh.org/events?year=2026&month=11" target="_blank" rel="noopener">Cape Cod Museum of Natural History</a> at 6 p.m. in Brewster, Mass. Director David Abel will be there for a Q&A. More details <a target="_blank" rel="noopener" href="https://ccmnh.org/events/in-the-whale-55503" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/13/26</span><a target="_blank" rel="noopener" href="https://cotuitlibrary.libcal.com/event/17543551" target="_blank" rel="noopener">Cotuit Library</a> at 2 p.m. in Cotuit, Mass. Director David Abel will be there for a Q&A. More details soon <a target="_blank" rel="noopener" href="https://cotuitlibrary.libcal.com/event/17543551" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">10/14/26</span><a target="_blank" rel="noopener" href="https://www.scituatetheater.com/?pgid=m2ys8os7-80a69bb9-3125-4df2-be58-ac3ed2a17014" target="_blank" rel="noopener">The Reel Harbor Theater</a> at 7 p.m. in Scituate, Mass. Director David Abel will be there for a Q&A. The screening will be preceded by the showing of his latest film, a short, called “ <a target="_blank" rel="noopener" href="http://www.petalpusherfilm.com" target="_blank" rel="noopener">The Petal Pusher</a>.” More details and tickets available <a target="_blank" rel="noopener" href="https://www.scituatetheater.com/?pgid=m2ys8os7-80a69bb9-3125-4df2-be58-ac3ed2a17014" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">10/10/26</span><a target="_blank" rel="noopener" href="https://acupl.org/" target="_blank" rel="noopener">Acushnet Public Library</a> at 12 p.m. in Acushnet, Mass. Director David Abel will do a Q&A afterward. More details <a target="_blank" rel="noopener" href="https://acupl.org/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">09/19/26</span><a target="_blank" rel="noopener" href="https://janepickens.com/shows" target="_blank" rel="noopener">Jane Pickens Film & Event Center</a> at 7:30 p.m. in Newport, R.I. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://janepickens.com/shows" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">8/1/26</span><a target="_blank" rel="noopener" href="https://soglo.eventive.org/schedule/tickets/6a67e4ad62fc33fc21d6a319" target="_blank" rel="noopener">Soglo Theatre</a> at 2 p.m. in Brunswick, Georgia. Tickets are available <a target="_blank" rel="noopener" href="https://soglo.eventive.org/schedule/tickets/6a67e4ad62fc33fc21d6a319" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/25/26</span><a target="_blank" rel="noopener" href="https://soglo.eventive.org/schedule/6a4553ba2630545c05580688" target="_blank" rel="noopener">Soglo Theatre</a> at 5 p.m. in Brunswick, Georgia. Tickets are available <a target="_blank" rel="noopener" href="https://soglo.eventive.org/schedule/6a4553ba2630545c05580688" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/5/26</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> at 7 p.m. in Dennis, Cape Cod. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/11/26</span><a target="_blank" rel="noopener" href="https://edgartownlibrary.assabetinteractive.com/calendar/in-the-whale-documentary-screening-and-q-a-with-filmmaker-david-abel/" target="_blank" rel="noopener">Edgartown Free Public Library</a> at 1 p.m. on Martha’s Vineyard. Director David Abel will be there for a Q&A. More details <a target="_blank" rel="noopener" href="https://edgartownlibrary.assabetinteractive.com/calendar/in-the-whale-documentary-screening-and-q-a-with-filmmaker-david-abel/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/7/26</span><a target="_blank" rel="noopener" href="https://www.westnewtoncinema.com/movie/behind-the-screen-in-the-whale" target="_blank" rel="noopener">West Newton Cinema</a> at 7 p.m. in Newton, Mass. Director David Abel will be there for a Q&A and in conversation with <a target="_blank" rel="noopener" href="https://www.bostonglobe.com/about/staff-list/staff/chris-vognar/" target="_blank" rel="noopener">Boston Globe culture critic Chris Vognar</a>. Tickets are available <a target="_blank" rel="noopener" href="https://www.westnewtoncinema.com/movie/behind-the-screen-in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">3/8/26</span><a target="_blank" rel="noopener" href="https://www.zeiterion.org/events/in-the-whale" target="_blank" rel="noopener">Zeiterion Performing Arts Center</a> at 2 p.m. in New Bedford, Mass. Director David Abel will be there for a Q&A. Tickets are available <a target="_blank" rel="noopener" href="https://www.zeiterion.org/events/in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li>10/6-10/9/25: <a target="_blank" rel="noopener" href="https://app.formovietickets.com/shows" target="_blank" rel="noopener">Wellfleet Cinemas</a> in Wellfleet, Mass. Screenings will be at 7:15 p.m., Monday through Wednesday. There will be a Q&A on Wednesday. Tickets available <a target="_blank" rel="noopener" href="https://app.formovietickets.com/shows" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">8/24/25</span><a target="_blank" rel="noopener" href="https://syumc.org/save-the-date-for-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">South Yarmouth United Methodist Church</a> at 4 p.m. in South Yarmouth, Cape Cod. Director David Abel will be there for a Q&A. More information <a target="_blank" rel="noopener" href="https://syumc.org/save-the-date-for-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/30/25</span><a target="_blank" rel="noopener" href="https://www.snowlibrary.org/snow-library-events/in-the-whale-screening-and-qampa" target="_blank" rel="noopener">Snow Library</a> in Orleans, Cape Cod, at 6 p.m. Director David Abel will be there for a Q&A. More information <a target="_blank" rel="noopener" href="https://www.snowlibrary.org/snow-library-events/in-the-whale-screening-and-qampa" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/24/25</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 4 p.m. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/21/25</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/28/25</span><a target="_blank" rel="noopener" href="https://app.formovietickets.com/title" target="_blank" rel="noopener">Chatham Orpheum</a> at noon in Chatham, Mass. Tickets available <a target="_blank" rel="noopener" href="https://app.formovietickets.com/title" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/30/25</span><a target="_blank" rel="noopener" href="https://app.formovietickets.com/title" target="_blank" rel="noopener">Chatham Orpheum</a> at noon in Chatham, Mass. Tickets available <a target="_blank" rel="noopener" href="https://app.formovietickets.com/title" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/14/25</span><a target="_blank" rel="noopener" href="https://trurohistoricalsociety.org/events-calendar/in-the-whale-screening-with-director-david-abel/" target="_blank" rel="noopener">Highland House Museum</a> at 6 p.m. in Truro, Mass. Director David Abel will be there for a Q&A. Tickets available <a target="_blank" rel="noopener" href="https://trurohistoricalsociety.org/events-calendar/in-the-whale-screening-with-director-david-abel/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li><span class="scr-date">5/12/25</span><a target="_blank" rel="noopener" href="https://talesofcapecod.org/2025-programs" target="_blank" rel="noopener">Tales of Cape Cod</a> at 7 p.m. in the Olde Colonial Courthouse in Barnstable Village on Cape Cod. There will be wine and cheese served. Director David Abel will be there for a Q&A. More details <a target="_blank" rel="noopener" href="https://talesofcapecod.org/2025-programs" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/4/25</span><a target="_blank" rel="noopener" href="https://steamboatlibrary.org/events/inthewhale" target="_blank" rel="noopener">Bud Werner Memorial Library</a> at 6:30 p.m. in Steamboat Springs, Colo. More information <a target="_blank" rel="noopener" href="https://steamboatlibrary.org/events/inthewhale" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/14/25</span><a target="_blank" rel="noopener" href="https://savoytheater.com/movies/in-the-whale/" target="_blank" rel="noopener">Savoy Theatre</a> at 7 p.m. in Montpelier, Vt. This is an encore screening. Director David Abel will be there for a Q&A. Tickets available <a target="_blank" rel="noopener" href="https://savoytheater.com/2025-02-14" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/30/25</span><a target="_blank" rel="noopener" href="https://kbfilmfestival.org/" target="_blank" rel="noopener">Key Biscayne Film Festival</a> in Key Biscayne, Fla. Tickets available <a target="_blank" rel="noopener" href="https://kbfilmfestival.org/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/18/25</span><a target="_blank" rel="noopener" href="https://savoytheater.com/movies/in-the-whale/" target="_blank" rel="noopener">Savoy Theatre</a> at 7 p.m. in Montpelier, Vt. Director David Abel will be there for a Q&A. Tickets available <a target="_blank" rel="noopener" href="https://savoytheater.com/movies/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/7/24</span><a target="_blank" rel="noopener" href="https://oldfilm.org/alamo-theatre/" target="_blank" rel="noopener">Alamo Theatre</a> in Bucksport, Maine. Tickets available soon <a target="_blank" rel="noopener" href="https://oldfilm.org/alamo-theatre/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/2/24</span><a target="_blank" rel="noopener" href="https://www.shirleymeetinghouse.org/meeting-house-programs/shirley-film-fest/" target="_blank" rel="noopener">Shirley Film Festival</a> at the Shirley Meeting House in Shirley, Mass. More details <a target="_blank" rel="noopener" href="https://www.shirleymeetinghouse.org/meeting-house-programs/shirley-film-fest/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">9/6-10/31/24: <a target="_blank" rel="noopener" href="https://www.wellfleetcinemas.com/cinemas/" target="_blank" rel="noopener">Wellfleet Cinemas</a> in Wellfleet, Mass. Screenings will be mainly at 7:15, and 9:20 p.m. Monday through Thursday. On Friday, Saturday, and Sunday, there will be additional screenings at 4:10 pm. Tickets available <a target="_blank" rel="noopener" href="https://75064.formovietickets.com:2235/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/24/24</span><a target="_blank" rel="noopener" href="https://sfindie.com/green-film-fest-of-san-francisco-announced/" target="_blank" rel="noopener">Green Film Festival</a> at 6 p.m. at the 4-Star Theater in San Francisco. More details <a target="_blank" rel="noopener" href="https://greenfest2024.eventive.org/films/66cf4282d2663d0026cafa73" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/17/24</span><a target="_blank" rel="noopener" href="https://www.cinema-worcester.com/about" target="_blank" rel="noopener">Cinema Worcester</a> at 7 p.m. in the Park View Room in Worcester, Mass. Director David Abel will be there for a Q&A. Tickets available <a target="_blank" rel="noopener" href="https://www.eventbrite.com/e/in-the-whale-including-qa-with-director-david-abel-tickets-1024424018817?aff=oddtdtcreator" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/29/24</span><a target="_blank" rel="noopener" href="https://www.avoncinema.com/coming-soon.php" target="_blank" rel="noopener">Avon Cinema</a> at 7 p.m. in Providence, R.I. More details <a target="_blank" rel="noopener" href="https://www.avoncinema.com/coming-soon.php" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/29/24</span><a target="_blank" rel="noopener" href="https://chesapeakefilmfestival.com/" target="_blank" rel="noopener">Chesapeake Film Festival</a> at 6:30 p.m. in the Ebenezer Theater in Easton, Md. “In the Whale” will be the festival’s closing night film. Tickets available <a target="_blank" rel="noopener" href="https://chesapeakefilmfest.ticketspice.com/chesapeake-film-festival-2024" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/28/24</span><a target="_blank" rel="noopener" href="https://www.avoncinema.com/coming-soon.php" target="_blank" rel="noopener">Avon Cinema</a> at 7 p.m. in Providence, R.I. Director David Abel will be there for a Q&A. More details <a target="_blank" rel="noopener" href="https://www.avoncinema.com/coming-soon.php" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">9/21-9/22/24: <a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/cinema/" target="_blank" rel="noopener">Water’s Edge Cinema</a> in Provincetown, Mass. The screening on Saturday, 9/21, will be at 7:30 p.m. and the screening on Sunday, 9/22, will be at 1:30 p.m. Director David Abel will be there for Q&As. Tickets available <a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/cinema_films/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/22/24</span><a target="_blank" rel="noopener" href="https://www.nbptdocufest.org/" target="_blank" rel="noopener">Newburyport Documentary Film Festival</a> at the Screening Room at 10 a.m. in Newburyport, Mass. This is a n encore screening, following the sold-out opening night screening. Tickets available at the door or in advance at the festival. Tickets available <a target="_blank" rel="noopener" href="https://www.eventbrite.com/e/in-the-whale-tickets-1024845850527?aff=oddtdtcreator" target="_blank" rel="noopener">here</a> and via info@nbptdocufest.org.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/20/24</span><a target="_blank" rel="noopener" href="https://www.nbptdocufest.org/" target="_blank" rel="noopener">Newburyport Documentary Film Festival</a> at the Firehouse Center for the Arts at 7:30 p.m. in Newburyport, Mass. “In the Whale” will be the festival’s opening night film. Tickets available <a target="_blank" rel="noopener" href="https://firehouse.org/newburyport-documentary-film-festival/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;">8/30-9/12/24: <a target="_blank" rel="noopener" href="https://plimoth.org/explore/cinema#in-the-whale" target="_blank" rel="noopener">Plimoth Cinema</a> at the Maxwell Theater in Plymouth, Mass. There will be two screenings every day during this period -- at 4:30 p.m. and 7 p.m. Tickets are available at the theater. More details <a target="_blank" rel="noopener" href="https://plimoth.org/explore/cinema#in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/2/24</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/27/24</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 4 p.m. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/26/24</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/inthewhale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/18/24</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/in-the-whale-2/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://ticketing.useast.veezi.com/purchase/6456?siteToken=3p7s5y6w34p4sc5asbxrz5hf40" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/17/24</span><a target="_blank" rel="noopener" href="https://www.milbridgetheater.org/?fbclid=IwY2xjawEmMPpleHRuA2FlbQIxMAABHUTLwVlCoYln8hb0Vo4fTxmNu5Sef0IsfBuERA3zKbJywmGUfRv3wkIkrg_aem_7434E675D3w72L9spIf0XQ" target="_blank" rel="noopener">Milbridge Theatre & Community Arts Center</a> at 6:30 p.m. in Milbridge, Maine. Tickets available <a target="_blank" rel="noopener" href="https://www.facebook.com/events/1808993066258840?active_tab=about" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/13/24</span><a target="_blank" rel="noopener" href="https://bedfordplayhouse.org/movies/in-the-whale-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">Bedford Playhouse in the Clive Davis Arts Center</a> at 7:30 p.m in Bedford, NY. Tickets available <a target="_blank" rel="noopener" href="https://bedfordplayhouse.org/movies/in-the-whale-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/4/24</span><a target="_blank" rel="noopener" href="https://capecinema.org/production/in-the-whale-2/" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/in-the-whale-2/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">8/2/24</span><a target="_blank" rel="noopener" href="https://www.wellfleetpreservationhall.org/music-1" target="_blank" rel="noopener">Wellfleet Preservation Hall</a> at 7 p.m. in Wellfleet, Mass. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.wellfleetpreservationhall.org/music-1" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/31/24</span><a target="_blank" rel="noopener" href="https://wptculturalcouncil.org/events/" target="_blank" rel="noopener">Westport Summer Film Series</a> in Westport, Mass. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.eventbrite.com/e/westport-summer-film-series-in-the-whale-tickets-927489485017?aff=ebdsoporgprofile" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/26/24</span><a target="_blank" rel="noopener" href="https://woodsholefilmfestival.org/events/inthewhale/" target="_blank" rel="noopener">Woods Hole Film Festival</a> at 7 p.m. at the Redfield Auditorium in Woods Hole, Mass. Tickets available <a target="_blank" rel="noopener" href="https://woodsholefilmfestival.org/events/inthewhale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/24/24</span><a target="_blank" rel="noopener" href="https://tickets.nantucketdreamland.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=874577~0e99e4c5-4710-4b68-b03b-a86391e0755f&" target="_blank" rel="noopener">Nantucket Dreamland</a> at 7 p.m. on Nantucket. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://tickets.nantucketdreamland.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=874577~0e99e4c5-4710-4b68-b03b-a86391e0755f&" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/21/24</span><a target="_blank" rel="noopener" href="https://ecotarium.org/event/in-the-whale/" target="_blank" rel="noopener">EcoTarium</a> at 6 p.m. in Worcester, Mass. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://ecotarium.org/event/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/14/24</span><a target="_blank" rel="noopener" href="https://www.chq.org/event/in-the-whale/" target="_blank" rel="noopener">Chautauqua Institution</a> at 8 p.m. in the Chautauqua Cinema in Chautauqua, N.Y. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.chq.org/event/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/09/24</span><a target="_blank" rel="noopener" href="https://secure.whbpac.org/events?k=Film&_gl=1*2h8dx9*_ga*MTU3MDk1NzMzNi4xNzE1MDQ5NTQy*_ga_108T61G220*MTcxNzQ0NjcwNi4zLjEuMTcxNzQ0NjcxNi41MC4wLjA." target="_blank" rel="noopener">Westhampton Beach Performing Arts Center</a> at 7:30 p.m. in Westhampton, N.Y.. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://secure.whbpac.org/events?k=Film&_gl=1*2h8dx9*_ga*MTU3MDk1NzMzNi4xNzE1MDQ5NTQy*_ga_108T61G220*MTcxNzQ0NjcwNi4zLjEuMTcxNzQ0NjcxNi41MC4wLjA." target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">7/07/24</span><a target="_blank" rel="noopener" href="https://cinemaartscentre.org/" target="_blank" rel="noopener">Cinema Arts Centre</a> at 4:30 p.m. in Huntington, N.Y. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=839574~31a96320-4160-4f8e-a5f9-05c4f03c9c01&epguid=4e90d4ea-c6e5-40b3-9fc2-5fd0073268f4&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">6/28-7/04/24: <a target="_blank" rel="noopener" href="https://chathamorpheum.org/in-the-whale" target="_blank" rel="noopener">Chatham Orpheum</a> at noon each day in Chatham, Mass. Director David Abel will do a Q&A after the screening on 6/28. Tickets available <a target="_blank" rel="noopener" href="https://chathamorpheum.org/in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">6/15-20/24</span><a target="_blank" rel="noopener" href="https://sedonafilmfestival.com/event/in-the-whale-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">Sedona International Film Festival</a> at the Mary D. Fisher and Alice Gill-Sheldon Theatre in Sedona, Arizona. “In the Whale” will be shown at the Alice Gill-Sheldon Theatre June 15-20. Showtimes will be Saturday and Monday, June 15 and 17 at 3:30 p.m.; and Sunday, Tuesday, and Thursday, June 16, 18 and 20 at 6:30 p.m. Tickets available <a target="_blank" rel="noopener" href="https://sedonafilmfestival.com/event/in-the-whale-the-greatest-fish-story-ever-told/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">6/19/24</span><a target="_blank" rel="noopener" href="https://lexingtonvenue.com/shows/documentary/in-the-whale-the-greatest-fish-story-ever-told/202405161735309160" target="_blank" rel="noopener">Lexington Venue</a> in Lexington, Mass., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://lexingtonvenue.com/shows/documentary/in-the-whale-the-greatest-fish-story-ever-told/202405161735309160" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">6/13/24</span><a target="_blank" rel="noopener" href="https://newportfilm.com/films/in-the-whale/" target="_blank" rel="noopener">Newport Film</a> at the <a target="_blank" rel="noopener" href="https://newportcraft.com/" target="_blank" rel="noopener">Newport Craft Brewing and Distilling Co.</a> in Newport, R.I., at 6 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://newportfilm.com/films/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">6/02/24</span><a target="_blank" rel="noopener" href="https://cape-ann-cinema-and-stage.square.site/product/in-the-whale-nr-cinema-1-the-rainbow-room-sun-june-2-6-pm-with-director-david-abel/266?cs=true&cst=custom" target="_blank" rel="noopener">Cape Ann Cinema</a> in Rockport, Mass., at 6 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://cape-ann-cinema-and-stage.square.site/product/in-the-whale-nr-cinema-1-the-rainbow-room-sun-june-2-6-pm-with-director-david-abel/266?cs=true&cst=custom" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">6/01/24</span><a target="_blank" rel="noopener" href="https://plimoth.org/explore/cinema" target="_blank" rel="noopener">Plimoth Cinema</a> in Plymouth, Mass., at 6 p.m. The evening will begin with a wine and cheese gathering in Plimoth Patuxet’s Gainsborough Hall. Guests will enjoy sipping on a selection of wines and delectable bites of artisanal cheeses, jams, seasonal nuts, and cured meats. Following the hour-long gathering, they will transition to the Linn Theater for the screening. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://plimoth.org/events/a-whale-of-a-tale-for-an-evening#:~:text=Have%20you%20heard%20the%20tale%20of%20the,Cape%20who%20was%20swallowed%20by%20a%20whale?" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">5/11/24</span><a target="_blank" rel="noopener" href="https://www.maynardfineartstheatre.com/movie/in-the-whale/" target="_blank" rel="noopener">The Maynard Fine Arts Theatre</a> in Maynard, Mass., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.maynardfineartstheatre.com/movie/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/28/24</span><a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">The Reel Harbor Theater</a> in Scituate, Mass., at 4 p.m. Tickets available <a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/27/24</span><a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">The Reel Harbor Theater</a> in Scituate, Mass., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/26/24</span><a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">The Reel Harbor Theater</a> in Scituate, Mass., at 7 pm. Tickets available <a target="_blank" rel="noopener" href="https://online.cinema360.org/showList" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/26/24</span><a target="_blank" rel="noopener" href="https://ci.ovationtix.com/34432/production/1198503" target="_blank" rel="noopener">The Modern Theatre with Suffolk University’s Ford Hall Forum</a> and the Newburyport Documentary Film Festival, at 7 p.m. Director David Abel will do a Q&A afterward. Admission is free; registration is required. Tickets are available <a target="_blank" rel="noopener" href="https://ci.ovationtix.com/34432/production/1198503" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/21/24</span><a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/cinema_films/11889/" target="_blank" rel="noopener">Waters Edge Cinema</a> in Provincetown, Mass., at 11 a.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/cinema_films/11889/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">4/20/24</span><a target="_blank" rel="noopener" href="https://gatewayfilmcenter.org/movies/in-the-whale-the-greatest-fish-story-ever-told-2024/" target="_blank" rel="noopener">Gateway Film Center</a> in Columbus, Ohio, at 3:30 p.m. Tickets available <a target="_blank" rel="noopener" href="https://gatewayfilmcenter.org/movies/in-the-whale-the-greatest-fish-story-ever-told-2024/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/22/24</span><a target="_blank" rel="noopener" href="https://www.bluewaterfilmfestival.org/festival-schedule/" target="_blank" rel="noopener">Blue Water Film Festival</a> in San Diego, Calif., at the Riford Public Library La Jolla, at 4 p.m. Tickets available <a target="_blank" rel="noopener" href="https://tickets.bluewaterfilmfestival.org/f/blue-water-film-festival-2/in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/24/24</span><a target="_blank" rel="noopener" href="https://www.laemmle.com/film/whale-1" target="_blank" rel="noopener">NoHo 7, Laemmle Theater</a>, in North Hollywood, Calif., at 1 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.laemmle.com/film/whale-1" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/24/24</span><a target="_blank" rel="noopener" href="https://www.laemmle.com/film/whale-1" target="_blank" rel="noopener">Monica Film Center, Laemmle Theater</a>, in Santa Monica, Calif., at 4 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.laemmle.com/film/whale-1" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/17/24</span><a target="_blank" rel="noopener" href="https://inthewhale.eventive.org/welcome" target="_blank" rel="noopener">Bellows Fall Opera House</a> in Bellows Falls, Vt., at 7 p.m. This screening is organized by the Monadnock International Film Festival. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://inthewhale.eventive.org/schedule/65a94f2136379f0075a0a5d1" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/15/24</span><a target="_blank" rel="noopener" href="https://www.lighthouseff.com/lifsscreenings" target="_blank" rel="noopener">Lighthouse International Film Society</a> in Loveladies, N.J., at 7:30 p.m. Director David Abel will do a virtual Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://inthewhale.eventive.org/schedule/65a94f2136379f0075a0a5d1" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/12/24</span><a target="_blank" rel="noopener" href="https://colonialtheatre.com/showtimes/in-the-whale" target="_blank" rel="noopener">Colonial Theatre</a> in Belfast, Maine, at 6:30 p.m. Tickets are available <a target="_blank" rel="noopener" href="https://colonialtheatre.com/showtimes/in-the-whale" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/10/24</span><a target="_blank" rel="noopener" href="https://zoetropolis.com/movies/in-the-whale/" target="_blank" rel="noopener">Zoetropolis Theatre</a> in Lancaster, Penn., at 7 p.m. Tickets are available <a target="_blank" rel="noopener" href="https://zoetropolis.com/movies/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/3/24</span><a target="_blank" rel="noopener" href="https://thepicturehouse.org/show/in-the-whale-bronxville" target="_blank" rel="noopener">The Picture House</a> in Bronxville, NY, at 3 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://thepicturehouse.org/show/in-the-whale-bronxville" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/2/24</span><a target="_blank" rel="noopener" href="https://whbpac.org/event/in-the-whale/" target="_blank" rel="noopener">Westhampton Beach Performing Arts Center</a> in Westhampton, NY, at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://whbpac.org/event/in-the-whale/" target="_blank" rel="noopener">here</a>. Nearly sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/1/24</span><a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=839574~31a96320-4160-4f8e-a5f9-05c4f03c9c01&epguid=4e90d4ea-c6e5-40b3-9fc2-5fd0073268f4&" target="_blank" rel="noopener">Cinema Arts Centre</a> in Huntington, NY, at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=839574~31a96320-4160-4f8e-a5f9-05c4f03c9c01&epguid=4e90d4ea-c6e5-40b3-9fc2-5fd0073268f4&" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/18/24</span><a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/program/inthewhale/" target="_blank" rel="noopener">New Bedford Whaling Museum</a> in New Bedford, Mass., at 4:30 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/program/inthewhale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/15/24</span><a target="_blank" rel="noopener" href="https://www.embassytheaterwaltham.com/movie/in-the-whale" target="_blank" rel="noopener">Embassy Theater</a> in Waltham, Mass., at 7 p.m. This is an encore screening. Director David Abel will do a Q&A afterward. He will also be presented with the theater’s Director of the Year Award. Tickets are available <a target="_blank" rel="noopener" href="https://www.embassytheaterwaltham.com/movie/in-the-whale" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/10/24</span><a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2023/12/in-the-whale/" target="_blank" rel="noopener">Martha’s Vineyard Film Center</a> in Vineyard Haven, Mass., at 4 p.m. This is an encore screening. Director David Abel will do a virtual Q&A afterward. Tickets will be available <a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2023/12/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/10/24</span><a target="_blank" rel="noopener" href="https://www.embassytheaterwaltham.com/movie/in-the-whale" target="_blank" rel="noopener">Embassy Theater</a> in Waltham, Mass., at noon, as part of their grand opening. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.embassytheaterwaltham.com/movie/in-the-whale---grand-opening-event" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/8/24</span><a target="_blank" rel="noopener" href="https://thecabot.org/event/in-the-whale/" target="_blank" rel="noopener">The Cabot</a> in Beverly, Mass., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://thecabot.org/event/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/7/24</span><a target="_blank" rel="noopener" href="https://lincolntheater.net/presents/in-the-whale/" target="_blank" rel="noopener">Lincoln Theater</a> in Damariscotta, Maine, at 7 p.m. There will be a recorded welcome from the director. Tickets are available <a target="_blank" rel="noopener" href="https://lincolntheater.net/presents/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/3/24</span><a target="_blank" rel="noopener" href="https://themusichall.my.salesforce-sites.com/ticket/?_gl=1*yfp8en*_ga*MjUzODQ5MTI4LjE3MDM0NzMxNDQ.*_ga_8BNRMWR1HD*MTcwMzQ3MzE0My4xLjEuMTcwMzQ3MzE0OS41NC4wLjA.#/instances/a0F6e00000aYxHfEAK" target="_blank" rel="noopener">The Music Hall</a> in Portsmouth, N.H., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://themusichall.my.salesforce-sites.com/ticket/?_gl=1*yfp8en*_ga*MjUzODQ5MTI4LjE3MDM0NzMxNDQ.*_ga_8BNRMWR1HD*MTcwMzQ3MzE0My4xLjEuMTcwMzQ3MzE0OS41NC4wLjA.#/instances/a0F6e00000aYxHfEAK" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/3/24</span><a target="_blank" rel="noopener" href="https://www.rehobothfilm.com/CAT-this-week-cinema-art-theater-now-playing" target="_blank" rel="noopener">Cinema Art Theater</a> in Rehoboth, Delaware. Director David Abel will do a virtual Q&A afterward on 1/31. Tickets are available <a target="_blank" rel="noopener" href="https://www.rehobothfilm.com/CAT-this-week-cinema-art-theater-now-playing" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">1/26, 27, 28/24: <a target="_blank" rel="noopener" href="https://operahousearts.org/" target="_blank" rel="noopener">Stonington Opera House</a> in Stonington, Maine. Director David Abel will do a virtual Q&A afterward on 1/26. The screening on 1/26 and 1/27 start at 7 p.m. The screening on 1/28 starts at 2 p.m. Tickets are available <a target="_blank" rel="noopener" href="https://operahousearts.org/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/20/24</span><a target="_blank" rel="noopener" href="https://chathamorpheum.org/" target="_blank" rel="noopener">Chatham Orpheum</a> in Chatham, Mass., at 10 a.m. This is an encore screening. Director David Abel will do a virtual Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://20846.formovietickets.com:2235/T.ASP?WCI=BT&RtsPurchaseId=1c71e808-008a-4c8c-be30-d85ebe7ae3e4&Page=schedule&SelectedDate=20240120" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/18/24</span><a target="_blank" rel="noopener" href="https://www.somervilletheatre.com/coming-soon/" target="_blank" rel="noopener">Somerville Theatre</a> in Davis Square, at 7:30 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.somervilletheatre.com/production/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/14/24</span><a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2023/12/in-the-whale/" target="_blank" rel="noopener">Martha’s Vineyard Film Center</a> in Vineyard Haven, Mass., at 4 p.m. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2023/12/in-the-whale/%29" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/13/24</span><a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/InTheWhale" target="_blank" rel="noopener">Woods Hole Film Festival</a> at the Clapp Auditorium in Woods Hole, Mass., at 7 p.m. This is an encore screening. Director David Abel will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/InTheWhale" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/11/24</span><a target="_blank" rel="noopener" href="https://chathamorpheum.org/" target="_blank" rel="noopener">Chatham Orpheum</a> in Chatham, Mass., at 7 p.m. There will be a reception starting at 6:30 p.m. Director David Abel as well as Michael Packard will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://20846.formovietickets.com:2235/T.ASP?Page=schedule&RtsPurchaseId=e80ee497-8294-4e1b-b9ce-b0fc50622fae&SelectedDate=20240111&WCI=BT" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/10/24</span><a target="_blank" rel="noopener" href="https://www.nantucketdreamland.org/shows/view-by-program/film" target="_blank" rel="noopener">Nantucket Dreamland</a> on Nantucket, at 7 p.m. Director David Abel will do a virtual Q&A. Tickets are available <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=842446~0e99e4c5-4710-4b68-b03b-a86391e0755f&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/06/24</span><a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/InTheWhale" target="_blank" rel="noopener">Woods Hole Film Festival</a> at the Redfield Auditorium in Woods Hole, Mass., at 7 p.m. There will be a dinner, and the d irector, David Abel, will do a Q&A afterward. Tickets are available <a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/InTheWhale" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/15/23</span><a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/whale-0" target="_blank" rel="noopener">The Strand Theatre</a> in Rockland, Maine, at 5:30 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/whale-0" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/16/23</span><a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/whale-0" target="_blank" rel="noopener">The Strand Theatre</a> in Rockland, Maine, at 5:30 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/whale-0" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/13/23</span><a target="_blank" rel="noopener" href="https://capecinema.org" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Michael Packard will be doing a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/10/23</span><a target="_blank" rel="noopener" href="https://www.newburyportmovies.com/coming-soon" target="_blank" rel="noopener">The Screening Room</a> in Newburyport, Mass., at 1 pm. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.newburyportmovies.com/in-the-whale" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/6/23</span><a target="_blank" rel="noopener" href="https://mitmuseum.mit.edu/" target="_blank" rel="noopener">MIT Museum</a> in Cambridge, Mass., at 6 pm. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://mitmuseum.mit.edu/programs/selections-from-the-woods-hole-film-festival" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/4/23</span><a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">Cape Ann Cinema</a> in Rockport, Mass., at 2 p.m. Director David Abel will do a virtual Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/30/23</span><a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">Cape Ann Cinema</a> in Rockport, Mass., at 7 p.m. Director David Abel will do a virtual Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/18/23</span><a target="_blank" rel="noopener" href="https://hmnh.harvard.edu/event/whale-greatest-fish-story-ever-told" target="_blank" rel="noopener">Harvard Museum of Natural History</a> in Cambridge, Mass., at 2 p.m. David Abel will do a Q&A afterward. Free parking at 52 Oxford Street Garage. Tickets available <a target="_blank" rel="noopener" href="https://hmnh.harvard.edu/event/whale-greatest-fish-story-ever-told" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/18/23</span><a target="_blank" rel="noopener" href="https://www.watervillecreates.org/mainefilmcenter/home/#20231023" target="_blank" rel="noopener">Maine Film Center</a> in Waterville, Maine, at noon. There will be an introduction from the director. Tickets available <a target="_blank" rel="noopener" href="https://www.watervillecreates.org/shows/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/9/23</span><a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">Cape Ann Film Festival</a> at Cape Ann Cinema in Rockport, Mass., at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capeanncinema.com/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/05/23</span><a target="_blank" rel="noopener" href="https://capecinema.org" target="_blank" rel="noopener">Cape Cinema</a> in Dennis, Cape Cod, at 7 p.m. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://capecinema.org/production/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/30/23</span><a target="_blank" rel="noopener" href="https://www.fhff.org/" target="_blank" rel="noopener">Friday Harbor Film Festival</a> in Friday Harbor, Washington. Tickets available <a target="_blank" rel="noopener" href="https://www.fhff.org/box-office" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/22/23</span><a target="_blank" rel="noopener" href="https://mysticfilmfestival.com/portfolio-item/in-the-whale/" target="_blank" rel="noopener">Mystic Film Festival</a> at the Mystic Luxury Cinemas in Mystic, Conn., at 4:30 p.m. Director David Abel will do a Q&A afterward. It will be the film’s Closing Night Film. Tickets available <a target="_blank" rel="noopener" href="https://mysticfilmfestival.com/portfolio-item/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/14/23</span><a target="_blank" rel="noopener" href="https://nhfilmfestival.com/" target="_blank" rel="noopener">New Hampshire Film Festival</a> at the Music Hall in Portsmouth, N.H., at 7 p.m. Director David Abel will be there for a post-screening Q&A. Tickets available <a target="_blank" rel="noopener" href="https://nhfilmfestival.com/films/in-the-whale/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">06/16/23</span><a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/films/in-the-whale/" target="_blank" rel="noopener">Provincetown International Film Festival</a> at Town Hall in Provincetown, Mass. Director David Abel will do a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://www.provincetownfilm.org/films/in-the-whale/" target="_blank" rel="noopener">here</a>. Sold out!</li>
+      </ul>
+      <div class="screenings-more-wrap">
+        <button type="button" class="poster-btn poster-btn-secondary" id="scr-toggle-btn" onclick="toggleScreenings()">Show all previous screenings</button>
+      </div>
+        </div>
+      <aside class="scr-photos-aside" aria-label="Screening photos">
+        <img src="../assets/scr-in-the-whale-01.jpg" alt="In the Whale screening photo 1" onclick="openLightbox(30)" loading="lazy">
+        <img src="../assets/scr-in-the-whale-02.jpg" alt="In the Whale screening photo 2" onclick="openLightbox(31)" loading="lazy">
+        <img src="../assets/scr-in-the-whale-03.jpg" alt="In the Whale screening photo 3" onclick="openLightbox(32)" loading="lazy">
+        <img src="../assets/scr-in-the-whale-04.jpg" alt="In the Whale screening photo 4" onclick="openLightbox(33)" loading="lazy">
+        <img src="../assets/scr-in-the-whale-05.jpg" alt="In the Whale screening photo 5" onclick="openLightbox(34)" loading="lazy">
+      </aside>
+      </div>
+    </section>
+
+    <section class="film-section" id="press">
+      <h2>Press &amp; Reviews</h2>
+      <ul class="press-list">
+        <li><a href="https://www.moviegoing.rocks/p/whalegreen24" target="_blank" rel="noopener">Moviegoing</a><span class="press-host">moviegoing.rocks</span></li>
+<li><a href="https://www.bostonglobe.com/video/2023/06/13/multimedia/video/boston-globe-today/bgt-segments/a-tale-from-the-belly-of-a-whale/" target="_blank" rel="noopener">A tale from the belly of a whale</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="https://www.bostonglobe.com/2024/01/17/arts/david-abel-in-the-whale-michael-packard-inundation-district/#bgmp-comments" target="_blank" rel="noopener">‘In the Whale’ and ‘Inundation District’ tackle two separate horrors from the deep</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="https://www.wgbh.org/news/local-news/2023/06/15/a-cape-cod-lobster-divers-story-of-survival-is-the-subject-of-new-film-in-the-whale" target="_blank" rel="noopener">WGBH’s Boston Public Radio</a><span class="press-host">wgbh.org</span></li>
+<li><a href="https://whdh.com/news/local-lobstermans-story-the-focus-of-new-documentary-in-the-whale/" target="_blank" rel="noopener">Local lobsterman’s story the focus of new documentary, ‘In the Whale’ - Boston News, Weather, Sports | WHDH 7News</a><span class="press-host">whdh.com</span></li>
+<li><a href="https://www.coastalnewstoday.com/podcasts/nautical-nightmares-and-coastal-conundrums-a-chat-with-david-abel" target="_blank" rel="noopener">American Shoreline Podcast</a><span class="press-host">coastalnewstoday.com</span></li>
+<li><a href="https://www.wbur.org/radioboston/2023/06/16/a-new-documentary-details-how-a-massachusetts-man-survived-being-swallowed-by-a-whale" target="_blank" rel="noopener">A new documentary details how a Massachusetts man survived being swallowed by a whale</a><span class="press-host">wbur.org</span></li>
+<li><a href="https://www.capeandislands.org/local-news/2023-06-13/new-film-on-cape-cod-lobster-diver-who-was-engulfed-by-whale-premiering" target="_blank" rel="noopener">Cape Cod’s biggest fish story is now a film</a><span class="press-host">capeandislands.org</span></li>
+<li><a href="https://www.mvtimes.com/2024/01/12/whale-tale-coming-v-h/" target="_blank" rel="noopener">Whale of a tale coming to V.H. - MV Times</a><span class="press-host">mvtimes.com</span></li>
+<li><a href="https://vineyardgazette.com/news/2026/06/13/film-documents-true-whale-tale" target="_blank" rel="noopener">Film Documents a True Whale of a Tale - The Vineyard Gazette</a><span class="press-host">vineyardgazette.com</span></li>
+<li><a href="https://www.27east.com/arts/the-greatest-fish-story-ever-told-2231155/" target="_blank" rel="noopener">The Greatest Fish Story Ever Told</a><span class="press-host">27east.com</span></li>
+<li><a href="https://www.27east.com/arts/hes-the-one-who-got-away-new-documentary-tells-the-ultimate-fish-story-2234167/" target="_blank" rel="noopener">27East.com</a><span class="press-host">27east.com</span></li>
+<li><a href="https://www.plymouthindependent.org/a-whale-of-a-tale-is-coming-to-the-plimoth-cinema/" target="_blank" rel="noopener">A whale of a tale is coming to the Plimoth Cinema - Plymouth Independent</a><span class="press-host">plymouthindependent.org</span></li>
+<li><a href="https://provincetownmagazine.com/index.php/2023/06/13/beyond-the-postcard/" target="_blank" rel="noopener">Beyond the Postcard</a><span class="press-host">provincetownmagazine.com</span></li>
+<li><a href="https://www.capecodtimes.com/story/entertainment/2023/10/17/in-the-whale-michael-packard-cape-cinema-new-hampshire-film-festival/71204805007/" target="_blank" rel="noopener">Cape Cod Times</a><span class="press-host">capecodtimes.com</span></li>
+<li><a href="https://capecodchronicle.com/articles/369/view" target="_blank" rel="noopener">‘In The Whale’ Film Event At Chatham Orpheum Jan. 11</a><span class="press-host">capecodchronicle.com</span></li>
+<li><a href="https://www.cbsnews.com/boston/video/new-documentary-tells-tale-of-lobster-diver-nearly-swallowed-by-whale-off-cape-cod/" target="_blank" rel="noopener">New documentary tells tale of lobster diver nearly swallowed by whale off Cape Cod</a><span class="press-host">cbsnews.com</span></li>
+<li><a href="https://www.nbcboston.com/news/local/documentary-about-mass-diver-swallowed-by-whale-set-to-debut/3158815/" target="_blank" rel="noopener">Movie about whale eating Cape Cod diver being released – NBC Boston</a><span class="press-host">nbcboston.com</span></li>
+<li><a href="https://www.boston25news.com/news/local/lobsterman-who-survived-getting-swallowed-by-humpback-off-cape-cod-featured-new-documentary/EX4FWCAOKBEMXEHQT2X7QYOHOI/" target="_blank" rel="noopener">Lobsterman who survived getting swallowed by humpback off Cape Cod featured in new documentary</a><span class="press-host">boston25news.com</span></li>
+<li><a href="https://www.thesomervilletimes.com/archives/129625" target="_blank" rel="noopener">Coming to Somerville: IN THE WHALE film screening with Pulitzer prize-winning director David Abel</a><span class="press-host">thesomervilletimes.com</span></li>
+<li><a href="https://provincetownindependent.org/arts-minds/2023/06/07/provincetown-lights-up-the-big-screen-and-vice-versa/" target="_blank" rel="noopener">Provincetown Lights Up the Big Screen, and Vice Versa - The Provincetown Independent</a><span class="press-host">provincetownindependent.org</span></li>
+<li><a href="https://www.bu.edu/articles/2023/documentary-revisits-improbable-story-of-man-vs-whale/" target="_blank" rel="noopener">BU Today</a><span class="press-host">bu.edu</span></li>
+<li><a href="https://www.wickedlocal.com/story/provincetown-banner/2023/06/15/new-film-lobster-diver-swallowed-by-whale-screening-provincetown-michael-packard/70302985007/" target="_blank" rel="noopener">Provincetown Banner</a><span class="press-host">wickedlocal.com</span></li>
+<li><a href="https://www.bostonglobe.com/2021/06/16/metro/escaping-death-jaws-great-whale/" target="_blank" rel="noopener">This Fish Story Isn’t Hard to Swallow</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="https://www.nytimes.com/2021/06/12/us/humpback-whale-lobster-diver-cape-cod.html" target="_blank" rel="noopener">Humpback Whale Nearly Eats a Lobsterman, Then Thinks Better of It – The New York Times</a><span class="press-host">nytimes.com</span></li>
+<li><a href="https://www.washingtonpost.com/nation/2021/06/14/michael-packard-humpback-whale-lobster-diver/" target="_blank" rel="noopener">A humpback whale swallowed a lobster diver whole and spit him out alive: ‘It tried to eat me’ – The Washington Post</a><span class="press-host">washingtonpost.com</span></li>
+<li><a href="https://boston.cbslocal.com/2021/06/11/lobster-diver-swallowed-by-whale-cape-cod-michael-packard/" target="_blank" rel="noopener">‘Oh My God, I’m In A Whale’s Mouth’: Lobster Diver Says He Was Nearly Swallowed By Whale Off Cape Cod – CBS</a><span class="press-host">boston.cbslocal.com</span></li>
+<li><a href="https://www.nbcboston.com/news/local/lobster-diver-qa-who-the-man-swallowed-up-by-a-whale-wants-to-play-him-in-the-movie/2404349/" target="_blank" rel="noopener">Lobster Diver Swallowed by Whale Answers Questions – NBC</a><span class="press-host">nbcboston.com</span></li>
+<li><a href="https://www.esquiremag.ph/culture/lifestyle/guy-swallowed-whale-reddit-ama-a00289-20210614-lfrm" target="_blank" rel="noopener">Guy Who Was Swallowed by a Whale</a><span class="press-host">esquiremag.ph</span></li>
+<li><a href="https://www.scienceabc.com/humans/can-a-whale-swallow-you-whole.html#can-a-whale-eat-you" target="_blank" rel="noopener">Whale Swallows Man: Can A Whale Swallow A Human?</a><span class="press-host">scienceabc.com</span></li>
+<li><a href="https://www.youtube.com/watch?v=saZCz01WSO4" target="_blank" rel="noopener">Swallowed by a whale? This man’s incredible tale of survival</a><span class="press-host">youtube.com</span></li>
+<li><a href="https://www.youtube.com/watch?v=K7iAlZzVenU" target="_blank" rel="noopener">Jimmy Kimmel Interviews Man Swallowed By a Whale</a><span class="press-host">youtube.com</span></li>
+<li><a href="https://www.wsj.com/articles/why-we-keep-telling-legends-of-sea-monsters-11624544721" target="_blank" rel="noopener">Why We Keep Telling Legends of Sea Monsters - WSJ</a><span class="press-host">wsj.com</span></li>
+      </ul>
+    </section>
+
+    <nav class="film-switcher" style="margin-top:2rem;border-top:1px solid rgba(148,163,184,0.16);border-bottom:none;padding:1.1rem 0 0;margin-bottom:0;" aria-label="All documentary films">
+      <a class="film-thumb-link current" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+  </main>
+
+<footer style="margin-top:0.35rem;padding-top:1.15rem;" id="follow">
+    
+<div class="social-icons" aria-label="Navigation and Social Links">
+  <a href="../index.html" title="Return to Home Page" aria-label="Return to Home Page" class="home-pill">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+  </a>
+  <a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+  </a>
+  <a href="https://twitter.com/davabel" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener" title="Bluesky" aria-label="Bluesky">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+  </a>
+  <a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener" title="IMDb" aria-label="IMDb" class="imdb-badge">
+    IMDb
+  </a>
+</div>
+
+    <p>&copy; David Abel</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button type="button" class="lb-btn lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button type="button" class="lb-btn lb-prev" onclick="changePhoto(-1)" aria-label="Previous">&#10094;</button>
+    <img id="lb-img" src="" alt="In the Whale still">
+    <button type="button" class="lb-btn lb-next" onclick="changePhoto(1)" aria-label="Next">&#10095;</button>
+  </div>
+  <script>
+    const lbImages = ["../assets/still-in-the-whale-01.jpg", "../assets/still-in-the-whale-02.jpg", "../assets/still-in-the-whale-03.jpg", "../assets/still-in-the-whale-04.jpg", "../assets/still-in-the-whale-05.jpg", "../assets/still-in-the-whale-06.jpg", "../assets/still-in-the-whale-07.jpg", "../assets/still-in-the-whale-08.jpg", "../assets/still-in-the-whale-09.jpg", "../assets/still-in-the-whale-10.jpg", "../assets/still-in-the-whale-11.jpg", "../assets/still-in-the-whale-12.jpg", "../assets/still-in-the-whale-13.jpg", "../assets/still-in-the-whale-14.jpg", "../assets/still-in-the-whale-15.jpg", "../assets/still-in-the-whale-16.jpg", "../assets/still-in-the-whale-17.jpg", "../assets/still-in-the-whale-18.jpg", "../assets/still-in-the-whale-19.jpg", "../assets/still-in-the-whale-20.jpg", "../assets/still-in-the-whale-21.jpg", "../assets/still-in-the-whale-22.jpg", "../assets/still-in-the-whale-23.jpg", "../assets/still-in-the-whale-24.jpg", "../assets/still-in-the-whale-25.jpg", "../assets/still-in-the-whale-26.jpg", "../assets/still-in-the-whale-27.jpg", "../assets/still-in-the-whale-28.jpg", "../assets/still-in-the-whale-29.jpg", "../assets/still-in-the-whale-30.jpg", "../assets/scr-in-the-whale-01.jpg", "../assets/scr-in-the-whale-02.jpg", "../assets/scr-in-the-whale-03.jpg", "../assets/scr-in-the-whale-04.jpg", "../assets/scr-in-the-whale-05.jpg"];
+    let currentIdx = 0;
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    function openLightbox(i) { currentIdx = i; lbImg.src = lbImages[currentIdx]; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function openLbDirect(src) { lbImg.src = src; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function closeLightbox() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+    function changePhoto(d) { currentIdx = (currentIdx + d + lbImages.length) % lbImages.length; lbImg.src = lbImages[currentIdx]; }
+    function nudgeCarousel(dx) {
+      const wrap = document.getElementById("stills-carousel");
+      const track = document.getElementById("stills-track");
+      if (!wrap || !track) return;
+      track.style.animation = "none";
+      wrap.scrollBy({ left: dx, behavior: "smooth" });
+    }
+    function toggleScreenings() {
+      const extras = document.querySelectorAll(".scr-extra");
+      const btn = document.getElementById("scr-toggle-btn");
+      const showing = extras[0] && extras[0].style.display !== "none";
+      extras.forEach(el => el.style.display = showing ? "none" : "");
+      btn.textContent = showing ? "Show all previous screenings" : "Show fewer screenings";
+    }
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") changePhoto(1);
+      if (e.key === "ArrowLeft") changePhoto(-1);
+    });
+    // Auto-move past screenings from Upcoming to Previous in real time
+    (function() {
+      const upList = document.querySelector(".screenings-list.is-upcoming");
+      if (!upList) return;
+      const now = new Date();
+      const todayISO = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+      const pastList = document.querySelector(".screenings-list:not(.is-upcoming)");
+      Array.from(upList.querySelectorAll("li[data-screening-date]")).forEach(li => {
+        if (li.getAttribute("data-screening-date") < todayISO && pastList) {
+          pastList.insertBefore(li, pastList.firstChild);
+        }
+      });
+      if (upList.children.length === 0) {
+        const h = upList.previousElementSibling;
+        if (h && h.classList.contains("upcoming")) h.style.display = "none";
+        upList.style.display = "none";
+      }
+    })();
+  </script>
+  <script src="../assets/site-search.js" defer></script>
+</body>
+</html>

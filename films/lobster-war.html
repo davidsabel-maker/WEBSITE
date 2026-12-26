@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lobster War — David Abel</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="films.css">
+</head>
+<body>
+<header>
+          <nav>
+            <a href="../index.html" class="logo-link" aria-label="David Abel Home">
+              <img src="../assets/abel-banner.png" alt="David Abel" class="logo-banner">
+            </a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+            <ul class="nav-links">
+              <li class="dropdown">
+                <a href="../bio.html">BIO &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../bio.html">Biography</a></li>
+                  <li><a href="../short-bio.html">Short Bio</a></li>
+                  <li><a href="../resume.html">Resume</a></li>
+                  <li><a href="../cv.html">Full CV</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../films/index.html">FILMS &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://davidabelfilms.vhx.tv/products" target="_blank" rel="noopener">Watch Films Here</a></li>
+                  <li><a href="../films/index.html">Trailers</a></li>
+                  <li><a href="../films/in-the-whale.html">In the Whale</a></li>
+                  <li><a href="../films/inundation-district.html">Inundation District</a></li>
+                  <li><a href="../films/the-petal-pusher.html">The Petal Pusher</a></li>
+                  <li><a href="../films/entangled.html">Entangled</a></li>
+                  <li><a href="../films/lobster-war.html">Lobster War</a></li>
+                  <li><a href="../films/gladesmen.html">Gladesmen</a></li>
+                  <li><a href="../films/sacred-cod.html">Sacred Cod</a></li>
+                  <li><a href="../films/undaunted.html">Undaunted</a></li>
+                  <li><a href="https://vimeo.com/65437032" target="_blank" rel="noopener">25.7: In Twice the Steps</a></li>
+                </ul>
+              </li>
+              <li><a href="../books.html">BOOKS</a></li>
+              <li class="dropdown">
+                <a href="../journalism.html">JOURNALISM &#9662;</a>
+                <ul class="dropdown-menu journalism-dropdown">
+                  <li><a href="../journalism.html"><strong>All Categories</strong></a></li>
+                  <li><a href="../category-first-person.html">First Person</a></li>
+                  <li><a href="../category-the-environment.html">The Environment</a></li>
+                  <li><a href="../category-oceans-and-fisheries.html">Oceans &amp; Fisheries</a></li>
+                  <li><a href="../category-climate-solutions.html">Climate Solutions</a></li>
+                  <li><a href="../category-toxic-chemicals.html">Toxic Chemicals</a></li>
+                  <li><a href="../category-marathon-bombings.html">Marathon Bombings</a></li>
+                  <li><a href="../category-the-pandemic.html">The Pandemic</a></li>
+                  <li><a href="../category-prisons.html">Prisons</a></li>
+                  <li><a href="../category-city-stories.html">City Stories</a></li>
+                  <li><a href="../category-the-homeless.html">The Homeless</a></li>
+                  <li><a href="../category-poverty.html">Poverty</a></li>
+                  <li><a href="../category-academia.html">Academia</a></li>
+                  <li><a href="../category-profiles-etc.html">Profiles, Etc.</a></li>
+                  <li><a href="../category-cuba.html">Cuba</a></li>
+                  <li><a href="../category-latin-america.html">Latin America</a></li>
+                  <li><a href="../category-kosovo-war.html">Kosovo War</a></li>
+                  <li><a href="../category-military.html">Military</a></li>
+                  <li><a href="../category-travel.html">Travel</a></li>
+                  <li><a href="../category-random.html">Random</a></li>
+                  <li><a href="../category-book-reviews.html">Book Reviews</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../images.html">IMAGES &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../images.html"><strong>All Photo Albums</strong></a></li>
+                  <li><a href="../album-selected-stills.html">Selected Stills</a></li>
+<li><a href="../travel-photos.html">Travel: Near &amp; Far</a></li>
+<li><a href="../album-wildlife.html">Wildlife</a></li>
+<li><a href="../album-portraits.html">Portraits</a></li>
+<li><a href="../album-skies.html">Skies</a></li>
+<li><a href="../album-sunsets-sunrises.html">Golden Hour</a></li>
+<li><a href="../album-flowers-etc.html">Flowers, etc.</a></li>
+<li><a href="../album-landscapes.html">Landscapes</a></li>
+<li><a href="../album-family.html">Family</a></li>
+<li><a href="../album-headshots-and-other-photos.html">Headshots and other photos</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#follow">FOLLOW &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener">Facebook</a></li>
+<li><a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener">Instagram</a></li>
+<li><a href="https://twitter.com/davabel" target="_blank" rel="noopener">X (Twitter)</a></li>
+<li><a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener">Bluesky</a></li>
+<li><a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener">IMDb</a></li>
+                </ul>
+              </li>
+              <li><a href="../contact.html">CONTACT</a></li>
+              <li class="nav-search-item"><button type="button" class="nav-search-btn" onclick="openSiteSearch()" aria-label="Search site" title="Search (Cmd+K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
+            </ul>
+          </nav>
+        </header>
+  <main class="container" style="max-width:1180px;margin:0 auto;padding:0.45rem 1.5rem 1.1rem;">
+    <nav class="film-switcher" aria-label="All documentary films">
+      <a class="film-thumb-link" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link current" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+
+    <nav class="film-jump-nav" aria-label="Jump to section">
+      <a class="film-jump-btn" href="#trailer">Trailer</a> <a class="film-jump-btn" href="#about">About</a> <a class="film-jump-btn" href="#stills">Stills</a> <a class="film-jump-btn" href="#awards">Awards</a> <a class="film-jump-btn" href="#blurbs">Blurbs</a> <a class="film-jump-btn" href="#filmmakers">Filmmakers</a> <a class="film-jump-btn" href="#screenings">Screenings</a> <a class="film-jump-btn" href="#press">Press</a>
+    </nav>
+
+    <section class="film-hero">
+      <div class="film-hero-poster">
+        <img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War title slide">
+      </div>
+      <div class="film-hero-info">
+        <h1>Lobster War</h1>
+        <p class="film-subtle-meta">2018 &middot; 73 min</p>
+        <p class="film-logline">LOBSTER WAR is an award-winning feature film about a climate-fueled conflict between the United States and Canada over waters that both countries have claimed since the end of the Revolutionary War. The disputed 277 square miles of sea, known as the Gray Zone, were traditionally fished by US lobstermen. But as the Gulf of Maine warmed faster than nearly any other body of water, the area’s previously modest lobster population surged. As a result, Canadians asserted their sovereignty, warring with the Americans to claim the bounty.</p>
+        <div class="film-cta-row">
+          <a href="#trailer" class="poster-btn poster-btn-primary">&#9654; Watch Trailer</a>
+          <a href="https://davidabelfilms.vhx.tv/products/lobster-war" target="_blank" rel="noopener" class="poster-btn poster-btn-secondary">Watch Full Film &#8599;</a>
+          <a href="https://lobsterwar.com/" target="_blank" rel="noopener" class="poster-btn poster-btn-link">Original Film Site &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="trailer">
+      <h2>Official Trailer</h2>
+      <div class="film-trailer-box">
+        <iframe src="https://embed.vhx.tv/packages/267292?buy_btn=1&color=181717&vimeo=1" title="Lobster War official trailer" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="film-section" id="about">
+      <h2>About the Film</h2>
+      <div class="film-about-body cols-2">
+      <p>LOBSTER WAR is an award-winning feature documentary about a conflict between the United States and Canada over waters that both countries have claimed since the end of the Revolutionary War. The disputed 277 square miles of sea, known as the Gray Zone, were traditionally fished by US lobstermen. But as the Gulf of Maine has warmed faster than nearly any other body of water on the planet, the Gray Zone’s previously modest lobster population has surged. As a result, Canadians have begun to assert their sovereignty in the area, fighting with the Americans to claim the bounty.</p>
+      <p>THERE HAVE BEEN DEATH THREATS on both sides of the watery divide, as lobstermen accuse each other of sabotaging lines, stealing gear, and setting traps atop those already in the water.</p>
+      <p>The United States and Canada have long shared the world’s longest peaceful border, but a centuries-old conflict over 277 square miles of disputed, increasingly lucrative waters has sown discord and threatens to shatter the tranquility between the neighbors.</p>
+      <p>Fueling the tension is the rapid warming of the Gulf of Maine and the surging value of lobster, which has attracted more Canadian fishermen to the so-called Gray Zone, the disputed territory fished mainly by Americans until a decade ago. Both countries now allow their lobstermen to fish there, though each claims exclusive ownership of the waters.</p>
+      <p>“This is a ticking time bomb out here,” says Brian Cates of Cutler, Maine, who has been fishing the contested waters near the Bay of Fundy since he was 9 years old. “It’s just a matter of time before someone gets killed.”</p>
+      <p>Several years ago, a Canadian patrol boat hauled up his and his son’s traps, after one of his lines drifted into Canadian waters. Cates sped over to the vessel and threatened to ram it if the officers didn’t return his gear, telling them, “I’m going to sink you.”</p>
+      <p>The Canadians returned his son’s gear.</p>
+      <p>But Canadian fishermen insist the Americans should get used to their presence.</p>
+      <p>“It’s our bottom, and we’re going to be there to stress our sovereignty,” says Brian Guptill, president of the Grand Manan Fishermen’s Association, who has been fishing in the area since the 1980s. “I’m going to go there to raise hell for a while.”</p>
+      <p>He adds, “There are going to be guys on both sides of the border slashing ropes and instigating problems.”</p>
+      <p>American and Canadian law enforcement authorities, who cooperate and speak with each other regularly as they enforce their respective laws, have worried about the potential for violence.</p>
+      <p>“The tensions are definitely mounting,” says Mark Murray, a specialist in the Maine Marine Patrol, as he and an armed officer puttered through the disputed waters.</p>
+      <p>He and his colleagues have heard lobstermen vow to bring guns on the water and have received reports of US and Canadian boats pulling on the opposite ends of the same line. One US lobsterman lost a thumb while trying to disentangle his traps from Canadian lines, they note.</p>
+      <p>As a result, the Maine Marine Patrol has quadrupled the amount of time its officers patrol the Gray Zone, especially at night, when Canadian laws allow their lobstermen to fish but Maine bans theirs from working.</p>
+      <p>“We’ve heard guys say that if we won’t do our jobs, they’ll take matters into their own hands,” says Jason Leavitt, a Maine Marine Patrol officer.</p>
+      <p>The conflict began at the end of the Revolutionary War, when the newly independent Colonies received all islands within about 70 miles of the US shore. But the 1783 Treaty of Paris excluded any island that had been part of Nova Scotia.</p>
+      <p>The two sides emerged from that deal disputing only one speck of land at the mouth of the Bay of Fundy: Machias Seal Island, a treeless, 20-acre rock about 10 miles from the Maine coast and 12 miles from Grand Manan Island, which is part of New Brunswick. The Canadians say a 17th-century British land grant proves the island was originally part of Nova Scotia.</p>
+      <p>Both Canadian and US officials insist their countries should have sole sovereignty over the area. In a statement, US State Department officials said: “Our longstanding position is that the Machias Seal Island belongs to the United States.”</p>
+      <p>Officials from Fisheries and Oceans Canada insist that they have exclusive sovereignty over the area. “Both the waters surrounding Machias Seal Island and the island itself are Canadian,” they said.</p>
+      <p>For centuries, the conflict remained muted. During World War I, the Canadians agreed to allow a small detachment of Marines onto the island to protect the area from German U-boats. Both US and Canadian boats have ferried tourists there for years to glimpse the southernmost nesting grounds of Atlantic puffins.</p>
+      <p>Occasionally, people on both sides tried to stoke tensions. For years before he died in 2004, an American tour boat operator, Barna Norton, made an annual pilgrimage to the island to plant an American flag. But instead, the maple leaf flag flies over the island’s lighthouse, which Canadians built and have maintained for nearly 200 years to assert their sovereignty, and politicians occasionally make a show of flying out to visit their constituents, the lighthouse keepers.</p>
+      <p>Though the two countries have resolved other maritime disputes through arbitration, the Canadians have declined US proposals to do so with the Gray Zone, arguing that their claim is beyond question.</p>
+      <p>The conflict reignited when Canada relaxed its fishing regulations in 2002 to allow their lobstermen to work in the Gray Zone, including when their lobster season shuts down between July and November.</p>
+      <p>The rising value of lobster has given Canada even more incentive to assert its sovereignty. In 2016, Maine’s lobster catch was valued at a record $538 million, nearly three times the value of the 2000 catch. In 1950, the catch was worth just $6 million.</p>
+      <p>In the Gray Zone, US lobstermen in the area caught 23 million pounds in 2016 – nearly five times the amount they landed in 2000. That lobster was worth nearly $88 million in 2016; in 2000, their catch was worth just $18 million.</p>
+      <p>Since Canadians began fishing the Gray Zone, their catch has surged by nearly 1,500 percent in 2016. The Canadian catch in the area was worth nearly $9 million in 2016, a rise from just $572,000 in 2002.</p>
+      <p>Americans complain that the congested area now has tens of thousands of traps on the ocean floor and has become more complicated to fish.</p>
+      <p>“It’s like they want a war,” says Kristan Porter, a lobsterman out of Cutler, Maine, who learned how to set traps in the area’s powerful tides from his grandfather and has been fishing about 400 traps in the Gray Zone for the past 20 years. “They keep trying to ratchet up the pressure and turn the knife. We just want them to leave us alone.”</p>
+      <p>The US fishermen say many of the Canadians don’t understand how to set traps in the area’s tricky tides, and their traps often get entangled with the Americans’. The US fishermen also complain that the Canadians don’t have to follow US conservation rules, such as throwing back larger lobsters that serve to replenish the population or having to use expensive lines designed to protect right whales.</p>
+      <p>The Canadians dismiss the Americans’ environmental concerns. They note that Canadian fisherman are limited to 375 traps per license, while most Maine fisherman can set 800 traps at a time.</p>
+      <p>“It’s Canadian water, plain and simple, [and] if it’s going to be fished, it’s going to be fished by Canadians,” says Lawrence Cook, chair of the lobster-fishing district in Grand Manan, who has defied death threats from Americans since he started fishing the Gray Zone in 2002. “We are there to stay.”</p>
+      <p>But with temperatures continuing to rise in the Gulf of Maine, scientists worry that the boom times in the Gray Zone may soon go bust as the waters become too warm for lobster.</p>
+      <p>And they have reason for concern. Since 2012, surveys along the Maine coast have found a steady decline of lobsters less than a year old. Without young lobsters to replace the older generations, the crustaceans could soon become overfished and their population plummet.</p>
+      <p>That happened in the rapidly warming waters just south of Cape Cod, where temperature gauges have shown an increasing numbers of days when the region’s waters are inhospitable to lobster, which tend to hatch their eggs and thrive in seas that range between 53 degrees and 64 degrees. One station in eastern Long Island Sound, for example, found that there had been nearly 100 days in 2012 when the water was warmer than 68 degrees – dangerously warm for lobster – double the average number of days that exceeded that threshold over the previous three decades.</p>
+      <p>As a result, the lobster population there has plunged.</p>
+      <p>Since the 1990s, the region’s lobster catch has dropped by more than 90 percent, forcing hundreds of lobstermen out of the business.</p>
+      </div>
+    </section>
+
+    <section class="film-section" id="stills">
+      <h2>Stills</h2>
+      <div class="stills-carousel-shell">
+        <button type="button" class="carousel-btn prev" onclick="nudgeCarousel(-360)" aria-label="Scroll left">&#10094;</button>
+        <div class="stills-carousel-wrap" id="stills-carousel">
+          <div class="stills-carousel-track" id="stills-track">
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1"><img src="../assets/still-lobster-war-01.jpg" alt="Lobster War still 1" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2"><img src="../assets/still-lobster-war-02.jpg" alt="Lobster War still 2" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3"><img src="../assets/still-lobster-war-03.jpg" alt="Lobster War still 3" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4"><img src="../assets/still-lobster-war-04.jpg" alt="Lobster War still 4" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5"><img src="../assets/still-lobster-war-05.jpg" alt="Lobster War still 5" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6"><img src="../assets/still-lobster-war-06.jpg" alt="Lobster War still 6" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7"><img src="../assets/still-lobster-war-07.jpg" alt="Lobster War still 7" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8"><img src="../assets/still-lobster-war-08.jpg" alt="Lobster War still 8" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9"><img src="../assets/still-lobster-war-09.jpg" alt="Lobster War still 9" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10"><img src="../assets/still-lobster-war-10.jpg" alt="Lobster War still 10" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1" tabindex="-1"><img src="../assets/still-lobster-war-01.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2" tabindex="-1"><img src="../assets/still-lobster-war-02.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3" tabindex="-1"><img src="../assets/still-lobster-war-03.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4" tabindex="-1"><img src="../assets/still-lobster-war-04.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5" tabindex="-1"><img src="../assets/still-lobster-war-05.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6" tabindex="-1"><img src="../assets/still-lobster-war-06.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7" tabindex="-1"><img src="../assets/still-lobster-war-07.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8" tabindex="-1"><img src="../assets/still-lobster-war-08.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9" tabindex="-1"><img src="../assets/still-lobster-war-09.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10" tabindex="-1"><img src="../assets/still-lobster-war-10.jpg" alt="" loading="lazy"></button>
+          </div>
+        </div>
+        <button type="button" class="carousel-btn next" onclick="nudgeCarousel(360)" aria-label="Scroll right">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="film-section" id="awards">
+      <h2>Awards &amp; Honors</h2>
+      <p class="awards-prose">Best New England Film — Mystic Film Festival&nbsp;(2018); Runner-Up, Grand Prize for Best Feature Film — International Maritime Film Festival&nbsp;(2018).</p>
+    </section>
+
+    <section class="film-section" id="blurbs">
+      <h2>Critical Praise</h2>
+      <div class="blurbs-grid">
+      <div class="blurb-card">
+        <blockquote>“Beautiful … A compelling statement on the effects of climate change on fisheries.”</blockquote>
+        <cite>— Rob Conery, Cape Cod Times</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“It’s stunningly photographed and tells an important story about one of Maine’s most renowned industries, while raising important, contemporary questions about borders and the environment.”</blockquote>
+        <cite>— Mike Perreault, executive director of the Maine Film Center</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“This fair-minded yet charged and beautifully made film compels us to consider the dispute as symptomatic of the much larger struggle facing all of us: adapting to climate change, whether individually or nationally, economically, or socially. This is not a problem we can fix by drawing lines on a map, because we’re all in the same boat.”</blockquote>
+        <cite>— Lincoln Paine, Trustee, Maine Maritime Museum, author, Down East: An Illustrated History of Maritime Maine</cite>
+      </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="filmmakers">
+      <h2>The Filmmakers</h2>
+      <div class="filmmaker-grid">
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="../bio.html"><img class="filmmaker-avatar" src="../assets/headshot-beach-color.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="David Abel" loading="lazy"><h3>David Abel</h3></a>
+        <p>Award-winning reporter covering fisheries and environmental issues for The Boston Globe, and professor of the practice at Boston University. Abel was the film’s co-director, producer, and cinematographer.</p>
+        <a class="filmmaker-link" href="../bio.html">David Abel Bio &#8599;</a>
+      </div>
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener"><img class="filmmaker-avatar" src="../assets/fm-lw-01.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="Andy Laub" loading="lazy"><h3>Andy Laub</h3></a>
+        <p>Founder and director of Andy Laub Films (formerly As It Happens Creative), an award-winning cinematographer, editor, and composer specializing in environmental and character-driven documentaries. Laub was the film’s co-director, cinematographer, and editor.</p>
+        <a class="filmmaker-link" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener">andylaubfilms.com &#8599;</a>
+      </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="screenings">
+      <h2>Screenings</h2>
+      <div class="screenings-layout">
+        <div class="screenings-main">
+      <div class="scr-subheading">Previous Screenings</div>
+      <ul class="screenings-list">
+        <li><span class="scr-date">01/11/20</span>Seacoast Environmental Film Festival, Star Theater, Kittery, Maine. Screening at 9 a.m. Director David Abel will be there for a Q&A. More information <a target="_blank" rel="noopener" href="https://l.facebook.com/l.php?u=https%3A%2F%2Fkitterylandtrust.weebly.com%2Fseacoastenvironmentalfilmfestival.html%3Ffbclid%3DIwAR0b6UoN6lXxwiJrKGdcI2OyI407KXQbCzB9KsX2ILLmhR7kWnWtSkgrJFQ&h=AT0AyRvAJZmNfwQRiC6635vz9t38A0FZGYVFXu3HeML32rgSbNGQ2VaH5FU1BmSZhZ_LF4tcNu9dQqzfr6YrQTGogpsgl88ep9GwLyy7U6XqCXVS2XDucwaxM43XBd_nHkrzxMw" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/30/19</span>Water’s Edge Cinema, Provincetown, Mass. Screening at 3 p.m. Tickets and more information <a target="_blank" rel="noopener" href="https://l.facebook.com/l.php?u=https%3A%2F%2Fkitterylandtrust.weebly.com%2Fseacoastenvironmentalfilmfestival.html%3Ffbclid%3DIwAR0b6UoN6lXxwiJrKGdcI2OyI407KXQbCzB9KsX2ILLmhR7kWnWtSkgrJFQ&h=AT0AyRvAJZmNfwQRiC6635vz9t38A0FZGYVFXu3HeML32rgSbNGQ2VaH5FU1BmSZhZ_LF4tcNu9dQqzfr6YrQTGogpsgl88ep9GwLyy7U6XqCXVS2XDucwaxM43XBd_nHkrzxMw" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">11/6/19</span>Portland Museum of Art, Portland, Maine. Screening is part of Gulf of Maine 2050 International Symposium. Screening at 5 p.m., followed by a reception with Director David Abel. More information <a target="_blank" rel="noopener" href="https://www.gulfofmaine2050.org/home-2/activities/wednesday-night-movie-at-portland-museum-of-art/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">10/27/19</span>Yilan Green International Film Festival, Tiapei, Taiwan. More information <a target="_blank" rel="noopener" href="https://docs.tfi.org.tw/en/event/133" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">10/26/19</span>Friday Harbor Film Festival, San Juan Island, Wash. Screenings at 10 a.m. that Saturday and 1 p.m. that Sunday. Tickets and more information <a target="_blank" rel="noopener" href="https://www.fhff.org/portfolio/lobsterwars/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">9/10/19</span>Schoodic Institute at Acadia National Park, Winter Harbor, Maine. Dinner at 5:30 p.m. Free screening at 7 p.m. Director David Abel will be there for a Q&A. Tickets and more information <a target="_blank" rel="noopener" href="https://schoodicinstitute.org/event/lobster-war-dinner-and-the-movie/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">8/14/19</span>Havre de Grace Museum, Harvre de Grace, Maryland. Free screening at 7 p.m. Tickets and more information <a target="_blank" rel="noopener" href="http://www.explorehavredegrace.com/marinas-and-outdoors/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">8/6/19</span>The Brattle Theater, Cambridge, Mass. Free screening at 6:30 p.m. Director David Abel will be there for a Q&A. Tickets and more information <a target="_blank" rel="noopener" href="https://www.brattlefilm.org/2019/08/06/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/31/19</span>Woods Hole Film Festival, Woods Hole, Mass. Screening at 2 p.m. at the Lillie Auditorium. Tickets and more information <a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/LobsterWarTheFightOvertheWorldsRichestFishingGroun" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/10/19</span>Vermont Law School, South Royalton, Vt. Free screening at 7 p.m. in Oakes Hall. Director David Abel will be there for a Q&A. More information <a target="_blank" rel="noopener" href="https://www.vermontlaw.edu/news-and-events/newsroom/press-release/vermont-law-school-media-fellow-presents-new-acclaimed" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/06/19</span>Korea International Ocean Film Festival, Busan, South Korea. Screening at 4:30 p.m. More information <a target="_blank" rel="noopener" href="https://kioff.kr/20" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/15/19</span>Chatham Orpheum, Chatham, Mass. Screening at 10 a.m. Tickets and more information <a target="_blank" rel="noopener" href="https://chathamorpheum.org/special-events/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/04/19</span>Cape Ann Museum, Gloucester, Mass. Free screening at 7 p.m. Afterward, there will be a panel discussion with Arthur “Sooky” Sawyer, president of the Massachusetts Lobstermen’s Association; Mark Ring, chairman of the Gloucester Fisheries Commission and secretary of the Lobster Foundation of Massachusetts; and David Abel, director of the film. The discussion will be moderated by Gloucester Daily Times reporter Sean Horgan. More information <a target="_blank" rel="noopener" href="https://www.capeannmuseum.org/events/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/26/19</span>Firehouse Center for the Arts, Newburyport, Mass. Free reception with snacks, beer, and wine at 6 p.m. Screening at 7 p.m, followed by a panel discussion. Tickets and more information <a target="_blank" rel="noopener" href="https://www.firehouse.org/see-a-show/334-lobster-war" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/23/19</span>New Bedford Whaling Museum, New Bedford, Mass. Hosted by the New Bedford Fishing Heritage Center. Screening at 6 p.m. Tickets and more information <a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/programs/film-lobster-war-the-fight-over-the-worlds-richest-fishing-grounds/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/16/19</span>New Haven International Film Festival, New Haven, Conn. Screening at 10 a.m. at Gateway Community College. Tickets <a target="_blank" rel="noopener" href="https://filmfreeway.com/NewHavenFilmFestival/tickets" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/5/19</span>Cape Cinema, Dennis, Mass. Screening at 7 p.m. Director David Abel will be doing a Q&A afterward. Tickets and more information <a target="_blank" rel="noopener" href="https://capecinema.com/movie/lobster-war" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/5/19</span>Wilton Town Hall Theatre, Wilton, NH. Free screening at 4:30 p.m. More information <a target="_blank" rel="noopener" href="https://www.facebook.com/events/2937151642965504/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/28-29/19</span>Berkshire Museum, The Little Cinema. Pittsfield, Mass. Screenings on Sunday, 4/28, at 7 p.m. and Monday, 4/29, at 1:30 p.m. and 7 p.m. Tickets and more information <a target="_blank" rel="noopener" href="https://berkshiremuseum.org/little-cinema/weekly-films/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/27/19</span>Colonial Theater, Monadnock International Film Festival, Keene, N.H. Screening is at 11:45 a.m. (Director David Abel will be doing a Q&A.) Tickets and more information <a target="_blank" rel="noopener" href="https://www.moniff.org/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/23/19</span>Harvard Museum of Natural History, Cambridge, Mass. Screening at 6 p.m. (Director David Abel will be doing a Q&A.) Screening is free and open to the public, with free parking, too. More information <a target="_blank" rel="noopener" href="https://hmnh.harvard.edu/event/lobster-war" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/11/19</span>Portland Museum of Art, Portland, Maine. Screening at 5:30 p.m. Afterward, there will be a discussion with <a target="_blank" rel="noopener" href="https://www.gmri.org/about-us/who-we-are/staff/andrew-pershing-phd" target="_blank" rel="noopener">Andy Pershing</a>, chief scientific officer of the Gulf of Maine Research Institute. Tickets and more information <a target="_blank" rel="noopener" href="https://www.portlandmuseum.org/movies/lobster-war" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">3/31/19</span>Railroad Square Cinema, Waterville, Maine. Screening at 7:15 p.m. (Director David Abel will be doing a Q&A via Skype.) More information <a target="_blank" rel="noopener" href="http://www.railroadsquarecinema.com/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">3/30/19</span>Machias Performing Arts Center, Machias, Maine. Screening at 2 p.m. All proceeds donated to the Porter Memorial Library. More information <a target="_blank" rel="noopener" href="http://www.porter.lib.me.us/w/index.php/event/lobster-war-film-to-be-shown-in-machias-march-30/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/17/19</span>National Museum of Natural History, Environmental Film Festival in the Nation’s Capital, Washington, DC. Screening at 7 p.m. is free, but reservations are required. (Director David Abel will be doing a Q&A.) More information <a target="_blank" rel="noopener" href="https://dceff.org/film/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/10/19</span>International Ocean Film Festival, San Francisco, Calif. Screening at the Cowell Theater at 4 p.m. It Is the festival’s Closing Night Film. More information and tickets <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=428177~e4a285aa-8add-4fee-aafd-a5a3ae14f0f9&epguid=dc6880a7-8b25-42f8-8e2f-81ba6b54d9f8&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/06/19</span>WBUR’s CitySpace Theater, Boston, Mass. Screening at 6:30 p.m. via WBUR. (Director David Abel will be doing a Q&A afterward with WBUR Senior Producing Editor Barbara Moran.) Link for tickets <a target="_blank" rel="noopener" href="https://www.wbur.org/events/444718/lobster-war-screening-and-conversation" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/06/19</span>Nantucket Dreamland Theater, Nantucket, Mass. Screening at 6:30 p.m. Tickets and information <a target="_blank" rel="noopener" href="http://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=431663~0e99e4c5-4710-4b68-b03b-a86391e0755f&epguid=b7758a51-aa00-441e-a004-05c3288a7d06&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/02/19</span>Boothbay Harbor Theatre, Boothbay, Maine. Free screening and refreshments at 1:30 p.m. (There will be a Q&A afterward with Dr. Nick Record, a senior research scientist at the Bigelow Laboratory for Ocean Sciences.) More information <a target="_blank" rel="noopener" href="https://boothbaycinema.org/movies/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/27/19</span>Hutchinson Center, Belfast Maine. Free screening at 6 p.m. presented by the University of Maine and the Lobster Institute. Richard Wahle, director of the Lobster Institute, will introduce the film. More information <a target="_blank" rel="noopener" href="https://hutchinsoncenter.umaine.edu/2019/01/23/lobster-war-film/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/13/19</span>Grand Manan Community School, Grand Manan, New Brunswick. Organized by the Grand Manan Fishermen’s Association, the screening will be at 7:30 p.m., and by donation. All proceeds will be donated to the local cancer society. More information <a target="_blank" rel="noopener" href="https://www.facebook.com/events/1677784242322405/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/07/19</span>The Paramount, Bright Lights Film Series, Boston, Mass. Free screening presented by GlobeDocs and Emerson College. Screening at 7 p.m. (Producers David Abel and Andy Laub will be doing a Q&A afterward.) Information <a target="_blank" rel="noopener" href="http://web.emerson.edu/brightlights/2019/01/05/lobster-war-27-7pm/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">2/01/19</span>The Music Hall, Portsmouth, N.H. Screening will be at 7 p.m. (Director David Abel will be doing a Q&A afterward.) Tickets <a target="_blank" rel="noopener" href="https://www.themusichall.org/events/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/17/19</span>Lincoln County Community Theater, Damariscotta, Maine. Screenings at 2 p.m. and 7 p.m. Tickets <a target="_blank" rel="noopener" href="http://www.lcct.org/lobster-war-fight-over-worlds-richest-fishing-grounds-maine-theater-ev1395.aspx" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/13/19</span>Strand Theatre, Rockland, Maine. Screening at 3 p.m. Tickets <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/lobster-war-fight-over-worlds-richest-fishing-grounds" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/09/19</span>Woodstock Town Hall Theatre, Woodstock, Vermont. (Director David Abel will be doing a Q&A afterward.) Reception at 5 p.m. and film starts at 6 p.m. Tickets <a target="_blank" rel="noopener" href="https://pentanglearts.org/event/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">1/04/19-1/10/19: Cape Ann Cinema and Stage, Gloucester, Mass. Screenings, 7:30 p.m. Tickets <a target="_blank" rel="noopener" href="https://capeanncinema.com/advance-tickets/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/16/18</span>Criterion Theatre, Bar Harbor, Maine. Screening at 7 p.m. Tickets <a target="_blank" rel="noopener" href="https://criteriontheatre.showare.com/eventperformances.asp?evt=293" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/08/18</span>Martha’s Vineyard Film Society, Martha’s Vineyard, Mass. (Director David Abel will be doing a virtual Q&A via Skype.)Tickets <a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2018/11/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">11/30/18-12/2/18: Three days of screenings at the Stonington Opera House, Stonington, Maine. (Director David Abel will be there on Saturday night.) Tickets <a target="_blank" rel="noopener" href="https://www.operahousearts.org/shows-events-september" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">11/26/18-11/27/18: Cape Ann Cinema and Stage, Gloucester, Mass. Tickets <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/lobster-war-fight-over-worlds-richest-fishing-grounds" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/11/18</span>Tilley Hall, University of New Brunswick, Canada, Silverwave Film Festival. Tickets <a target="_blank" rel="noopener" href="https://swfilmfest.com/event/international-documentary-showcase-lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/7/18</span>Bethel Cinema, Bethel, Conn., Film Fest 52. Tickets <a target="_blank" rel="noopener" href="http://www.bethelcinema.com/filmfest52comingsoon.html" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/22/18</span>Cinema Village Theater, New York City, Wildlife Conservation Film Festival. Tickets <a target="_blank" rel="noopener" href="https://www.brownpapertickets.com/event/3586393" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/21/18</span>Mystic Luxury Cinemas, Mystic, Conn., Mystic Film Festival. Tickets <a target="_blank" rel="noopener" href="https://ticketing.us.veezi.com/purchase/23152?siteToken=mge4znwgfc85nzdrrr24h2pw0r" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/14/18</span>Coolidge Corner Theater, Brookline, Mass., GlobeDocs Film Festival. Tickets <a target="_blank" rel="noopener" href="https://filmfest.bostonglobe.com/film/lobster-war/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/14/18</span>3S Artspace, Portsmouth, NH, New Hampshire Film Festival in Portsmouth. Tickets <a target="_blank" rel="noopener" href="https://nhfilmfestival.com/films/lobster-war-fight-worlds-richest-fishing-grounds/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/13/18</span>Music Hall, Portsmouth, NH, New Hampshire Film Festival. Tickets <a target="_blank" rel="noopener" href="https://nhfilmfestival.com/films/lobster-war-fight-worlds-richest-fishing-grounds/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/11/18</span>Cape Ann Cinema and Stage, Gloucester, Mass., Doctoberfest. Tickets <a target="_blank" rel="noopener" href="https://capeanncinema.com/doctoberfest-documentary-film-festival/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/29/18</span>Alamo Theatre, Bucksport, Maine, International Maritime Film Festival. Tickets <a target="_blank" rel="noopener" href="https://www.maritimefilmfestival.com/tickets" target="_blank" rel="noopener">here</a>.</li>
+      </ul>
+      <div class="screenings-more-wrap">
+        <button type="button" class="poster-btn poster-btn-secondary" id="scr-toggle-btn" onclick="toggleScreenings()">Show all previous screenings</button>
+      </div>
+        </div>
+      <aside class="scr-photos-aside" aria-label="Screening photos">
+        <img src="../assets/scr-lobster-war-01.jpg" alt="Lobster War screening photo 1" onclick="openLightbox(10)" loading="lazy">
+        <img src="../assets/scr-lobster-war-02.jpg" alt="Lobster War screening photo 2" onclick="openLightbox(11)" loading="lazy">
+        <img src="../assets/scr-lobster-war-03.jpg" alt="Lobster War screening photo 3" onclick="openLightbox(12)" loading="lazy">
+      </aside>
+      </div>
+    </section>
+
+    <section class="film-section" id="press">
+      <h2>Press &amp; Reviews</h2>
+      <ul class="press-list">
+        <li><a href="https://www.bostonglobe.com/lifestyle/names/2018/10/11/lobster-war-will-close-out-globedocs-film-festival/NbIrCRC3AYzqqnH2nGNrIL/story.html" target="_blank" rel="noopener">‘Lobster War’ will close out GlobeDocs Film Festival</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="http://filmfest.bostonglobe.com/wp-content/uploads/2018/10/GLOBEDOCS-LOBSTERWAR-Final-100418-converted-1.pdf" target="_blank" rel="noopener">GlobeDocs</a><span class="press-host">filmfest.bostonglobe.com</span></li>
+<li><a href="http://mainetoday.com/movies-and-film/indie-film/lobster-war-tackles-global-issues-tiny-island-maine/" target="_blank" rel="noopener">Portland Press Herald</a><span class="press-host">mainetoday.com</span></li>
+<li><a href="https://www.gloucestertimes.com/news/fishing_industry_news/film-focuses-on-war-over-gray-zone-lobster/article_f2929044-f871-51c5-9a2f-cde770532c58.html" target="_blank" rel="noopener">Film focuses on war over Gray Zone lobster</a><span class="press-host">gloucestertimes.com</span></li>
+<li><a href="http://bangordailynews.com/2018/09/24/news/hancock/maine-film-fest-to-feature-documentary-on-lobster-war-border-dispute/" target="_blank" rel="noopener">Maine film fest to feature documentary on ‘Lobster War’ border dispute</a><span class="press-host">bangordailynews.com</span></li>
+<li><a href="http://www.capeandislands.org/post/lobster-war-climate-fueled-conflict#stream/0" target="_blank" rel="noopener">Lobster War: A Climate-fueled Conflict</a><span class="press-host">capeandislands.org</span></li>
+<li><a href="https://nenc.news/podcast/next-136-lobster-war-broadband-new-england/" target="_blank" rel="noopener">NEXT New England News Collaborative</a><span class="press-host">nenc.news</span></li>
+<li><a href="https://www.wbur.org/radioboston/2019/03/04/lobster-war-maine-gulf" target="_blank" rel="noopener">U.S. And Canadian Lobstermen At Odds Over Lucrative Waters In Gulf Of Maine</a><span class="press-host">wbur.org</span></li>
+<li><a href="https://www.centralmaine.com/2019/03/29/film-about-u-s-canada-lobster-conflict-to-be-shown-in-waterville/" target="_blank" rel="noopener">KLAW’s One Planet Radio</a><span class="press-host">centralmaine.com</span></li>
+<li><a href="https://medium.com/@jessicawolfrom/lobster-wars-aaff58e1707e" target="_blank" rel="noopener">Medium</a><span class="press-host">medium.com</span></li>
+<li><a href="https://www.capecodtimes.com/sports/20180919/fishing-around-film-examines-effects-of-climate-change" target="_blank" rel="noopener">Cape Cod Times</a><span class="press-host">capecodtimes.com</span></li>
+<li><a href="https://www.wcvb.com/article/indie-showcase-lobster-war/25729919" target="_blank" rel="noopener">Indie Showcase: Lobster War</a><span class="press-host">wcvb.com</span></li>
+<li><a href="https://www.vnews.com/Telling-Fish-Stories-in-Film-Print-22528821" target="_blank" rel="noopener">Film Notes: ‘Lobster War,’ Screening in Woodstock, Documents a Changing Fishery - Valley News</a><span class="press-host">vnews.com</span></li>
+<li><a href="https://www.mdislander.com/maine-news/gray-zone-fishing-conflict-is-lobster-war-film-focus" target="_blank" rel="noopener">Gray Zone fishing conflict is ‘Lobster War’ film focus</a><span class="press-host">mdislander.com</span></li>
+<li><a href="https://www.ellsworthamerican.com/living/living-entertainment/lobster-war-among-films-at-maritime-festival/" target="_blank" rel="noopener">“Lobster War” among films at maritime festival</a><span class="press-host">ellsworthamerican.com</span></li>
+<li><a href="https://archives.weru.org/boattalk/2018/12/boattalk-12-11-18/" target="_blank" rel="noopener">BoatTalk 12/11/18 | WERU 89.9 FM Blue Hill, Maine Local News and Public Affairs Archives</a><span class="press-host">archives.weru.org</span></li>
+<li><a href="https://www.boothbayregister.com/article/lobster-war-screen-lincoln-theater/112394" target="_blank" rel="noopener">‘Lobster War’ to screen at Lincoln Theater</a><span class="press-host">boothbayregister.com</span></li>
+<li><a href="https://www.downeastmaine.com/calendar/event/lobster-war-at-stonington-opera-house/2018-12-02/" target="_blank" rel="noopener">Downeast.com</a><span class="press-host">downeastmaine.com</span></li>
+<li><a href="http://islandadvantages.com/news/2018/nov/20/lobster-war-zones-in-on-us-canada-turf-dispute/#.W_t06JPYpE4" target="_blank" rel="noopener">Penobscot Bay Press</a><span class="press-host">islandadvantages.com</span></li>
+<li><a href="https://www.metro.us/things-to-do/boston/lobster-war" target="_blank" rel="noopener">Metro Boston</a><span class="press-host">metro.us</span></li>
+<li><a href="https://patch.com/massachusetts/brookline/lobster-war-documentary-screen-coolidge-corner-theatre" target="_blank" rel="noopener">‘Lobster War’ Documentary To Screen At Coolidge Corner Theatre</a><span class="press-host">patch.com</span></li>
+<li><a href="https://www.outsideonline.com/2345771/trailer-lobster-war" target="_blank" rel="noopener">Outside Online</a><span class="press-host">outsideonline.com</span></li>
+<li><a href="https://dailyfreepress.com/blog/2019/02/28/wbur-to-screen-award-winning-documentary-lobster-war/" target="_blank" rel="noopener">Machias Valley News Observer</a><span class="press-host">dailyfreepress.com</span></li>
+<li><a href="https://www.newburyportnews.com/news/local_news/lobster-war-screening-slated-sunday-at-firehouse/article_9b37e868-d16f-513f-9930-25c603e9aa23.html" target="_blank" rel="noopener">‘Lobster War’ screening slated Sunday at Firehouse | Local News | newburyportnews.com</a><span class="press-host">newburyportnews.com</span></li>
+<li><a href="https://simplecast.com/s/74604b73" target="_blank" rel="noopener">Podcast about film</a><span class="press-host">simplecast.com</span></li>
+<li><a href="https://sanford.duke.edu/articles/%E2%80%9Clobster-war%E2%80%9D-film-features-sanford-research-scholar-stephen-kelly" target="_blank" rel="noopener">Duke University</a><span class="press-host">sanford.duke.edu</span></li>
+<li><a href="https://nh1.com/nh1/its-usa-vs-canada-in-lobster-war-the-fight-over-the-worlds-richest-fishing-grounds/" target="_blank" rel="noopener">NH1</a><span class="press-host">nh1.com</span></li>
+<li><a href="http://www.thewesterlysun.com/News/Stonington/LOBSTER-WAR-to-make-Connecticut-premiere-at-the-Mystic-Film-Festival.html" target="_blank" rel="noopener">The Westerly Sun</a><span class="press-host">thewesterlysun.com</span></li>
+<li><a href="https://tugta.com/newengland/lobster-wars-in-maine/" target="_blank" rel="noopener">New England Times</a><span class="press-host">tugta.com</span></li>
+<li><a href="https://www.undercurrentnews.com/2018/10/11/lobster-war-documentary-to-debut-at-boston-film-festival/" target="_blank" rel="noopener">Undercurrent News</a><span class="press-host">undercurrentnews.com</span></li>
+      </ul>
+    </section>
+
+    <nav class="film-switcher" style="margin-top:2rem;border-top:1px solid rgba(148,163,184,0.16);border-bottom:none;padding:1.1rem 0 0;margin-bottom:0;" aria-label="All documentary films">
+      <a class="film-thumb-link" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link current" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+  </main>
+
+<footer style="margin-top:0.35rem;padding-top:1.15rem;" id="follow">
+    
+<div class="social-icons" aria-label="Navigation and Social Links">
+  <a href="../index.html" title="Return to Home Page" aria-label="Return to Home Page" class="home-pill">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+  </a>
+  <a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+  </a>
+  <a href="https://twitter.com/davabel" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener" title="Bluesky" aria-label="Bluesky">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+  </a>
+  <a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener" title="IMDb" aria-label="IMDb" class="imdb-badge">
+    IMDb
+  </a>
+</div>
+
+    <p>&copy; David Abel</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button type="button" class="lb-btn lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button type="button" class="lb-btn lb-prev" onclick="changePhoto(-1)" aria-label="Previous">&#10094;</button>
+    <img id="lb-img" src="" alt="Lobster War still">
+    <button type="button" class="lb-btn lb-next" onclick="changePhoto(1)" aria-label="Next">&#10095;</button>
+  </div>
+  <script>
+    const lbImages = ["../assets/still-lobster-war-01.jpg", "../assets/still-lobster-war-02.jpg", "../assets/still-lobster-war-03.jpg", "../assets/still-lobster-war-04.jpg", "../assets/still-lobster-war-05.jpg", "../assets/still-lobster-war-06.jpg", "../assets/still-lobster-war-07.jpg", "../assets/still-lobster-war-08.jpg", "../assets/still-lobster-war-09.jpg", "../assets/still-lobster-war-10.jpg", "../assets/scr-lobster-war-01.jpg", "../assets/scr-lobster-war-02.jpg", "../assets/scr-lobster-war-03.jpg"];
+    let currentIdx = 0;
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    function openLightbox(i) { currentIdx = i; lbImg.src = lbImages[currentIdx]; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function openLbDirect(src) { lbImg.src = src; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function closeLightbox() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+    function changePhoto(d) { currentIdx = (currentIdx + d + lbImages.length) % lbImages.length; lbImg.src = lbImages[currentIdx]; }
+    function nudgeCarousel(dx) {
+      const wrap = document.getElementById("stills-carousel");
+      const track = document.getElementById("stills-track");
+      if (!wrap || !track) return;
+      track.style.animation = "none";
+      wrap.scrollBy({ left: dx, behavior: "smooth" });
+    }
+    function toggleScreenings() {
+      const extras = document.querySelectorAll(".scr-extra");
+      const btn = document.getElementById("scr-toggle-btn");
+      const showing = extras[0] && extras[0].style.display !== "none";
+      extras.forEach(el => el.style.display = showing ? "none" : "");
+      btn.textContent = showing ? "Show all previous screenings" : "Show fewer screenings";
+    }
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") changePhoto(1);
+      if (e.key === "ArrowLeft") changePhoto(-1);
+    });
+    // Auto-move past screenings from Upcoming to Previous in real time
+    (function() {
+      const upList = document.querySelector(".screenings-list.is-upcoming");
+      if (!upList) return;
+      const now = new Date();
+      const todayISO = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+      const pastList = document.querySelector(".screenings-list:not(.is-upcoming)");
+      Array.from(upList.querySelectorAll("li[data-screening-date]")).forEach(li => {
+        if (li.getAttribute("data-screening-date") < todayISO && pastList) {
+          pastList.insertBefore(li, pastList.firstChild);
+        }
+      });
+      if (upList.children.length === 0) {
+        const h = upList.previousElementSibling;
+        if (h && h.classList.contains("upcoming")) h.style.display = "none";
+        upList.style.display = "none";
+      }
+    })();
+  </script>
+  <script src="../assets/site-search.js" defer></script>
+</body>
+</html>

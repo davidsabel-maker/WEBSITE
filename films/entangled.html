@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entangled — David Abel</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="films.css">
+</head>
+<body>
+<header>
+          <nav>
+            <a href="../index.html" class="logo-link" aria-label="David Abel Home">
+              <img src="../assets/abel-banner.png" alt="David Abel" class="logo-banner">
+            </a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+            <ul class="nav-links">
+              <li class="dropdown">
+                <a href="../bio.html">BIO &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../bio.html">Biography</a></li>
+                  <li><a href="../short-bio.html">Short Bio</a></li>
+                  <li><a href="../resume.html">Resume</a></li>
+                  <li><a href="../cv.html">Full CV</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../films/index.html">FILMS &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://davidabelfilms.vhx.tv/products" target="_blank" rel="noopener">Watch Films Here</a></li>
+                  <li><a href="../films/index.html">Trailers</a></li>
+                  <li><a href="../films/in-the-whale.html">In the Whale</a></li>
+                  <li><a href="../films/inundation-district.html">Inundation District</a></li>
+                  <li><a href="../films/the-petal-pusher.html">The Petal Pusher</a></li>
+                  <li><a href="../films/entangled.html">Entangled</a></li>
+                  <li><a href="../films/lobster-war.html">Lobster War</a></li>
+                  <li><a href="../films/gladesmen.html">Gladesmen</a></li>
+                  <li><a href="../films/sacred-cod.html">Sacred Cod</a></li>
+                  <li><a href="../films/undaunted.html">Undaunted</a></li>
+                  <li><a href="https://vimeo.com/65437032" target="_blank" rel="noopener">25.7: In Twice the Steps</a></li>
+                </ul>
+              </li>
+              <li><a href="../books.html">BOOKS</a></li>
+              <li class="dropdown">
+                <a href="../journalism.html">JOURNALISM &#9662;</a>
+                <ul class="dropdown-menu journalism-dropdown">
+                  <li><a href="../journalism.html"><strong>All Categories</strong></a></li>
+                  <li><a href="../category-first-person.html">First Person</a></li>
+                  <li><a href="../category-the-environment.html">The Environment</a></li>
+                  <li><a href="../category-oceans-and-fisheries.html">Oceans &amp; Fisheries</a></li>
+                  <li><a href="../category-climate-solutions.html">Climate Solutions</a></li>
+                  <li><a href="../category-toxic-chemicals.html">Toxic Chemicals</a></li>
+                  <li><a href="../category-marathon-bombings.html">Marathon Bombings</a></li>
+                  <li><a href="../category-the-pandemic.html">The Pandemic</a></li>
+                  <li><a href="../category-prisons.html">Prisons</a></li>
+                  <li><a href="../category-city-stories.html">City Stories</a></li>
+                  <li><a href="../category-the-homeless.html">The Homeless</a></li>
+                  <li><a href="../category-poverty.html">Poverty</a></li>
+                  <li><a href="../category-academia.html">Academia</a></li>
+                  <li><a href="../category-profiles-etc.html">Profiles, Etc.</a></li>
+                  <li><a href="../category-cuba.html">Cuba</a></li>
+                  <li><a href="../category-latin-america.html">Latin America</a></li>
+                  <li><a href="../category-kosovo-war.html">Kosovo War</a></li>
+                  <li><a href="../category-military.html">Military</a></li>
+                  <li><a href="../category-travel.html">Travel</a></li>
+                  <li><a href="../category-random.html">Random</a></li>
+                  <li><a href="../category-book-reviews.html">Book Reviews</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="../images.html">IMAGES &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="../images.html"><strong>All Photo Albums</strong></a></li>
+                  <li><a href="../album-selected-stills.html">Selected Stills</a></li>
+<li><a href="../travel-photos.html">Travel: Near &amp; Far</a></li>
+<li><a href="../album-wildlife.html">Wildlife</a></li>
+<li><a href="../album-portraits.html">Portraits</a></li>
+<li><a href="../album-skies.html">Skies</a></li>
+<li><a href="../album-sunsets-sunrises.html">Golden Hour</a></li>
+<li><a href="../album-flowers-etc.html">Flowers, etc.</a></li>
+<li><a href="../album-landscapes.html">Landscapes</a></li>
+<li><a href="../album-family.html">Family</a></li>
+<li><a href="../album-headshots-and-other-photos.html">Headshots and other photos</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#follow">FOLLOW &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener">Facebook</a></li>
+<li><a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener">Instagram</a></li>
+<li><a href="https://twitter.com/davabel" target="_blank" rel="noopener">X (Twitter)</a></li>
+<li><a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener">Bluesky</a></li>
+<li><a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener">IMDb</a></li>
+                </ul>
+              </li>
+              <li><a href="../contact.html">CONTACT</a></li>
+              <li class="nav-search-item"><button type="button" class="nav-search-btn" onclick="openSiteSearch()" aria-label="Search site" title="Search (Cmd+K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
+            </ul>
+          </nav>
+        </header>
+  <main class="container" style="max-width:1180px;margin:0 auto;padding:0.45rem 1.5rem 1.1rem;">
+    <nav class="film-switcher" aria-label="All documentary films">
+      <a class="film-thumb-link" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link current" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+
+    <nav class="film-jump-nav" aria-label="Jump to section">
+      <a class="film-jump-btn" href="#trailer">Trailer</a> <a class="film-jump-btn" href="#about">About</a> <a class="film-jump-btn" href="#stills">Stills</a> <a class="film-jump-btn" href="#awards">Awards</a> <a class="film-jump-btn" href="#blurbs">Blurbs</a> <a class="film-jump-btn" href="#filmmakers">Filmmakers</a> <a class="film-jump-btn" href="#screenings">Screenings</a> <a class="film-jump-btn" href="#press">Press</a>
+    </nav>
+
+    <section class="film-hero">
+      <div class="film-hero-poster">
+        <img src="../assets/hero-film-entangled.jpg" alt="Entangled title slide">
+      </div>
+      <div class="film-hero-info">
+        <h1>Entangled</h1>
+        <p class="film-subtle-meta">2020 &middot; 75 min</p>
+        <p class="film-logline">ENTANGLED is an award-winning, feature-length film about how climate change has accelerated a collision between one of the world’s most endangered species, North America’s most valuable fishery, and a federal agency mandated to protect both.</p>
+        <div class="film-cta-row">
+          <a href="#trailer" class="poster-btn poster-btn-primary">&#9654; Watch Trailer</a>
+          <a href="https://davidabelfilms.vhx.tv/products/entangled" target="_blank" rel="noopener" class="poster-btn poster-btn-secondary">Watch Full Film &#8599;</a>
+          <a href="https://www.entangled-film.com/" target="_blank" rel="noopener" class="poster-btn poster-btn-link">Original Film Site &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="trailer">
+      <h2>Official Trailer</h2>
+      <div class="film-trailer-box">
+        <iframe src="https://embed.vhx.tv/packages/267289?buy_btn=1&color=181717&vimeo=1" title="Entangled official trailer" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="film-section" id="about">
+      <h2>About the Film</h2>
+      <div class="film-about-body cols-2">
+      <p>ENTANGLED (75 minutes) chronicles the efforts to protect North Atlantic right whales from extinction, the impacts of those efforts on the lobster industry, and how the National Marine Fisheries Service has struggled to balance the vying interests.</p>
+      <p>There are now estimated to be fewer than 350 right whales, making them among the planet’s most endangered species. The main threat to their survival, scientists say: millions of lobster lines that stretch from New England up through Atlantic Canada, standard gear for North America’s most valuable fishery. Exacerbating that threat is climate change, which has sparked a collapse in the whale’s food supply in the warming waters of the Gulf of Maine, forcing them to search for food in areas where they had rarely been seen before. As a result, their population has been plummeting.</p>
+      <p>In recent years, deaths of right whales have spiked while births have fallen sharply. In 2018, no calves were born — an unprecedented observation — while the previous year, a record 17 were found dead. In 2019, 10 right whales died, the second most ever recorded. NOAA officials say the population can’t sustain more than a single premature death a year. At the current rate of decline, scientists say the whales could go extinct within 20 years.</p>
+      <p>Now, under pressure from lawsuits by environmental advocates to reduce right whale deaths, the federal government has been considering controversial regulations that pit the region’s politically powerful lobstermen against scientists and environmental advocates trying to save the whales. The proposed regulations, which could reduce lobster lines by half in much of the Gulf of Maine and harm the livelihoods of many lobstermen, has sparked a political backlash. The future of the iconic species hangs in the balance.</p>
+      <p>For more than a millennium, people have hunted the North Atlantic right whale. Large and laggardly — they can grow to 60 feet long and weigh more than 250,000 pounds — the whales would feed near shore, making easy targets. With valuable stores of blubber, and a tendency to float after being killed, that’s how they earned their name: They were considered the “right” whale to kill.</p>
+      <p>Basques pursued them in Medieval Times. Early settlers of the United States recorded seeing right whales before landing at Plymouth Rock, with some aboard pining to hunt them. The Pilgrims built an industry out of the whale’s blubber. On one winter day in 1700, for example, 29 right whales were hunted and killed off Cape Cod.</p>
+      <p>The oil from right whale blubber lighted homes and brought great wealth to New England. By the time hunting of the mammals was banned in 1935, there were few right whales left. Scientists estimate there was once as many as 20,000 right whales. In 2020, there were estimated to be 336 whales left, with only about 85 reproductive females.</p>
+      <p>Risks today include noise, pollution, and large ships. But scientists say the greatest danger to right whales comes from millions of fishing lines — mainly those that run from surface buoys to lobster pots or crab traps at the bottom — creating a lethal obstacle course in their feeding grounds.</p>
+      <p>Between 2010 and 2019, the vast majority of deaths were attributed to entanglements, which can drown the whales quickly or kill them slowly by impairing their ability to feed. Moreover, nearly all right whales have scars from fishing gear. When caught in the gear, the whales tend to worsen the problem by spinning around in an often-futile effort to escape.</p>
+      <p>The decline of right whales comes as the Gulf of Maine has been <a target="_blank" rel="noopener" href="https://eos.org/features/why-is-the-gulf-of-maine-warming-faster-than-99-of-the-ocean" target="_blank" rel="noopener">warming faster</a> than nearly any other body of water on the planet. Since 2010, the temperature in the Gulf of Maine has been above average <a target="_blank" rel="noopener" href="https://www.gmri.org/stories/2020-gulf-maine-warming-update/" target="_blank" rel="noopener">92 percent of the time</a>, and at “heatwave” levels for 55 percent of the time.</p>
+      <p>That has led to a collapse in the population of calanus, a small crustacean that is the whales’ main source of food. Recent studies have found that calanus colonies have declined by as much as 90 percent in parts of the Gulf of Maine. As a result, the whales have been migrating north in search of new food sources, making it harder to protect them. In 2017, right whales were recorded for the first time in large numbers in the Gulf of St. Lawrence in Canada. Twelve died there, many of them from entanglements in fishing lines. In 2019, nine of the deaths were in Canadian waters. The 10th death, found off the coast of New York, was last seen entangled in fishing gear in the Gulf of St. Lawrence.</p>
+      <p>Officials in both countries are searching for ways to protect the whales. Canada has imposed a raft of new regulations, including closing off some migration routes and feeding grounds to ship traffic and fishing. In the United States, in addition to the proposal to reduce lobster lines, officials are considering requiring lobstermen to use weaker rope, which would be more likely to break if a whale becomes entangled. Both countries are also testing a new technology that could dampen the conflict and secure a brighter future for right whales: ropeless fishing systems that use remote-controlled, balloon-like devices to bring traps to the surface.</p>
+      <p>But the potential remedies are controversial: Lobstermen say they would be too expensive and risk wrecking their livelihoods. They have launched an aggressive campaign to fight the proposals, holding rallies and using their political power to sway decision-makers.</p>
+      <p>This 75-minute film has become more urgent in the wake of a landmark report in 2019 by the United Nations that found more than a million species are at risk of extinction by the end of the century. North Atlantic right whales are at the top of that list.</p>
+      <p>ENTANGLED was made with support from the <a target="_blank" rel="noopener" href="https://pulitzercenter.org/projects/entangled-race-save-right-whales-extinction" target="_blank" rel="noopener">Pulitzer Center,</a> the <a target="_blank" rel="noopener" href="https://www.lef-foundation.org/MovingImageFund/MovingImageFundGrantsDirectory/tabid/230/g/1369/Default.aspx" target="_blank" rel="noopener">LEF Foundation</a>, the <a target="_blank" rel="noopener" href="https://www.gmri.org/stories/2020-gulf-maine-warming-update/" target="_blank" rel="noopener">Society of Environmental Journalists’</a> <a target="_blank" rel="noopener" href="https://www.gmri.org/stories/2020-gulf-maine-warming-update/" target="_blank" rel="noopener">Fund for Environmental Journalism</a>, and<a target="_blank" rel="noopener" href="https://www.bostonglobe.com/?p1=GN_TodaysGlobe" target="_blank" rel="noopener">The Boston Globe</a>.</p>
+      </div>
+    </section>
+
+    <section class="film-section" id="stills">
+      <h2>Stills</h2>
+      <div class="stills-carousel-shell">
+        <button type="button" class="carousel-btn prev" onclick="nudgeCarousel(-360)" aria-label="Scroll left">&#10094;</button>
+        <div class="stills-carousel-wrap" id="stills-carousel">
+          <div class="stills-carousel-track" id="stills-track">
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1"><img src="../assets/still-entangled-01.jpg" alt="Entangled still 1" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2"><img src="../assets/still-entangled-02.jpg" alt="Entangled still 2" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3"><img src="../assets/still-entangled-03.jpg" alt="Entangled still 3" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4"><img src="../assets/still-entangled-04.jpg" alt="Entangled still 4" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5"><img src="../assets/still-entangled-05.jpg" alt="Entangled still 5" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6"><img src="../assets/still-entangled-06.jpg" alt="Entangled still 6" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7"><img src="../assets/still-entangled-07.jpg" alt="Entangled still 7" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8"><img src="../assets/still-entangled-08.jpg" alt="Entangled still 8" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9"><img src="../assets/still-entangled-09.jpg" alt="Entangled still 9" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10"><img src="../assets/still-entangled-10.jpg" alt="Entangled still 10" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(10)" aria-label="View still 11"><img src="../assets/still-entangled-11.jpg" alt="Entangled still 11" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(11)" aria-label="View still 12"><img src="../assets/still-entangled-12.jpg" alt="Entangled still 12" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1" tabindex="-1"><img src="../assets/still-entangled-01.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2" tabindex="-1"><img src="../assets/still-entangled-02.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3" tabindex="-1"><img src="../assets/still-entangled-03.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(3)" aria-label="View still 4" tabindex="-1"><img src="../assets/still-entangled-04.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(4)" aria-label="View still 5" tabindex="-1"><img src="../assets/still-entangled-05.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(5)" aria-label="View still 6" tabindex="-1"><img src="../assets/still-entangled-06.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(6)" aria-label="View still 7" tabindex="-1"><img src="../assets/still-entangled-07.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8" tabindex="-1"><img src="../assets/still-entangled-08.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9" tabindex="-1"><img src="../assets/still-entangled-09.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10" tabindex="-1"><img src="../assets/still-entangled-10.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(10)" aria-label="View still 11" tabindex="-1"><img src="../assets/still-entangled-11.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(11)" aria-label="View still 12" tabindex="-1"><img src="../assets/still-entangled-12.jpg" alt="" loading="lazy"></button>
+          </div>
+        </div>
+        <button type="button" class="carousel-btn next" onclick="nudgeCarousel(360)" aria-label="Scroll right">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="film-section" id="awards">
+      <h2>Awards &amp; Honors</h2>
+      <p class="awards-prose">The film, by the makers of Lobster War and Sacred Cod, won a Jackson Wild award, known as the Oscars of nature films. It also won Best Feature Film at the International Wildlife Film Festival, Best Conservation Film at the International Ocean Film Festival, and the John de Graaf Environmental Filmmaking Award at the Wild & Scenic Film Festival. In 2022, it was nominated for a national Emmy award.</p>
+    </section>
+
+    <section class="film-section" id="blurbs">
+      <h2>Critical Praise</h2>
+      <div class="blurbs-grid">
+      <div class="blurb-card">
+        <blockquote>“A brilliant and truly outstanding film, profoundly disturbing, laying out the evidence on the role that humanity continues to play in their demise, and shining a light on how we hold the fate of these incredible creatures in our hands.”</blockquote>
+        <cite>— Peter J. Auster, research professor emeritus, Department of Marine Sciences, University of Connecticut</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“A brilliant film that brings the difficult conversations to the forefront, while encouraging a solutions-based approach by all sides that is urgently needed to help save our marine life, our oceans, and ultimately ourselves … [The film] presents the current plight of the North Atlantic Right Whale with a balanced perspective showcasing the complex and disturbing effects of climate change and human interaction on an already endangered species.”</blockquote>
+        <cite>— Ana Blanco, executive director, International Ocean Film Festival</cite>
+      </div>
+      <div class="blurb-card">
+        <blockquote>“Beyond phenomenal … a tremendously excellent job with this film. It’s powerful, thought-provoking, and sure to make a difference.”</blockquote>
+        <cite>— Kim Kirchberg-Sawicki, Fullbright fellow, University of Connecticut</cite>
+      </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="filmmakers">
+      <h2>The Filmmakers</h2>
+      <div class="filmmaker-grid count-4">
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="../bio.html"><img class="filmmaker-avatar" src="../assets/headshot-beach-color.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="David Abel" loading="lazy"><h3>David Abel</h3></a>
+        <p>award-winning reporter covering fisheries and environmental issues for The Boston Globe, and professor of the practice at Boston University.</p>
+        <a class="filmmaker-link" href="../bio.html">David Abel Bio &#8599;</a>
+      </div>
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener"><img class="filmmaker-avatar" src="../assets/fm-lw-01.jpg" style="object-position:center 18%;object-fit:cover;background:#0f172a;" alt="Andy Laub" loading="lazy"><h3>Andy Laub</h3></a>
+        <p>Founder and director of Andy Laub Films, whose documentary work spans nature, science, and environmental storytelling across North America.</p>
+        <a class="filmmaker-link" href="https://www.andylaubfilms.com/" target="_blank" rel="noopener">andylaubfilms.com &#8599;</a>
+      </div>
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="https://www.entangled-film.com/filmmakers" target="_blank" rel="noopener"><img class="filmmaker-avatar" src="../assets/fm-ent-03.jpg" style="object-position:35% 20%;object-fit:cover;background:#0f172a;" alt="Lise Balk King" loading="lazy"><h3>Lise Balk King</h3></a>
+        <p>Documentary filmmaker and communications strategist specializing in applying media tools for public policy, education, and social change.</p>
+        <a class="filmmaker-link" href="https://www.entangled-film.com/filmmakers" target="_blank" rel="noopener">entangled-film.com &#8599;</a>
+      </div>
+      <div class="filmmaker-card">
+        <a class="filmmaker-head" href="https://www.entangled-film.com/filmmakers" target="_blank" rel="noopener"><img class="filmmaker-avatar" src="../assets/fm-ent-04.jpg" style="object-position:78% 28%;object-fit:cover;background:#0f172a;" alt="Giulia Campos" loading="lazy"><h3>Giulia Campos</h3></a>
+        <p>Documentary filmmaker trained at Emerson College who has reported on immigration, homelessness, hate crimes, and environmental issues.</p>
+        <a class="filmmaker-link" href="https://www.entangled-film.com/filmmakers" target="_blank" rel="noopener">entangled-film.com &#8599;</a>
+      </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="screenings">
+      <h2>Screenings</h2>
+      <div class="screenings-layout">
+        <div class="screenings-main">
+      <div class="scr-subheading">Previous Screenings</div>
+      <ul class="screenings-list">
+        <li><span class="scr-date">10/22/26</span><a href="https://mitmuseum.mit.edu/programs/film-screening-entangled" target="_blank" rel="noopener">MIT Museum</a>, 7–9 p.m. in Cambridge, Mass. Part of the museum’s OCEANS program, followed by a conversation and Q&amp;A with Director David Abel and Erica Fuller, Senior Counsel in the Ocean Program at the Conservation Law Foundation.</li>
+        <li><span class="scr-date">6/08/22</span>World Whale Film Festival, Hawaii. Tickets available <a target="_blank" rel="noopener" href="https://www.pacificwhale.org/filmfest/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/30/22</span>Colonial Theatre in Belfast, Maine. In-person screening of film starts at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://colonialtheater.com/event/entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">10/19-21/21</span><a target="_blank" rel="noopener" href="https://online.watchandknow.cz/" target="_blank" rel="noopener">Prague Science Film Festival</a> in the Czech Republic.</li>
+        <li><span class="scr-date">10/9-17/21</span><a target="_blank" rel="noopener" href="https://www.alteff.in/" target="_blank" rel="noopener">All Living Things Environmental Film Festival</a> in India.</li>
+        <li><span class="scr-date">10/1-5/21</span><a target="_blank" rel="noopener" href="https://www.patagoniaecofilmfest.com/" target="_blank" rel="noopener">International Environmental Film Festival of Patagonia in Argentina</a>.</li>
+        <li><span class="scr-date">9/30/21</span><a target="_blank" rel="noopener" href="https://matsalufilm.ee/en" target="_blank" rel="noopener">Matsalu Nature Film Festival</a> in Estonia.</li>
+        <li><span class="scr-date">8/21/21</span><a target="_blank" rel="noopener" href="https://www.newburyportmovies.com/entangled" target="_blank" rel="noopener">The Screening Room in Newburyport, Mass</a>. In-person screening of the film starts at 4 p.m., followed by a Q&A with David Abel. Tickets available <a target="_blank" rel="noopener" href="https://www.newburyportmovies.com/entangled" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/25/21</span><a target="_blank" rel="noopener" href="https://www.capecinema.com/movie/entangled" target="_blank" rel="noopener">Cape Cinema</a>. In-person screening at the theater in Dennis, Cape Cod. There will be a conversation after the film with Director David Abel; Rob Martin, the Cape Cod lobsterman; and Stormy Mayo of the Center for Coastal Studies. Tickets are available <a target="_blank" rel="noopener" href="https://www.newburyportmovies.com/entangled" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">7/24/21</span><a target="_blank" rel="noopener" href="https://lincolntheater.net/presents/mcff-feature-entangled-with-guest-director-david-abel-7pm/" target="_blank" rel="noopener">Midcoast Film Festival in Maine</a>. In-person screening will be held at 7 p.m. at the Lincoln Theater. Afterward, Director David Abel will take questions in a virtual appearance. Tickets are available <a target="_blank" rel="noopener" href="https://lincolntheater.net/presents/mcff-feature-entangled-with-guest-director-david-abel-7pm/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/12/21</span><a target="_blank" rel="noopener" href="https://sedonafilmfestival.com/new-festival-dates-2021/" target="_blank" rel="noopener">Sedona International Film Festival</a>. The festival will be a mix of in-person and virtual screenings. Tickets will be available <a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2021/05/mveff-2021-entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">6/5/21</span><a target="_blank" rel="noopener" href="https://www.bluewaterfilmfestival.org/" target="_blank" rel="noopener">Blue Water Film Festival</a>. Tickets are available <a target="_blank" rel="noopener" href="https://www.goelevent.com/bluewaterfilmfestival/e/Search" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/29/21</span><a target="_blank" rel="noopener" href="https://lincolntheater.net/presents/mcff-feature-entangled-with-guest-director-david-abel-7pm/" target="_blank" rel="noopener">Martha’s Vineyard Environmental Film Festival</a>. This in-person screening will be held at the Vineyard’s Film Center. Director David Abel will be there for a Q&A after the film. Tickets are available <a target="_blank" rel="noopener" href="https://mvfilmsociety.com/2021/05/mveff-2021-entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/21/21</span><a target="_blank" rel="noopener" href="https://whale.org/" target="_blank" rel="noopener">Ocean Alliance</a>. The virtual screening will be followed by a panel discussion with Director David Abel; Roger Payne and Iain Kerr of Ocean Alliance; Richard Riels, founder of SMELTS; Rob Martin, Cape Cod lobsterman; and Peter Corkeron, a senior scientist at the New England Aquarium. The event starts at 7 p.m. Register <a target="_blank" rel="noopener" href="https://sedonafilmfestival.com/new-festival-dates-2021/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/6/21</span><a target="_blank" rel="noopener" href="https://www.whoi.edu/" target="_blank" rel="noopener">Woods Hole Oceanographic Institution</a>. Michael Moore, director of WHOI’s Marine Mammal Center will join Director David Abel for a live conversation about the film and right whales. The virtual event starts at 7 p.m. Register for it <a target="_blank" rel="noopener" href="https://us.e-activist.com/page/email?mid=4150440f195c4a5d92cd583aa505f583" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">5/1/21</span><a target="_blank" rel="noopener" href="https://www.themusichall.org/" target="_blank" rel="noopener">The Music Hall</a>. A rare in-person screening of the film at this beautiful, historic theater in Portsmouth, NH. Director David Abel will be there to answer questions after the screening, which starts at 7 p.m. Tickets are available <a target="_blank" rel="noopener" href="https://www.themusichall.org/events/entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/23/21</span><a target="_blank" rel="noopener" href="https://www.wgbh.org/events/ask-the-expert-climate-change-virtual" target="_blank" rel="noopener">GBH Ask the Expert</a>. Director David Abel will answer questions about climate change and the film at noon. Register <a target="_blank" rel="noopener" href="https://www.wgbh.org/events/ask-the-expert-climate-change-virtual" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/22/21</span><a target="_blank" rel="noopener" href="https://worldchannel.org/episode/local-usa-entangled/?asset_slug=local-usa-entangled-trailer" target="_blank" rel="noopener">PBS World Channel</a>. A 54-minute version of the film will be broadcast to a national audience. More information <a target="_blank" rel="noopener" href="https://worldchannel.org/episode/local-usa-entangled/?asset_slug=local-usa-entangled-trailer" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/22/21</span><a target="_blank" rel="noopener" href="https://www.eventbrite.com/e/entangled-tickets-145918144097" target="_blank" rel="noopener">Livable Planet Film Festival</a>. Tickets are available <a target="_blank" rel="noopener" href="https://livableplanet2021.eventive.org/films/60490366fe834600521b83f9" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/19/21</span><a target="_blank" rel="noopener" href="https://www.umb.edu/news_events_media/events/entangled_film_screening_and_discussion" target="_blank" rel="noopener">University of Massachusetts Boston</a>. Tickets are available <a target="_blank" rel="noopener" href="https://www.umb.edu/news_events_media/events/entangled_film_screening_and_discussion" target="_blank" rel="noopener">here</a>. A discussion will follow the virtual screening with Director David Abel, Charles “Stormy” Mayo of the Center for Coastal Studies, and Laura Ganley of the New England Aquarium. The event will be moderated by Living on Earth reporter, Bobby Bascomb.</li>
+        <li>4/18/21 and 4/24/21: <a target="_blank" rel="noopener" href="https://earthx.org/film/" target="_blank" rel="noopener">EarthXFilm Festival</a>. Tickets will be available <a target="_blank" rel="noopener" href="https://earthx.org/film/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/17/21</span><a target="_blank" rel="noopener" href="https://environment.harvard.edu/event/entangled-film-screening-green-conversation" target="_blank" rel="noopener">International Wildlife Film Festival</a>. Tickets will be available <a target="_blank" rel="noopener" href="https://wildlifefilms.org/" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/15/21</span><a target="_blank" rel="noopener" href="http://intloceanfilmfest.org/" target="_blank" rel="noopener">International Ocean Film Festival</a>. Tickets will be available <a target="_blank" rel="noopener" href="http://intloceanfilmfest.org/ioff2021" target="_blank" rel="noopener">here</a>.</li>
+        <li><span class="scr-date">4/15/21</span><a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/" target="_blank" rel="noopener">New Bedford Whaling Museum</a> and <a target="_blank" rel="noopener" href="https://jpmovienight.org/" target="_blank" rel="noopener">JP Movie Night</a>. Tickets are available <a target="_blank" rel="noopener" href="https://www.eventbrite.com/e/entangled-tickets-145918144097" target="_blank" rel="noopener">here</a>. Director David Abel will take part in a Q&A after the screening.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/24-28/21</span><a target="_blank" rel="noopener" href="https://conservationfilmfest.org/" target="_blank" rel="noopener">American Conservation Film Festival</a>. Tickets for online screenings are available <a target="_blank" rel="noopener" href="https://2021festival.eventive.org/films/entangled-5fd38a91b0b24e025203e1a9" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/20/21</span><a target="_blank" rel="noopener" href="https://dceff.org/" target="_blank" rel="noopener">The Environmental Film Festival in the Nation’s Capital</a>. Tickets are available <a target="_blank" rel="noopener" href="https://watch.eventive.org/dceff2021/play/6037c30dca7fe30074b29506" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">3/8/21-3/10/21: <a target="_blank" rel="noopener" href="http://www.ocmdfilmfestival.com/" target="_blank" rel="noopener">Ocean City Film Festival</a>. Tickets for online screenings are available <a target="_blank" rel="noopener" href="http://www.ocmdfilmfestival.com/schedule--film-guide.html" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">3/3/21</span><a target="_blank" rel="noopener" href="https://environment.harvard.edu/event/entangled-film-screening-green-conversation" target="_blank" rel="noopener">Harvard University Center for the Environment</a>. Register for the screening <a target="_blank" rel="noopener" href="https://environment.harvard.edu/event/entangled-film-screening-green-conversation" target="_blank" rel="noopener">here</a>. After the online screening a panel discussion will include the director, David Abel; Jeremy Jackson of Scripps Institution of Oceanography; Kelly Kryc of the New England Aquarium; and Daniel Schrag, director of the Harvard University Center for the Environment.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/14-24/21</span><a target="_blank" rel="noopener" href="https://wsff.eventive.org/welcome" target="_blank" rel="noopener">Wild & Scenic Film Festival</a>. Tickets for online screenings will be available <a target="_blank" rel="noopener" href="https://wsff.eventive.org/films/5fae1bcfa382f9003e2a32b0" target="_blank" rel="noopener">here</a>. An online Q&A with Director David Abel will be held on 1/15 at 9 pm EST. Tune in <a target="_blank" rel="noopener" href="https://watch.eventive.org/wsff/play/5faec217b81cfa006a658012" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">1/15-17/21</span><a target="_blank" rel="noopener" href="https://www.porelclima.cl/eurocinema/" target="_blank" rel="noopener">Por El Clima</a> in Chile. The film will be shown with subtitles in Spanish. Tickets for online screenings for this festival in Chile will be available <a target="_blank" rel="noopener" href="https://www.porelclima.cl/eurocinema/" target="_blank" rel="noopener">here</a>. It will also feature a Q&A in Spanish with Director David Abel.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/11/20</span>University of Maine’s Hutchinson Center. Tickets available <a target="_blank" rel="noopener" href="https://hutchinsoncenter.umaine.edu/event/entangled-film-screening/" target="_blank" rel="noopener">here</a>. After the online screening, a panel of industry experts and researchers will participate in a Q&A moderated by Dr. Rick Wahle of UMaine’s Lobster Institute. Additional panelists are Kristan Porter from the Maine Lobstermen’s Association, Steve Train from the Atlantic States Marine Fisheries Commission, and UMaine researchers Chris Tremblay and Nathan Willse.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/05/20</span>Nantucket Dreamland. Screening *at theater* starts at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=687784~0e99e4c5-4710-4b68-b03b-a86391e0755f&epguid=b7758a51-aa00-441e-a004-05c3288a7d06&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/04/20</span><a target="_blank" rel="noopener" href="https://whaleweek.org/home" target="_blank" rel="noopener">Whale Week</a> and Oceana. Register <a target="_blank" rel="noopener" href="https://oceana-org.zoom.us/webinar/register/WN_EozOGiI2TJeQBEnmg1svyQ" target="_blank" rel="noopener">here</a> for tickets. There will be a discussion at 5 p.m. with Whale Week co-founder Paulita Bennett-Martin; Clay George, a senior biologist with the Georgia Department of Natural Resources; Gib Brogan of Oceana; and David Abel, the director.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">12/01/20</span>New England Aquarium and GlobeDocs. More information <a target="_blank" rel="noopener" href="https://globedocspresentsentangled.splashthat.com/" target="_blank" rel="noopener">here</a>. Tickets will be available soon. Screening will be followed by an online discussion with Peter Corkeron, chair of the Kraus Marine Mammal Conservation Program at the Anderson Cabot Center for Ocean Life; Erica Fuller, senior attorney at the Conservation Law Foundation; Rob Martin, a commercial fisherman with the South Shore Lobstermen’s Association; and David Abel, the director.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/30/20</span>Blue Ocean Society for Marine Conservation. Tickets available <a target="_blank" rel="noopener" href="http://www.blueoceansociety.org/blog/entangled-film-screening-november-30/" target="_blank" rel="noopener">here</a>. Screening will begin at 7 p.m., with a Q&A afterward with director David Abel.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/17/20</span>Harvard Museum of Natural History. Tickets available <a target="_blank" rel="noopener" href="https://hmnh.harvard.edu/event/entangled" target="_blank" rel="noopener">here</a>. Screening will begin at 6 p.m., with a Q&A afterward with director David Abel.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/15-16/20</span>Right Whale Festival and Clearwater Marine Aquarium. Tickets available <a target="_blank" rel="noopener" href="https://www.meetup.com/Wild-Amelia/events/274469449/" target="_blank" rel="noopener">here</a>. There will be an online discussion at 6:30 p.m. with director David Abel and and scientists from the Florida Fish and Wildlife Conservation Commission and the Clearwater Marine Aquarium Research Institute. Register for Zoom conversation <a target="_blank" rel="noopener" href="https://us02web.zoom.us/meeting/register/tZwufuyvqDspG93zTsWO-0pJxwiDptX6L7q0" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/14/20</span><a target="_blank" rel="noopener" href="https://berkshiremuseum.org/programs/" target="_blank" rel="noopener">Berkshire Museum</a>. An online Q&A with director David Abel will begin at 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://explore.berkshiremuseum.org/events/earth-expo-2020/entangled-film-screening-and-director-qa" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/14/20</span><a target="_blank" rel="noopener" href="https://dceff.org/" target="_blank" rel="noopener">The Environmental Film Festival in the Nation’s Capital</a>. Tickets available <a target="_blank" rel="noopener" href="https://dceff.org/fall-showcase/" target="_blank" rel="noopener">here</a>. There will be a Q&A hosted by the Pulitzer Center at 4 p.m. Sign up <a target="_blank" rel="noopener" href="https://pulitzercenter.org/event/entangled-documentary-screening-and-conversation" target="_blank" rel="noopener">here</a> to take part.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/13/20</span><a target="_blank" rel="noopener" href="https://www.whalingmuseum.org/whales-today/current-threats/" target="_blank" rel="noopener">New Bedford Whaling Museum</a>. Screening and Q&A with director David Abel, from 7 p.m. to 9 p.m. Tickets available <a target="_blank" rel="noopener" href="https://www.calendarwiz.com/calendars/popup.php?op=view&id=146094387&crd=nbwmcalendar" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/12/20</span>Nantucket Dreamland Drive-in. Screening starts after 7 p.m. Tickets available <a target="_blank" rel="noopener" href="https://prod3.agileticketing.net/WebSales/pages/info.aspx?evtinfo=685644~0e99e4c5-4710-4b68-b03b-a86391e0755f&epguid=b7758a51-aa00-441e-a004-05c3288a7d06&" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">11/10/20</span><a target="_blank" rel="noopener" href="https://www.narwc.org/agenda.html" target="_blank" rel="noopener">Silver Wave Film Festival</a> in New Brunswick, Canada. An online Q&A with director David Abel will be held at 7:20 p.m. Tickets are available <a target="_blank" rel="noopener" href="https://watch.eventive.org/silverwave2020/play/5f7f399652341201365622da" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">11/5/20-11/14/20: <a target="_blank" rel="noopener" href="https://www.moniff.org/" target="_blank" rel="noopener">Monadnock Film Festival</a>. Tickets available <a target="_blank" rel="noopener" href="https://www.moniff.org/entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/27/20</span><a target="_blank" rel="noopener" href="https://www.narwc.org/agenda.html" target="_blank" rel="noopener">North Atlantic Right Whale Consortium</a>. Those registered for the annual meeting will be able to view the film. There will be a Q&A with the director the following day.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/22/20</span><a target="_blank" rel="noopener" href="https://www.espadvisor.com/oceanblue" target="_blank" rel="noopener">Ocean Blue Happy Hour</a> and <a target="_blank" rel="noopener" href="https://www.coastalnewstoday.com/all-podcasts" target="_blank" rel="noopener">American Shoreline Podcast Network</a>. There will be a panel discussion afterward that will include the director and others in the film. Tickets <a target="_blank" rel="noopener" href="https://www.espadvisor.com/event-details/entangled-film-screening-discussion-2" target="_blank" rel="noopener">here</a>. (POSTPONED)</li>
+        <li class="scr-extra" style="display:none;">10/21-10/29/20: <a target="_blank" rel="noopener" href="http://intloceanfilmfest.org/" target="_blank" rel="noopener">International Ocean Film Festival</a>. An online Q&A with director David Abel will be held on 10/29 at 6 p.m. PST and 9 p.m. EST. Tickets available <a target="_blank" rel="noopener" href="http://intloceanfilmfest.org/events/entangled" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/25/20</span><a target="_blank" rel="noopener" href="http://mysticfilmfestival.com/" target="_blank" rel="noopener">Mystic Film Festival</a>. Entangled will be the Closing Night Film of the festival. There will be an in-person screening, where director David Abel will be hosting a Q&A afterward. Tickets available <a target="_blank" rel="noopener" href="https://mysticfilmfestival.com/portfolio-item/entangled/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/23/20</span>The Strand and Bigelow Labs. Join a panel discussion about the film featuring Bigelow scientist Nick Record <a target="_blank" rel="noopener" href="https://dceff.org/fall-showcase/" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">10/15/20-10/25/20: <a target="_blank" rel="noopener" href="http://www.fhff.org" target="_blank" rel="noopener">Friday Harbor Film Festival</a>. An online Q&A with director David Abel will be held on 10/24 at 9 p.m. EST.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">10/15/20</span><a target="_blank" rel="noopener" href="https://pentanglearts.org/event/entangled/" target="_blank" rel="noopener">Pentangle Arts</a> and Vermont’s Upper Valley Climate Change & Sustainability Film Series will host a virtual screening at 6:30 p.m. An online Q&A with director David Abel will begin immediately afterward. Register for tickets <a target="_blank" rel="noopener" href="http://www.fhff.org" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">10/2/20-10/23/20: <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/" target="_blank" rel="noopener">The Strand Theatre</a> in Rockland, Maine. Tickets available <a target="_blank" rel="noopener" href="https://www.rocklandstrand.com/event/virtual-entangled" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/30/20</span><a target="_blank" rel="noopener" href="https://mainefilmcenter.org/" target="_blank" rel="noopener">Maine Film Center</a>. An online Q&A with director David Abel will be held at 7:30 p.m. Tickets available <a target="_blank" rel="noopener" href="https://www.railroadsquarecinema.com/films/entangled" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">9/30/20-10/4/20: <a target="_blank" rel="noopener" href="https://filmfest.bostonglobe.com/" target="_blank" rel="noopener">GlobeDocs Film Festival</a>. Tickets available <a target="_blank" rel="noopener" href="https://globedocs2020.eventive.org/films/5f455b7be87c9f00876b48ff" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/23/20</span><a target="_blank" rel="noopener" href="https://conference.sej.org/agenda/" target="_blank" rel="noopener">Society for Environmental Journalists</a> conference. Conversation with director David Abel <a target="_blank" rel="noopener" href="https://whova.com/portal/webapp/sac_202009/Agenda/1107536" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;"><span class="scr-date">9/21/20</span><a target="_blank" rel="noopener" href="https://watch.eventive.org/jacksonwild/play/5f541aa1560f0803ecb2944a/5f4aa884ad2877008d671d2e" target="_blank" rel="noopener">Jackson Wild</a>. Tickets available <a target="_blank" rel="noopener" href="https://watch.eventive.org/jacksonwild/play/5f541aa1560f0803ecb2944a/5f4aa884ad2877008d671d2e" target="_blank" rel="noopener">here</a>.</li>
+        <li class="scr-extra" style="display:none;">7/25/20-8/1/20: <a target="_blank" rel="noopener" href="https://www.woodsholefilmfestival.org/festival-2020/2020-docfeatures/" target="_blank" rel="noopener">Woods Hole Film Festival</a>. Tickets available <a target="_blank" rel="noopener" href="https://www.goelevent.com/WoodsHoleFilmFest/e/Entangled" target="_blank" rel="noopener">here</a>.</li>
+      </ul>
+      <div class="screenings-more-wrap">
+        <button type="button" class="poster-btn poster-btn-secondary" id="scr-toggle-btn" onclick="toggleScreenings()">Show all previous screenings</button>
+      </div>
+        </div>
+      <aside class="scr-photos-aside" aria-label="Screening photos">
+        <img src="../assets/scr-entangled-02.jpg" alt="Entangled screening photo 1" onclick="openLightbox(12)" loading="lazy">
+        <img src="../assets/scr-entangled-01.jpg" alt="Entangled screening photo 2" onclick="openLightbox(13)" loading="lazy">
+        <img src="../assets/scr-entangled-03.jpg" alt="Entangled screening photo 3" onclick="openLightbox(14)" loading="lazy">
+        <img src="../assets/scr-entangled-04.jpg" alt="Entangled screening photo 4" onclick="openLightbox(15)" loading="lazy">
+        <img src="../assets/scr-entangled-05.jpg" alt="Entangled screening photo 5" onclick="openLightbox(16)" loading="lazy">
+      </aside>
+      </div>
+    </section>
+
+    <section class="film-section" id="press">
+      <h2>Press &amp; Reviews</h2>
+      <ul class="press-list">
+        <li><a href="https://www.sciencefriday.com/segments/right-whale-deaths/" target="_blank" rel="noopener">What’s Gone Wrong With Right Whales?</a><span class="press-host">sciencefriday.com</span></li>
+<li><a href="https://www.wgbh.org/news/local-news/2021/04/21/the-push-to-save-the-right-whale" target="_blank" rel="noopener">WGBH’s Greater Boston</a><span class="press-host">wgbh.org</span></li>
+<li><a href="https://www.oceanographicmagazine.com/features/entangled-right-whales/" target="_blank" rel="noopener">On the line: The fight to save New England’s North Atlantic right whales</a><span class="press-host">oceanographicmagazine.com</span></li>
+<li><a href="https://www.wgbh.org/news/national-news/2021/04/22/boston-public-radio-full-show-4-22-21" target="_blank" rel="noopener">Boston Public Radio</a><span class="press-host">wgbh.org</span></li>
+<li><a href="https://www.capecodtimes.com/story/news/2020/11/25/film-takes-close-look-right-whale-extinction/6399920002/?fbclid=IwAR1mvdJzbeO5uBHilQDAIo3fsWOmh9WZqNbyU5dMJBIHcAc3NfTbE-ESCRA" target="_blank" rel="noopener">Cape Cod Times</a><span class="press-host">capecodtimes.com</span></li>
+<li><a href="https://nationalpost.com/pmn/news-pmn/canada-news-pmn/whales-survival-needs-fishers-regulators-to-innovate-to-avoid-entanglements-film" target="_blank" rel="noopener">The Canadian Press</a><span class="press-host">nationalpost.com</span></li>
+<li><a href="https://shows.acast.com/the-impact-series-driving-change-hosted-by-david-peck/episodes/episode-1-finding-a-balance" target="_blank" rel="noopener">Episode 1 - Finding a Balance | The Impact Series: Driving Change hosted by David Peck</a><span class="press-host">shows.acast.com</span></li>
+<li><a href="https://www.booklistonline.com/Entangled-/pid=9749030?AspxAutoDetectCookieSupport=1&AspxAutoDetectCookieSupport=1" target="_blank" rel="noopener">Booklist Online: Leading Book Discovery</a><span class="press-host">booklistonline.com</span></li>
+<li><a href="https://cheddar.com/media/new-film-entangled-shedding-light-on-endangered-north-atlantic-right-whales" target="_blank" rel="noopener">Cheddar News</a><span class="press-host">cheddar.com</span></li>
+<li><a href="https://cinesourcemagazine.com/index.php?/site/dschwartz_fa/entangled_the_fight_for_the_right_whale/" target="_blank" rel="noopener">CineSource Magazine</a><span class="press-host">cinesourcemagazine.com</span></li>
+<li><a href="https://pulitzercenter.org/blog/pulitzer-center-supported-entangled-film-wins-jackson-wild-media-award" target="_blank" rel="noopener">The Pulitzer Center</a><span class="press-host">pulitzercenter.org</span></li>
+<li><a href="https://nenc.news/podcast/climate-whale-lobster/" target="_blank" rel="noopener">NPR’s NEXT</a><span class="press-host">nenc.news</span></li>
+<li><a href="https://podcasts.apple.com/us/podcast/right-whales-lobsters-wind-power-david-abel-boston/id1434886389?i=1000508137757" target="_blank" rel="noopener">The American Shoreline Podcast</a><span class="press-host">podcasts.apple.com</span></li>
+<li><a href="https://realscreen.com/2020/10/01/my-octopus-teacher-takes-grand-teton-award-at-jackson-wild-20/" target="_blank" rel="noopener">“My Octopus Teacher” takes Grand Teton Award at Jackson Wild ’20</a><span class="press-host">realscreen.com</span></li>
+<li><a href="https://www.bostonglobe.com/2020/09/24/arts/confronting-solving-problems-screen-globedocs-2020/" target="_blank" rel="noopener">Confronting and solving problems on screen at GlobeDocs 2020</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="https://www.kalw.org/post/one-planet-race-save-north-atlantic-right-whales-extinction" target="_blank" rel="noopener">One Planet: The Race To Save North Atlantic Right Whales From Extinction</a><span class="press-host">kalw.org</span></li>
+<li><a href="https://m.youtube.com/watch?feature=youtu.be&v=2qqh1t2QzXo" target="_blank" rel="noopener">Woods Hole Q&A with Director</a><span class="press-host">m.youtube.com</span></li>
+<li><a href="https://www.bostonglobe.com/2020/07/16/arts/focus-woods-hole-film-festival-goes-virtual/" target="_blank" rel="noopener">In Focus: Woods Hole Film Festival goes virtual</a><span class="press-host">bostonglobe.com</span></li>
+<li><a href="https://www.ourdailyplanet.com/story/interview-of-the-week-david-abel/" target="_blank" rel="noopener">Our Daily Planet</a><span class="press-host">ourdailyplanet.com</span></li>
+<li><a href="https://www.youtube.com/watch?v=V0BA7hE6OmU&feature=youtu.be" target="_blank" rel="noopener">Maine Film Center Q&A</a><span class="press-host">youtube.com</span></li>
+<li><a href="https://www.coastalnewstoday.com/post/dont-miss-virtual-screening-of-entangled-followed-by-expert-panel" target="_blank" rel="noopener">Coastal News Today</a><span class="press-host">coastalnewstoday.com</span></li>
+<li><a href="https://www.capecodtimes.com/entertainmentlife/20200722/woods-hole-film-fest-shines-part-of-its-spotlight-on-cape-cod" target="_blank" rel="noopener">Cape Cod Times</a><span class="press-host">capecodtimes.com</span></li>
+<li><a href="https://pulitzercenter.org/blog/entangled-finding-solutions-through-cooperation" target="_blank" rel="noopener">Environmental Film Festival Discussion</a><span class="press-host">pulitzercenter.org</span></li>
+<li><a href="https://www.youtube.com/watch?v=A7n3WGiOeaU&feature=youtu.be&ab_channel=ifaw" target="_blank" rel="noopener">IFAW Discussion</a><span class="press-host">youtube.com</span></li>
+<li><a href="https://globedocspresentsentangled.splashthat.com/" target="_blank" rel="noopener">New England Aquarium Discussion</a><span class="press-host">globedocspresentsentangled.splashthat.com</span></li>
+<li><a href="https://www.wildlife-film.com/index.html" target="_blank" rel="noopener">Wildlife-film.com The International News and Information Resource for Wildlife Film-makers</a><span class="press-host">wildlife-film.com</span></li>
+<li><a href="https://www.centralmaine.com/2020/09/25/maine-film-center-launches-new-remote-film-series-focused-on-current-events/" target="_blank" rel="noopener">Maine Morning Sentinel</a><span class="press-host">centralmaine.com</span></li>
+      </ul>
+    </section>
+
+    <nav class="film-switcher" style="margin-top:2rem;border-top:1px solid rgba(148,163,184,0.16);border-bottom:none;padding:1.1rem 0 0;margin-bottom:0;" aria-label="All documentary films">
+      <a class="film-thumb-link" href="in-the-whale.html"><img src="../assets/hero-film-in-the-whale.jpg" alt="In the Whale" loading="lazy"><span>In the Whale</span></a>
+      <a class="film-thumb-link" href="inundation-district.html"><img src="../assets/hero-film-inundation-district.jpg" alt="Inundation District" loading="lazy"><span>Inundation District</span></a>
+      <a class="film-thumb-link" href="the-petal-pusher.html"><img src="../assets/hero-film-the-petal-pusher.jpg" alt="The Petal Pusher" loading="lazy"><span>The Petal Pusher</span></a>
+      <a class="film-thumb-link current" href="entangled.html"><img src="../assets/hero-film-entangled.jpg" alt="Entangled" loading="lazy"><span>Entangled</span></a>
+      <a class="film-thumb-link" href="lobster-war.html"><img src="../assets/hero-film-lobster-war.jpg" alt="Lobster War" loading="lazy"><span>Lobster War</span></a>
+      <a class="film-thumb-link" href="gladesmen.html"><img src="../assets/hero-film-gladesmen.jpg" alt="Gladesmen" loading="lazy"><span>Gladesmen</span></a>
+      <a class="film-thumb-link" href="sacred-cod.html"><img src="../assets/hero-film-sacred-cod.jpg" alt="Sacred Cod" loading="lazy"><span>Sacred Cod</span></a>
+      <a class="film-thumb-link" href="undaunted.html"><img src="../assets/hero-film-undaunted.jpg" alt="Undaunted" loading="lazy"><span>Undaunted</span></a>
+    </nav>
+  </main>
+
+<footer style="margin-top:0.35rem;padding-top:1.15rem;" id="follow">
+    
+<div class="social-icons" aria-label="Navigation and Social Links">
+  <a href="../index.html" title="Return to Home Page" aria-label="Return to Home Page" class="home-pill">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+  </a>
+  <a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+  </a>
+  <a href="https://twitter.com/davabel" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://bsky.app/profile/davabel.bsky.social" target="_blank" rel="noopener" title="Bluesky" aria-label="Bluesky">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+  </a>
+  <a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener" title="IMDb" aria-label="IMDb" class="imdb-badge">
+    IMDb
+  </a>
+</div>
+
+    <p>&copy; David Abel</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button type="button" class="lb-btn lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button type="button" class="lb-btn lb-prev" onclick="changePhoto(-1)" aria-label="Previous">&#10094;</button>
+    <img id="lb-img" src="" alt="Entangled still">
+    <button type="button" class="lb-btn lb-next" onclick="changePhoto(1)" aria-label="Next">&#10095;</button>
+  </div>
+  <script>
+    const lbImages = ["../assets/still-entangled-01.jpg", "../assets/still-entangled-02.jpg", "../assets/still-entangled-03.jpg", "../assets/still-entangled-04.jpg", "../assets/still-entangled-05.jpg", "../assets/still-entangled-06.jpg", "../assets/still-entangled-07.jpg", "../assets/still-entangled-08.jpg", "../assets/still-entangled-09.jpg", "../assets/still-entangled-10.jpg", "../assets/still-entangled-11.jpg", "../assets/still-entangled-12.jpg", "../assets/scr-entangled-02.jpg", "../assets/scr-entangled-01.jpg", "../assets/scr-entangled-03.jpg", "../assets/scr-entangled-04.jpg", "../assets/scr-entangled-05.jpg"];
+    let currentIdx = 0;
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    function openLightbox(i) { currentIdx = i; lbImg.src = lbImages[currentIdx]; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function openLbDirect(src) { lbImg.src = src; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function closeLightbox() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+    function changePhoto(d) { currentIdx = (currentIdx + d + lbImages.length) % lbImages.length; lbImg.src = lbImages[currentIdx]; }
+    function nudgeCarousel(dx) {
+      const wrap = document.getElementById("stills-carousel");
+      const track = document.getElementById("stills-track");
+      if (!wrap || !track) return;
+      track.style.animation = "none";
+      wrap.scrollBy({ left: dx, behavior: "smooth" });
+    }
+    function toggleScreenings() {
+      const extras = document.querySelectorAll(".scr-extra");
+      const btn = document.getElementById("scr-toggle-btn");
+      const showing = extras[0] && extras[0].style.display !== "none";
+      extras.forEach(el => el.style.display = showing ? "none" : "");
+      btn.textContent = showing ? "Show all previous screenings" : "Show fewer screenings";
+    }
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") changePhoto(1);
+      if (e.key === "ArrowLeft") changePhoto(-1);
+    });
+    // Auto-move past screenings from Upcoming to Previous in real time
+    (function() {
+      const upList = document.querySelector(".screenings-list.is-upcoming");
+      if (!upList) return;
+      const now = new Date();
+      const todayISO = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+      const pastList = document.querySelector(".screenings-list:not(.is-upcoming)");
+      Array.from(upList.querySelectorAll("li[data-screening-date]")).forEach(li => {
+        if (li.getAttribute("data-screening-date") < todayISO && pastList) {
+          pastList.insertBefore(li, pastList.firstChild);
+        }
+      });
+      if (upList.children.length === 0) {
+        const h = upList.previousElementSibling;
+        if (h && h.classList.contains("upcoming")) h.style.display = "none";
+        upList.style.display = "none";
+      }
+    })();
+  </script>
+  <script src="../assets/site-search.js" defer></script>
+</body>
+</html>
