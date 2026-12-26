@@ -750,13 +750,25 @@ html, body { max-width: 100%; overflow-x: clip; }
   }
   .film-jump-btn { font-size: 0.82rem; }
   .film-switcher {
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    gap: 0.5rem;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0.5rem !important;
+    padding: 0.5rem 0 0.55rem !important;
   }
-  .film-thumb-link span { font-size: 0.58rem; white-space: normal; }
+  .film-switcher::-webkit-scrollbar { display: none; }
+  .film-thumb-link {
+    flex: 0 0 112px !important;
+    width: 112px !important;
+    min-width: 112px !important;
+  }
+  .film-thumb-link span { font-size: 0.58rem; white-space: nowrap; }
   .film-cta-row .poster-btn { flex: 1 1 auto; justify-content: center; }
   .filmmaker-grid.count-4 { grid-template-columns: minmax(0, 1fr); }
   .stills-carousel-shell { margin: 0; max-width: 100%; }
+  .stills-carousel-track { animation-duration: 95s !important; }
   .film-still-tile { width: 250px; }
   .carousel-btn { width: 36px; height: 36px; font-size: 1.05rem; }
   .press-list { grid-template-columns: minmax(0, 1fr); }
@@ -766,7 +778,7 @@ html, body { max-width: 100%; overflow-x: clip; }
 @media (max-width: 480px) {
   .film-hero-info h1 { font-size: 1.95rem; }
   .film-logline { font-size: 1rem; padding-left: 0.9rem; }
-  .film-switcher { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .film-thumb-link { flex: 0 0 104px !important; width: 104px !important; min-width: 104px !important; }
   .poster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.65rem !important; width: 100% !important; }
   .poster-overlay { padding: 0.6rem; }
   .poster-overlay h3 { font-size: 0.9rem; margin-bottom: 0.4rem; }
