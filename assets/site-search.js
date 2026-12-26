@@ -328,6 +328,28 @@
     initMobileUX();
   }
 
+  // Preserve .story-sidebar scroll position when clicking between stories
+  function initSidebarScrollMemory() {
+    var sb = document.querySelector('.story-sidebar');
+    if (!sb) return;
+    try {
+      var saved = sessionStorage.getItem('storySidebarScrollTop');
+      if (saved !== null) {
+        sb.scrollTop = parseInt(saved, 10) || 0;
+      }
+      sb.addEventListener('click', function (e) {
+        if (e.target.closest('a[href]')) {
+          try { sessionStorage.setItem('storySidebarScrollTop', String(sb.scrollTop)); } catch (_) {}
+        }
+      });
+    } catch (_) {}
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSidebarScrollMemory);
+  } else {
+    initSidebarScrollMemory();
+  }
+
   // Make entire story & category cards clickable across homepage and all journalism pages
   document.addEventListener('click', function (e) {
     if (e.target.closest('a, button, input, select, textarea, label')) return;

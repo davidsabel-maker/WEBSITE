@@ -2476,3 +2476,6 @@ html, body {
     margin: 0.65rem 0 1.25rem 0 !important;
   }
 }
+
+/* Uniform non-italicized story sidebars */
+.story-sidebar, .story-sidebar * { font-style: normal; }
