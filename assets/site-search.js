@@ -1,5 +1,6 @@
 (function () {
-  var prefix = location.pathname.indexOf('/posts/') !== -1 ? '../' : '';
+  var isFile = location.protocol === 'file:';
+  var prefix = isFile ? (location.pathname.indexOf('/posts/') !== -1 || location.pathname.indexOf('/films/') !== -1 ? '../' : '') : '/';
   var indexData = null;
   var loading = false;
 
@@ -142,8 +143,9 @@
     for (var j = 0; j < shown.length; j++) {
       var item = shown[j].it;
       var snip = makeExcerpt(item.b || item.s, q, terms, item.s);
+      var itemHref = (!isFile && item.u === 'index.html') ? '/' : (prefix + item.u);
       out +=
-        '<a class="search-dd-item" href="' + prefix + escapeHtml(item.u) + '">' +
+        '<a class="search-dd-item" href="' + escapeHtml(itemHref) + '">' +
           '<div class="search-dd-title">' + escapeHtml(item.t) + '</div>' +
           '<div class="search-dd-meta">' + escapeHtml(item.c) + (item.d ? ' &middot; ' + escapeHtml(item.d) : '') + '</div>' +
           (snip ? '<div class="search-dd-snippet">' + escapeHtml(snip) + '</div>' : '') +
