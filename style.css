@@ -2007,7 +2007,6 @@ html, body {
 /* Desktop: hide mobile-only helpers */
 .mobile-search-trigger,
 .mobile-cat-strip,
-.mobile-travel-nav,
 .mobile-story-switcher,
 .mobile-story-prevnext {
   display: none;
@@ -2201,62 +2200,14 @@ html, body {
     color: #fff;
   }
 
-  /* Mobile sticky swipeable Country/Destination bubbles on travel-photos.html */
-  .mobile-travel-nav {
-    display: block;
+  /* Mobile travel destination strip (reuses exact .mobile-cat-strip / .mobile-cat-pill styling) */
+  .mobile-cat-strip.mobile-travel-strip {
     position: sticky;
     top: 58px;
     z-index: 90;
-    margin: -0.5rem -1rem 1.25rem;
-    padding: 0.55rem 0;
-    background: rgba(10, 11, 14, 0.94);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  .mobile-travel-nav::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 28px;
-    background: linear-gradient(to left, rgba(10, 11, 14, 0.96), rgba(10, 11, 14, 0));
-    pointer-events: none;
-  }
-  .mobile-travel-strip {
-    display: flex;
-    align-items: center;
-    gap: 0.45rem;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    padding: 0.05rem 1.75rem 0.05rem 1rem;
-  }
-  .mobile-travel-strip::-webkit-scrollbar { display: none; }
-  .mobile-travel-pill {
-    flex: 0 0 auto;
-    padding: 0.42rem 0.85rem;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    color: #cbd5e1;
-    font-size: 0.84rem;
-    font-weight: 600;
-    line-height: 1.25;
-    white-space: nowrap;
-    text-decoration: none;
-    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-  }
-  .mobile-travel-pill:hover {
-    color: #fff;
-    border-color: rgba(56, 189, 248, 0.45);
-  }
-  .mobile-travel-pill.active {
-    background: rgba(56, 189, 248, 0.2);
-    border-color: rgba(56, 189, 248, 0.7);
-    color: #fff;
+    background: var(--bg);
+    padding: 0.5rem 0 0.65rem;
+    margin: -0.75rem 0 1rem;
   }
   .travel-photos-layout {
     grid-template-columns: 1fr !important;
@@ -2265,7 +2216,7 @@ html, body {
     display: none;
   }
   .travel-country-section {
-    scroll-margin-top: 122px;
+    scroll-margin-top: 126px;
   }
 
   /* Mobile "More in [Category]" expandable story switcher at top of story pages */
