@@ -116,6 +116,38 @@
     <div class="section-header" style="margin-bottom:1.75rem;">
       <h2>Travel Photos</h2>
     </div>
+    <div class="mobile-travel-nav" role="navigation" aria-label="Jump to country or destination">
+      <div class="mobile-travel-strip">
+        <a href="#bolivia" class="mobile-travel-pill active">Bolivia</a>
+        <a href="#cambodia" class="mobile-travel-pill">Cambodia</a>
+        <a href="#cape-cod-seashore" class="mobile-travel-pill">Cape Cod</a>
+        <a href="#central-america" class="mobile-travel-pill">Central America</a>
+        <a href="#chile-and-argentina" class="mobile-travel-pill">Chile &amp; Argentina</a>
+        <a href="#china" class="mobile-travel-pill">China</a>
+        <a href="#corsica" class="mobile-travel-pill">Corsica</a>
+        <a href="#cuba" class="mobile-travel-pill">Cuba</a>
+        <a href="#egypt" class="mobile-travel-pill">Egypt</a>
+        <a href="#everglades" class="mobile-travel-pill">The Everglades</a>
+        <a href="#galapagos" class="mobile-travel-pill">The Gal&aacute;pagos</a>
+        <a href="#greenland" class="mobile-travel-pill">Greenland</a>
+        <a href="#hawaii" class="mobile-travel-pill">Hawaii</a>
+        <a href="#iceland" class="mobile-travel-pill">Iceland</a>
+        <a href="#israel" class="mobile-travel-pill">Israel</a>
+        <a href="#jordan" class="mobile-travel-pill">Jordan</a>
+        <a href="#monkey-island" class="mobile-travel-pill">Monkey Island</a>
+        <a href="#namibia" class="mobile-travel-pill">Namibia</a>
+        <a href="#peru" class="mobile-travel-pill">Peru</a>
+        <a href="#resolute" class="mobile-travel-pill">Resolute</a>
+        <a href="#the-rockies" class="mobile-travel-pill">The Rockies</a>
+        <a href="#russia" class="mobile-travel-pill">Russia</a>
+        <a href="#south-africa" class="mobile-travel-pill">South Africa</a>
+        <a href="#thailand" class="mobile-travel-pill">Thailand</a>
+        <a href="#tuscany" class="mobile-travel-pill">Tuscany</a>
+        <a href="#vietnam" class="mobile-travel-pill">Vietnam</a>
+        <a href="#mexico-yucatan" class="mobile-travel-pill">Yucat&aacute;n</a>
+        <a href="#zambia" class="mobile-travel-pill">Zambia</a>
+      </div>
+    </div>
     <div class="travel-photos-layout">
       <div class="travel-galleries">
         <section id="bolivia" class="travel-country-section">
@@ -242,7 +274,6 @@
           <li><a href="#china">China</a></li>
           <li><a href="#corsica">Corsica</a></li>
           <li><a href="#cuba">Cuba</a></li>
-          <li></li>
           <li><a href="#egypt">Egypt</a></li>
           <li><a href="#everglades">The Everglades</a></li>
           <li><a href="#galapagos">The Gal&aacute;pagos</a></li>
@@ -298,17 +329,29 @@
         if (e.key === 'ArrowRight') stepLightbox(1);
         if (e.key === 'ArrowLeft') stepLightbox(-1);
       });
-      const destLinks = document.querySelectorAll('.travel-country-list a');
+      const destLinks = document.querySelectorAll('.travel-country-list a, .mobile-travel-pill');
+      const mobileStrip = document.querySelector('.mobile-travel-strip');
+      function setActiveDest(hash, scrollStrip) {
+        let activePill = null;
+        destLinks.forEach((l) => {
+          const match = l.getAttribute('href') === hash;
+          l.classList.toggle('active', match);
+          if (match && l.classList.contains('mobile-travel-pill')) activePill = l;
+        });
+        if (scrollStrip && activePill && mobileStrip && mobileStrip.offsetParent !== null) {
+          const targetLeft = activePill.offsetLeft - (mobileStrip.clientWidth - activePill.offsetWidth) / 2;
+          mobileStrip.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+        }
+      }
       destLinks.forEach((lnk) => {
         lnk.addEventListener('click', () => {
-          destLinks.forEach((l) => l.classList.remove('active'));
-          lnk.classList.add('active');
+          setActiveDest(lnk.getAttribute('href'), true);
         });
       });
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            destLinks.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+            setActiveDest('#' + entry.target.id, true);
           }
         });
       }, { rootMargin: '-25% 0px -65% 0px' });
