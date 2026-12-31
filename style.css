@@ -111,7 +111,7 @@ nav {
   position: relative;
   width: 100%;
   aspect-ratio: 2148 / 732;
-  max-height: 74vh;
+  max-height: 58vh;
   background: #07090d;
   border-bottom: 1px solid var(--border);
   overflow: hidden;
