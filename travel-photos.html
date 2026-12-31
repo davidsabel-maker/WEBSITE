@@ -12,7 +12,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.davidsabel.com/assets/hero-dunes.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   
@@ -116,37 +116,35 @@
     <div class="section-header" style="margin-bottom:1.75rem;">
       <h2>Travel Photos</h2>
     </div>
-    <div class="mobile-travel-nav" role="navigation" aria-label="Jump to country or destination">
-      <div class="mobile-travel-strip">
-        <a href="#bolivia" class="mobile-travel-pill active">Bolivia</a>
-        <a href="#cambodia" class="mobile-travel-pill">Cambodia</a>
-        <a href="#cape-cod-seashore" class="mobile-travel-pill">Cape Cod</a>
-        <a href="#central-america" class="mobile-travel-pill">Central America</a>
-        <a href="#chile-and-argentina" class="mobile-travel-pill">Chile &amp; Argentina</a>
-        <a href="#china" class="mobile-travel-pill">China</a>
-        <a href="#corsica" class="mobile-travel-pill">Corsica</a>
-        <a href="#cuba" class="mobile-travel-pill">Cuba</a>
-        <a href="#egypt" class="mobile-travel-pill">Egypt</a>
-        <a href="#everglades" class="mobile-travel-pill">The Everglades</a>
-        <a href="#galapagos" class="mobile-travel-pill">The Gal&aacute;pagos</a>
-        <a href="#greenland" class="mobile-travel-pill">Greenland</a>
-        <a href="#hawaii" class="mobile-travel-pill">Hawaii</a>
-        <a href="#iceland" class="mobile-travel-pill">Iceland</a>
-        <a href="#israel" class="mobile-travel-pill">Israel</a>
-        <a href="#jordan" class="mobile-travel-pill">Jordan</a>
-        <a href="#monkey-island" class="mobile-travel-pill">Monkey Island</a>
-        <a href="#namibia" class="mobile-travel-pill">Namibia</a>
-        <a href="#peru" class="mobile-travel-pill">Peru</a>
-        <a href="#resolute" class="mobile-travel-pill">Resolute</a>
-        <a href="#the-rockies" class="mobile-travel-pill">The Rockies</a>
-        <a href="#russia" class="mobile-travel-pill">Russia</a>
-        <a href="#south-africa" class="mobile-travel-pill">South Africa</a>
-        <a href="#thailand" class="mobile-travel-pill">Thailand</a>
-        <a href="#tuscany" class="mobile-travel-pill">Tuscany</a>
-        <a href="#vietnam" class="mobile-travel-pill">Vietnam</a>
-        <a href="#mexico-yucatan" class="mobile-travel-pill">Yucat&aacute;n</a>
-        <a href="#zambia" class="mobile-travel-pill">Zambia</a>
-      </div>
+    <div class="mobile-cat-strip mobile-travel-strip" role="navigation" aria-label="Travel destinations">
+      <a href="#bolivia" class="mobile-cat-pill active">Bolivia</a>
+      <a href="#cambodia" class="mobile-cat-pill">Cambodia</a>
+      <a href="#cape-cod-seashore" class="mobile-cat-pill">Cape Cod</a>
+      <a href="#central-america" class="mobile-cat-pill">Central America</a>
+      <a href="#chile-and-argentina" class="mobile-cat-pill">Chile &amp; Argentina</a>
+      <a href="#china" class="mobile-cat-pill">China</a>
+      <a href="#corsica" class="mobile-cat-pill">Corsica</a>
+      <a href="#cuba" class="mobile-cat-pill">Cuba</a>
+      <a href="#egypt" class="mobile-cat-pill">Egypt</a>
+      <a href="#everglades" class="mobile-cat-pill">The Everglades</a>
+      <a href="#galapagos" class="mobile-cat-pill">The Gal&aacute;pagos</a>
+      <a href="#greenland" class="mobile-cat-pill">Greenland</a>
+      <a href="#hawaii" class="mobile-cat-pill">Hawaii</a>
+      <a href="#iceland" class="mobile-cat-pill">Iceland</a>
+      <a href="#israel" class="mobile-cat-pill">Israel</a>
+      <a href="#jordan" class="mobile-cat-pill">Jordan</a>
+      <a href="#monkey-island" class="mobile-cat-pill">Monkey Island</a>
+      <a href="#namibia" class="mobile-cat-pill">Namibia</a>
+      <a href="#peru" class="mobile-cat-pill">Peru</a>
+      <a href="#resolute" class="mobile-cat-pill">Resolute</a>
+      <a href="#the-rockies" class="mobile-cat-pill">The Rockies</a>
+      <a href="#russia" class="mobile-cat-pill">Russia</a>
+      <a href="#south-africa" class="mobile-cat-pill">South Africa</a>
+      <a href="#thailand" class="mobile-cat-pill">Thailand</a>
+      <a href="#tuscany" class="mobile-cat-pill">Tuscany</a>
+      <a href="#vietnam" class="mobile-cat-pill">Vietnam</a>
+      <a href="#mexico-yucatan" class="mobile-cat-pill">Yucat&aacute;n</a>
+      <a href="#zambia" class="mobile-cat-pill">Zambia</a>
     </div>
     <div class="travel-photos-layout">
       <div class="travel-galleries">
@@ -329,14 +327,14 @@
         if (e.key === 'ArrowRight') stepLightbox(1);
         if (e.key === 'ArrowLeft') stepLightbox(-1);
       });
-      const destLinks = document.querySelectorAll('.travel-country-list a, .mobile-travel-pill');
+      const destLinks = document.querySelectorAll('.travel-country-list a, .mobile-travel-strip .mobile-cat-pill');
       const mobileStrip = document.querySelector('.mobile-travel-strip');
       function setActiveDest(hash, scrollStrip) {
         let activePill = null;
         destLinks.forEach((l) => {
           const match = l.getAttribute('href') === hash;
           l.classList.toggle('active', match);
-          if (match && l.classList.contains('mobile-travel-pill')) activePill = l;
+          if (match && l.classList.contains('mobile-cat-pill')) activePill = l;
         });
         if (scrollStrip && activePill && mobileStrip && mobileStrip.offsetParent !== null) {
           const targetLeft = activePill.offsetLeft - (mobileStrip.clientWidth - activePill.offsetWidth) / 2;
