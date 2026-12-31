@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Screening | David Abel</title>
+  <meta name="description" content="Bring David Abel’s award-winning documentaries to your university, museum, library, festival, or organization for an in-person or virtual screening with a live Q&amp;A.">
+  <link rel="canonical" href="https://www.davidsabel.com/book-a-screening.html">
+  <meta property="og:title" content="Book a Screening | David Abel">
+  <meta property="og:description" content="Bring David Abel’s award-winning documentaries to your university, museum, library, festival, or organization for an in-person or virtual screening with a live Q&amp;A.">
+  <meta property="og:image" content="https://www.davidsabel.com/assets/hero-dunes.jpg">
+  <meta property="og:url" content="https://www.davidsabel.com/book-a-screening.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@davabel">
+  <meta name="twitter:image" content="https://www.davidsabel.com/assets/hero-dunes.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .bs-wrap { max-width: 1080px; margin: 0 auto; padding: 2.2rem 1.5rem 1.5rem; }
+    .bs-hero { text-align: center; max-width: 740px; margin: 0 auto 2.2rem; }
+    .bs-eyebrow {
+      text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.82rem;
+      color: #e8d6b0; margin: 0 0 0.55rem; font-weight: 700;
+    }
+    .bs-hero h1 {
+      font-family: Georgia, serif; font-size: clamp(2.1rem, 4vw, 2.95rem);
+      color: #fff; margin: 0 0 0.85rem; font-weight: 600;
+    }
+    .bs-hero p {
+      font-size: 1.06rem; color: #cbd5e1; line-height: 1.65; margin: 0 auto 1.35rem;
+    }
+    .bs-sec-title {
+      font-family: Georgia, serif; font-size: 1.45rem; color: #fff;
+      margin: 2.4rem 0 0.35rem; border-bottom: 1px solid #1f2937; padding-bottom: 0.4rem;
+    }
+    .bs-sec-sub { color: #94a3b8; margin: 0 0 1.05rem; font-size: 0.94rem; }
+    .bs-mini-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;
+    }
+    .bs-mini-card {
+      background: #11141b; border: 1px solid #222938; border-radius: 8px;
+      padding: 0.6rem; text-align: center;
+    }
+    .bs-mini-poster img {
+      width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 5px; display: block; margin-bottom: 0.5rem;
+    }
+    .bs-mini-title { font-size: 0.92rem; font-weight: 600; margin-bottom: 0.15rem; }
+    .bs-mini-title a { color: #fff; text-decoration: none; }
+    .bs-mini-title a:hover { color: #7dd3fc; }
+    .bs-mini-meta { font-size: 0.74rem; color: #94a3b8; margin-bottom: 0.32rem; }
+    .bs-mini-links { font-size: 0.74rem; color: #64748b; line-height: 1.5; }
+    .bs-mini-links a { color: #cbd5e1; text-decoration: none; }
+    .bs-mini-links a:hover { color: #38bdf8; }
+    .bs-mini-links a.bs-mini-gold { color: #e8d6b0; }
+    .bs-links-bar {
+      display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 0.75rem;
+    }
+    .bs-link-pill {
+      display: inline-block; background: #11141b; border: 1px solid #2e384b;
+      color: #e2e8f0; padding: 0.55rem 1.05rem; border-radius: 6px;
+      text-decoration: none; font-size: 0.92rem; font-weight: 500;
+    }
+    .bs-link-pill:hover { border-color: #38bdf8; color: #fff; }
+    .bs-form-box {
+      background: #11141b; border: 1px solid #243044; border-radius: 10px;
+      padding: 1.5rem 1.7rem; margin: 0.9rem auto 0; max-width: 780px; width: 100%;
+    }
+    .bs-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .bs-field { margin-bottom: 1rem; }
+    .bs-field label { display: block; font-size: 0.86rem; color: #cbd5e1; margin-bottom: 0.35rem; font-weight: 600; }
+    .bs-field input, .bs-field select, .bs-field textarea {
+      width: 100%; background: #0a0d12; color: #f3f4f6; border: 1px solid #2d3748;
+      border-radius: 6px; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 0.95rem;
+      color-scheme: dark;
+    }
+    .bs-checks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem 1rem; margin-top: 0.35rem; }
+    .bs-check { display: flex !important; align-items: center; gap: 0.45rem; font-weight: 400 !important; color: #cbd5e1; font-size: 0.9rem; margin: 0 !important; }
+    .bs-check input { width: auto; }
+    .bs-venues-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem;
+    }
+    .bs-venue-cat {
+      background: #0f131a; border: 1px solid #1f2735; border-radius: 8px;
+      padding: 1.05rem 1.2rem; display: flex; flex-direction: column;
+    }
+    .bs-venue-cat h3 {
+      margin: 0 0 0.45rem; font-size: 0.82rem; text-transform: uppercase;
+      letter-spacing: 0.1em; color: #e8d6b0;
+    }
+    .bs-venue-cat p {
+      margin: 0; color: #cbd5e1; font-size: 0.9rem; line-height: 1.65;
+    }
+    @media (max-width: 820px) {
+      .bs-mini-grid { grid-template-columns: repeat(2, 1fr); }
+      .bs-venues-grid, .bs-form-row { grid-template-columns: 1fr; }
+      .bs-checks { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .bs-wrap { padding: 1.5rem 1rem 1.25rem; }
+      .bs-mini-grid { gap: 0.65rem; }
+      .bs-form-box { padding: 1.1rem 1rem; }
+      .bs-form-box .btn { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+          <nav>
+            <a href="index.html" class="logo-link" aria-label="David Abel Home">
+              <img src="assets/abel-banner.png" alt="David Abel" class="logo-banner">
+            </a>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+            <ul class="nav-links">
+              <li class="dropdown">
+                <a href="bio.html">ABOUT &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="bio.html">Biography</a></li>
+                  <li><a href="short-bio.html">Short Bio</a></li>
+                  <li><a href="resume.html">Resume</a></li>
+                  <li><a href="cv.html">Full CV</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="index.html#films">FILMS &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://films.davidsabel.com/products" target="_blank" rel="noopener">Watch Films Here</a></li>
+                  <li><a href="index.html#films">Trailers</a></li>
+                  <li><a href="book-a-screening.html">Book a Screening</a></li>
+                  <li><a href="films/in-the-whale.html">In the Whale</a></li>
+                  <li><a href="films/inundation-district.html">Inundation District</a></li>
+                  <li><a href="films/the-petal-pusher.html">The Petal Pusher</a></li>
+                  <li><a href="films/entangled.html">Entangled</a></li>
+                  <li><a href="films/lobster-war.html">Lobster War</a></li>
+                  <li><a href="films/gladesmen.html">Gladesmen</a></li>
+                  <li><a href="films/sacred-cod.html">Sacred Cod</a></li>
+                  <li><a href="films/undaunted.html">Undaunted</a></li>
+                  <li><a href="https://vimeo.com/65437032" target="_blank" rel="noopener">25.7: In Twice the Steps</a></li>
+                </ul>
+              </li>
+              <li><a href="books.html">BOOKS</a></li>
+              <li class="dropdown">
+                <a href="journalism.html">JOURNALISM &#9662;</a>
+                <ul class="dropdown-menu journalism-dropdown">
+                  <li><a href="journalism.html"><strong>All Categories</strong></a></li>
+                  <li><a href="category-first-person.html">First Person</a></li>
+                  <li><a href="category-the-environment.html">The Environment</a></li>
+                  <li><a href="category-oceans-and-fisheries.html">Oceans &amp; Fisheries</a></li>
+                  <li><a href="category-climate-solutions.html">Climate Solutions</a></li>
+                  <li><a href="category-toxic-chemicals.html">Toxic Chemicals</a></li>
+                  <li><a href="category-marathon-bombings.html">Marathon Bombings</a></li>
+                  <li><a href="category-the-pandemic.html">The Pandemic</a></li>
+                  <li><a href="category-prisons.html">Prisons</a></li>
+                  <li><a href="category-city-stories.html">City Stories</a></li>
+                  <li><a href="category-the-homeless.html">The Homeless</a></li>
+                  <li><a href="category-poverty.html">Poverty</a></li>
+                  <li><a href="category-academia.html">Academia</a></li>
+                  <li><a href="category-profiles-etc.html">Profiles, Etc.</a></li>
+                  <li><a href="category-cuba.html">Cuba</a></li>
+                  <li><a href="category-latin-america.html">Latin America</a></li>
+                  <li><a href="category-kosovo-war.html">Kosovo War</a></li>
+                  <li><a href="category-military.html">Military</a></li>
+                  <li><a href="category-travel.html">Travel</a></li>
+                  <li><a href="category-random.html">Random</a></li>
+                  <li><a href="category-book-reviews.html">Book Reviews</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="images.html">IMAGES &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="images.html"><strong>All Photo Albums</strong></a></li>
+                  <li><a href="album-selected-stills.html">Selected Stills</a></li>
+<li><a href="travel-photos.html">Travel: Near &amp; Far</a></li>
+<li><a href="album-wildlife.html">Wildlife</a></li>
+<li><a href="album-portraits.html">Portraits</a></li>
+<li><a href="album-skies.html">Skies</a></li>
+<li><a href="album-sunsets-sunrises.html">Golden Hour</a></li>
+<li><a href="album-flowers-etc.html">Flowers, etc.</a></li>
+<li><a href="album-landscapes.html">Landscapes</a></li>
+<li><a href="album-family.html">Family</a></li>
+<li><a href="album-headshots-and-other-photos.html">Headshots and other photos</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#follow">FOLLOW &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener">Facebook</a></li>
+<li><a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener">Instagram</a></li>
+<li><a href="https://x.com/davabel" target="_blank" rel="noopener">X (Twitter)</a></li>
+<li><a href="https://bsky.app/profile/davidsabel.com" target="_blank" rel="noopener">Bluesky</a></li>
+<li><a href="https://www.threads.com/@davidschwababel" target="_blank" rel="noopener">Threads</a></li>
+<li><a href="https://www.youtube.com/@davidabelfilms" target="_blank" rel="noopener">YouTube</a></li>
+<li><a href="https://films.davidsabel.com/products" target="_blank" rel="noopener">Vimeo OTT</a></li>
+<li><a href="https://letterboxd.com/dabel/" target="_blank" rel="noopener">Letterboxd</a></li>
+<li><a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener">IMDb</a></li>
+                </ul>
+              </li>
+              <li><a href="contact.html">CONTACT</a></li>
+              <li class="nav-search-item"><button type="button" class="nav-search-btn" onclick="openSiteSearch()" aria-label="Search site" title="Search (Cmd+K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></li>
+            </ul>
+          </nav>
+        </header>
+  <main class="bs-wrap">
+    <section class="bs-hero">
+      <div class="bs-eyebrow">Community Screenings</div>
+      <h1>Book a Screening</h1>
+      <p>Bring David Abel’s award-winning documentaries to your university, museum, library, festival, or organization. Book an in-person or virtual screening, including a live Q&amp;A with the director.</p>
+      <a href="#inquiry" class="btn">Inquire About a Screening</a>
+    </section>
+
+    <div class="bs-mini-grid">
+      <div class="bs-mini-card">
+        <a href="films/in-the-whale.html" class="bs-mini-poster"><img src="assets/poster-in-the-whale.jpg" alt="In the Whale poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/in-the-whale.html">In the Whale</a></div>
+        <div class="bs-mini-meta">2023 · 81 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=EKmLSwGRUno" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-in-the-whale.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/in-the-whale.html#stills">Stills</a> &middot; <a class="bs-mini-gold" href="https://drive.google.com/drive/folders/1KW8A4YIRk1Rk73PPbrXTVoAEPOJ7QZ7C" target="_blank" rel="noopener">Promotional Materials</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/inundation-district.html" class="bs-mini-poster"><img src="assets/poster-inundation-district.jpg" alt="Inundation District poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/inundation-district.html">Inundation District</a></div>
+        <div class="bs-mini-meta">2023 · 78 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=ruAH7C-Eisw" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-inundation-district.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/inundation-district.html#stills">Stills</a> &middot; <a class="bs-mini-gold" href="https://drive.google.com/drive/folders/138a3Z1oWMh22uM6SwsD_3goqpYlh6qzW" target="_blank" rel="noopener">Promotional Materials</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/the-petal-pusher.html" class="bs-mini-poster"><img src="assets/poster-the-petal-pusher.jpg" alt="The Petal Pusher poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/the-petal-pusher.html">The Petal Pusher</a></div>
+        <div class="bs-mini-meta">2025 · 16 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=2b-WDiPk0Ps" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-the-petal-pusher.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/the-petal-pusher.html#stills">Stills</a> &middot; <a class="bs-mini-gold" href="https://drive.google.com/drive/folders/1HPLUOqDD0uH50KGFaMlOl9hCCpt9nL1B" target="_blank" rel="noopener">Promotional Materials</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/entangled.html" class="bs-mini-poster"><img src="assets/poster-entangled.jpg" alt="Entangled poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/entangled.html">Entangled</a></div>
+        <div class="bs-mini-meta">2020 · 75 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=7Okt4CUlsUs" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-entangled.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/entangled.html#stills">Stills</a> &middot; <a class="bs-mini-gold" href="https://drive.google.com/drive/folders/1Akt9OlhmgQ4wqQczN1YSxFcjBYKet0CQ" target="_blank" rel="noopener">Promotional Materials</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/lobster-war.html" class="bs-mini-poster"><img src="assets/poster-lobster-war.jpg" alt="Lobster War poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/lobster-war.html">Lobster War</a></div>
+        <div class="bs-mini-meta">2018 · 72 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=4G6fiy1UF5o" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-lobster-war.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/lobster-war.html#stills">Stills</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/gladesmen.html" class="bs-mini-poster"><img src="assets/poster-gladesmen.jpg" alt="Gladesmen poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/gladesmen.html">Gladesmen</a></div>
+        <div class="bs-mini-meta">2018 · 70 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=eN1dYZ__VHs" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-gladesmen.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/gladesmen.html#stills">Stills</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/sacred-cod.html" class="bs-mini-poster"><img src="assets/poster-sacred-cod.jpg?v=3" alt="Sacred Cod poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/sacred-cod.html">Sacred Cod</a></div>
+        <div class="bs-mini-meta">2016 · 58 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=PgfRUwqnNzQ" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-sacred-cod.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/sacred-cod.html#stills">Stills</a>
+        </div>
+      </div>
+      <div class="bs-mini-card">
+        <a href="films/undaunted.html" class="bs-mini-poster"><img src="assets/poster-undaunted.jpg" alt="Undaunted poster" loading="lazy"></a>
+        <div class="bs-mini-title"><a href="films/undaunted.html">Undaunted</a></div>
+        <div class="bs-mini-meta">2015 · 50 min</div>
+        <div class="bs-mini-links">
+          <a href="https://www.youtube.com/watch?v=4BT7rhBEm_Q" target="_blank" rel="noopener">Trailer</a> &middot;
+          <a href="assets/poster-undaunted.jpg" target="_blank" rel="noopener">Poster</a> &middot;
+          <a href="films/undaunted.html#stills">Stills</a>
+        </div>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin:1.15rem 0 0;color:#94a3b8;font-size:0.9rem;">Director materials for event listings: <a href="short-bio.html" style="color:#7dd3fc;">Short Bio</a> &nbsp;&middot;&nbsp; <a href="screening-headshots.html" style="color:#7dd3fc;">Headshots</a></p>
+
+    <h2 class="bs-sec-title" id="inquiry" style="text-align:center;">Screening Inquiry</h2>
+    <p class="bs-sec-sub" style="text-align:center;">Share a few details about your event and we’ll follow up asap.</p>
+    <div class="bs-form-box">
+      <form id="screening-form" action="https://formsubmit.co/dabel@bu.edu" method="POST">
+        <input type="hidden" name="_subject" value="Screening inquiry from davidsabel.com">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="films" id="sc-films-hidden" value="">
+        <input type="hidden" name="message" id="sc-message-hidden" value="">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="text" name="website_hp" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="bs-form-row">
+          <div class="bs-field">
+            <label for="sc-name">Your Name</label>
+            <input id="sc-name" name="name" type="text" required>
+          </div>
+          <div class="bs-field">
+            <label for="sc-org">Organization / Venue</label>
+            <input id="sc-org" name="organization" type="text" required>
+          </div>
+        </div>
+        <div class="bs-form-row">
+          <div class="bs-field">
+            <label for="sc-email">Email</label>
+            <input id="sc-email" name="email" type="email" required>
+          </div>
+          <div class="bs-field">
+            <label for="sc-format">Preferred Format</label>
+            <select id="sc-format" name="format">
+              <option>In-person screening + Q&amp;A with David Abel</option>
+              <option>Virtual screening + live Q&amp;A</option>
+              <option>Screening license only (no Q&amp;A)</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="bs-field">
+          <label>Film(s) of Interest</label>
+          <div class="bs-checks"><label class="bs-check"><input type="checkbox" name="film" value="In the Whale"><span>In the Whale</span></label><label class="bs-check"><input type="checkbox" name="film" value="Inundation District"><span>Inundation District</span></label><label class="bs-check"><input type="checkbox" name="film" value="The Petal Pusher"><span>The Petal Pusher</span></label><label class="bs-check"><input type="checkbox" name="film" value="Entangled"><span>Entangled</span></label><label class="bs-check"><input type="checkbox" name="film" value="Lobster War"><span>Lobster War</span></label><label class="bs-check"><input type="checkbox" name="film" value="Gladesmen"><span>Gladesmen</span></label><label class="bs-check"><input type="checkbox" name="film" value="Sacred Cod"><span>Sacred Cod</span></label><label class="bs-check"><input type="checkbox" name="film" value="Undaunted"><span>Undaunted</span></label></div>
+        </div>
+        <div class="bs-field">
+          <label for="sc-dates">Potential Dates</label>
+          <input id="sc-dates" name="potential_dates" type="date">
+        </div>
+        <div class="bs-field">
+          <label for="sc-notes">Questions &amp; Special Considerations</label>
+          <textarea id="sc-notes" name="questions" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn">Send Screening Inquiry</button>
+        <p id="sc-status" style="margin-top:0.8rem;color:#7dd3fc;display:none;font-size:0.95rem;" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <h2 class="bs-sec-title" style="text-align:center;">Selected Past Venues &amp; Festivals</h2>
+    <div class="bs-venues-grid">
+      <div class="bs-venue-cat">
+        <h3>Film Festivals</h3>
+        <p>Jackson Wild &middot; Camden International Film Festival &middot; DOC NYC &middot; Environmental Film Festival in the Nation’s Capital &middot; GlobeDocs Film Festival &middot; Wild &amp; Scenic Film Festival &middot; International Wildlife Film Festival &middot; International Ocean Film Festival &middot; Woods Hole Film Festival &middot; Provincetown International Film Festival &middot; Salem Film Festival &middot; New Hampshire Film Festival &middot; Mystic Film Festival &middot; Sedona International Film Festival &middot; American Conservation Film Festival &middot; EarthXFilm Festival &middot; Blue Water Film Festival &middot; Green Film Festival</p>
+      </div>
+      <div class="bs-venue-cat">
+        <h3>Independent &amp; Historic Theaters</h3>
+        <p>Somerville Theatre &middot; The Cabot &middot; The Music Hall &middot; Laemmle NoHo 7 &amp; Monica Film Center &middot; Cape Cinema &middot; Chatham Orpheum &middot; Water’s Edge Cinema &middot; Martha’s Vineyard Film Center &middot; Nantucket Dreamland &middot; West Newton Cinema &middot; Jane Pickens Film &amp; Event Center &middot; Avon Cinema &middot; Plimoth Cinema &middot; Colonial Theatre &middot; Maine Film Center &middot; The Strand Theatre &middot; The Screening Room &middot; Gateway Film Center &middot; Cinema Arts Centre &middot; Bedford Playhouse &middot; WBUR’s CitySpace &middot; Wellfleet Preservation Hall</p>
+      </div>
+      <div class="bs-venue-cat">
+        <h3>Museums, Aquariums, Science &amp; Libraries</h3>
+        <p>New England Aquarium &middot; MIT Museum &middot; Museum of Science &middot; John F. Kennedy Presidential Library &middot; Harvard Museum of Natural History &middot; New Bedford Whaling Museum &middot; Portland Museum of Art &middot; Mystic Seaport Museum &middot; Berkshire Museum &middot; Cape Cod Museum of Natural History &middot; EcoTarium &middot; Hull Lifesaving Museum &middot; Woods Hole Oceanographic Institution &middot; Ocean Alliance &middot; Boston Public Library &middot; Thomas Crane Library &middot; Falmouth Public Library &middot; Edgartown Free Public Library &middot; Snow Library &middot; Cotuit Library</p>
+      </div>
+      <div class="bs-venue-cat">
+        <h3>Universities &amp; Colleges</h3>
+        <p>Harvard University &middot; Yale University &middot; Massachusetts Institute of Technology &middot; Boston University &middot; Northeastern University &middot; Boston College &middot; Tufts University &middot; Brandeis University &middot; New York University &middot; Bowdoin College &middot; Suffolk University Law School &middot; Lewis &amp; Clark Law School &middot; University of Rhode Island &middot; UMass Boston &middot; UMass Dartmouth &middot; UMass Lowell &middot; University of New England &middot; Merrimack College &middot; Salem State University &middot; Emmanuel College &middot; Endicott College</p>
+      </div>
+    </div>
+  </main>
+  <footer id="follow">
+    
+<div class="social-icons" aria-label="Navigation and Social Links">
+  <a href="index.html" title="Return to Home Page" aria-label="Return to Home Page" class="home-pill">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="https://www.linkedin.com/in/david-abel-02905011/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+  </a>
+  <a href="https://www.facebook.com/davidsabel" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/davidschwababel/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+  </a>
+  <a href="https://x.com/davabel" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X (Twitter)">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://bsky.app/profile/davidsabel.com" target="_blank" rel="noopener" title="Bluesky" aria-label="Bluesky">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+  </a>
+  <a href="https://www.imdb.com/name/nm7246359/" target="_blank" rel="noopener" title="IMDb" aria-label="IMDb" class="imdb-badge">
+    IMDb
+  </a>
+</div>
+
+    <p>&copy; David Abel</p>
+  </footer>
+  <script src="assets/site-search.js" defer></script>
+  <script>
+    (function () {
+      var SHEET_URL = "https://script.google.com/macros/s/AKfycbzVUJWd5sPeP6YVETC28hBzfGWjkB_LtTI8jtmNm4I1XW0nvhK6FvCeKUWfUywx1w-L/exec";
+      var FORM_LOADED_AT = Date.now();
+      var BLOCKED_DOMAINS = ["example.com", "mailinator.com", "tempmail.com", "guerrillamail.com", "10minutemail.com", "yopmail.com"];
+
+      function isGibberish(str) {
+        var s = String(str || "").trim();
+        var clean = s.replace(/\s+/g, "");
+        if (clean.length < 4 || /https?:\/\//i.test(s)) return false;
+        var transitions = (s.match(/[a-z][A-Z]/g) || []).length;
+        var singleLongToken = s.length >= 14 && !/\s/.test(s) && transitions >= 2;
+        var longConsonants = /[bcdfghjklmnpqrstvwxyz]{7,}/i.test(clean);
+        var vowels = (clean.match(/[aeiou]/gi) || []).length;
+        var lowVowels = clean.length >= 10 && !/\s/.test(s) && vowels / clean.length < 0.2;
+        return singleLongToken || longConsonants || lowVowels;
+      }
+
+      function isLikelySpam(data) {
+        var name = String(data.name || "").trim();
+        var email = String(data.email || "").trim().toLowerCase();
+        var message = String(data.message || "").trim();
+        var hp = String(data.honeypot || "").trim();
+        if (hp) return "honeypot";
+        if (Date.now() - FORM_LOADED_AT < 2500) return "too_fast";
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return "invalid_email";
+        var parts = email.split("@");
+        var local = parts[0] || "";
+        var domain = parts[1] || "";
+        if (BLOCKED_DOMAINS.indexOf(domain) !== -1) return "blocked_domain";
+        if ((domain === "gmail.com" || domain === "googlemail.com") && (local.match(/\./g) || []).length >= 4) return "gmail_dot_trick";
+        if (!name || isGibberish(name)) return "gibberish_name";
+        if (data.questions && isGibberish(data.questions)) return "gibberish_notes";
+        return null;
+      }
+
+      var form = document.getElementById("screening-form");
+      form.addEventListener("submit", function (e) {
+        var name = (document.getElementById("sc-name").value || "").trim();
+        var org = (document.getElementById("sc-org").value || "").trim();
+        var email = (document.getElementById("sc-email").value || "").trim();
+        var fmt = (document.getElementById("sc-format").value || "").trim();
+        var dates = (document.getElementById("sc-dates").value || "").trim();
+        var notes = (document.getElementById("sc-notes").value || "").trim();
+        var films = Array.prototype.slice.call(form.querySelectorAll('input[name="film"]:checked')).map(function (el) { return el.value; }).join(", ");
+        var hp = ((form.querySelector('input[name="website_hp"]') || {}).value || "").trim();
+        var honey = ((form.querySelector('input[name="_honey"]') || {}).value || "").trim();
+
+        var summary = [
+          "[Screening Inquiry]",
+          "Organization: " + org,
+          "Format: " + fmt,
+          "Film(s): " + (films || "Not specified"),
+          "Potential Dates: " + (dates || "Flexible / TBD"),
+          notes ? "Questions / Considerations: " + notes : ""
+        ].filter(Boolean).join(" | ");
+
+        document.getElementById("sc-films-hidden").value = films || "Not specified";
+        document.getElementById("sc-message-hidden").value = summary;
+
+        if (isLikelySpam({ name: name, email: email, message: summary, questions: notes, honeypot: hp || honey })) {
+          e.preventDefault();
+          form.innerHTML = '<p style="color:#7dd3fc;font-weight:600;">Thanks &mdash; your screening inquiry has been sent.</p>';
+          return;
+        }
+
+        try {
+          var p = new URLSearchParams();
+          p.append("name", name); p.append("Name", name);
+          p.append("email", email); p.append("Email", email);
+          p.append("message", summary); p.append("Message", summary);
+          p.append("source", "book-a-screening"); p.append("Source", "book-a-screening");
+          p.append("honeypot", hp || honey);
+          p.append("form_loaded_at", String(FORM_LOADED_AT));
+          fetch(SHEET_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: p.toString()
+          });
+        } catch (err) {}
+      });
+    })();
+  </script>
+</body>
+</html>
