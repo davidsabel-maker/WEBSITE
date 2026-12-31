@@ -195,6 +195,8 @@
       <p>The United States and Canada have long shared the world’s longest peaceful border, but a centuries-old conflict over 277 square miles of disputed, increasingly lucrative waters has sown discord and threatens to shatter the tranquility between the neighbors.</p>
       <p>Fueling the tension is the rapid warming of the Gulf of Maine and the surging value of lobster, which has attracted more Canadian fishermen to the so-called Gray Zone, the disputed territory fished mainly by Americans until a decade ago. Both countries now allow their lobstermen to fish there, though each claims exclusive ownership of the waters.</p>
       <p>“This is a ticking time bomb out here,” says Brian Cates of Cutler, Maine, who has been fishing the contested waters near the Bay of Fundy since he was 9 years old. “It’s just a matter of time before someone gets killed.”</p>
+      </div>
+      <div class="film-about-body cols-2 film-about-extra" id="about-more" hidden>
       <p>Several years ago, a Canadian patrol boat hauled up his and his son’s traps, after one of his lines drifted into Canadian waters. Cates sped over to the vessel and threatened to ram it if the officers didn’t return his gear, telling them, “I’m going to sink you.”</p>
       <p>The Canadians returned his son’s gear.</p>
       <p>But Canadian fishermen insist the Americans should get used to their presence.</p>
@@ -227,6 +229,7 @@
       <p>As a result, the lobster population there has plunged.</p>
       <p>Since the 1990s, the region’s lobster catch has dropped by more than 90 percent, forcing hundreds of lobstermen out of the business.</p>
       </div>
+      <div class="film-about-toggle-wrap"><button type="button" class="film-about-toggle" id="about-toggle-btn" aria-expanded="false" aria-controls="about-more"><span class="label">Read more</span><span class="arrow" aria-hidden="true">&#9662;</span></button></div>
     </section>
 
     <section class="film-section" id="stills">
@@ -502,5 +505,18 @@
     })();
   </script>
   <script src="../assets/site-search.js" defer></script>
+<script>
+(function () {
+  var btn = document.getElementById("about-toggle-btn");
+  var extra = document.getElementById("about-more");
+  if (!btn || !extra) return;
+  btn.addEventListener("click", function () {
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+    extra.hidden = expanded;
+    btn.querySelector(".label").textContent = expanded ? "Read more" : "Show less";
+  });
+})();
+</script>
 </body>
 </html>

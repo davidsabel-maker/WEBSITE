@@ -2771,3 +2771,41 @@ html, body {
     padding: 0.32rem 0.55rem 0.32rem 0.65rem;
   }
 }
+
+/* Collapsible About the Film */
+.film-about-extra[hidden] { display: none; }
+.film-about-extra { margin-top: 1rem; }
+.film-about-toggle-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.15rem;
+}
+.film-about-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  color: #e8d6b0;
+  border: 1px solid rgba(232, 214, 176, 0.38);
+  border-radius: 999px;
+  padding: 0.48rem 1.2rem;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.film-about-toggle:hover {
+  border-color: #38bdf8;
+  color: #fff;
+  background: rgba(56, 189, 248, 0.08);
+}
+.film-about-toggle .arrow {
+  display: inline-block;
+  font-size: 0.85em;
+  transition: transform 0.2s ease;
+}
+.film-about-toggle[aria-expanded="true"] .arrow {
+  transform: rotate(180deg);
+}

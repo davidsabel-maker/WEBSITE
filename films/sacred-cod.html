@@ -195,11 +195,14 @@
       <p>Then in the summer of 2014, the National Oceanic and Atmospheric Administration reported that the cod population had plummeted more steeply than anyone had believed. The species had dwindled to as little as 3 percent of what it would take to sustain a healthy population, according to the agency’s surveys.</p>
       <p>After years of ignoring warnings, NOAA officials decided it was time for drastic action. On Nov. 10, 2014, they banned virtually all cod fishing throughout the region. Fishermen were infuriated. They challenged the findings and accused the government of trying to destroy their livelihood. Environmental activists feared the government’s action had come too late to save the cod.</p>
       <p>A steadily declining catch over the years had already taken a toll. In 2015, New England fishermen caught a record low of 1,500 metric tons of cod – 90 percent less than they had three decades before.</p>
+      </div>
+      <div class="film-about-body cols-2 film-about-extra" id="about-more" hidden>
       <p>As a result, many cod fishermen were forced to sell their boats and abandon a way of life that had supported their families for generations. In 2015, there were only 280 fishermen licensed to catch cod – a 75 percent drop from 1994.</p>
       <p>In 2016, officials estimated there were fewer than 200 cod fishermen left in the fleet, and they’re now in the fight of their lives, struggling to hold fast to a tradition that has endured for centuries in New England.</p>
       <p>SACRED COD is a feature-length documentary about the collapse of the historic cod fishery in New England, delving into the impact of overfishing, climate change, and government policies on fishermen and the fish. Ultimately, it look at the prospect of a region built on cod having no cod left to fish.</p>
       <p>The film, which premiered at the Camden International Film Festival in Maine, was acquired by the Discovery Channel and was broadcast around the world in the spring of 2017.</p>
       </div>
+      <div class="film-about-toggle-wrap"><button type="button" class="film-about-toggle" id="about-toggle-btn" aria-expanded="false" aria-controls="about-more"><span class="label">Read more</span><span class="arrow" aria-hidden="true">&#9662;</span></button></div>
     </section>
 
     <section class="film-section" id="stills">
@@ -424,5 +427,18 @@
     })();
   </script>
   <script src="../assets/site-search.js" defer></script>
+<script>
+(function () {
+  var btn = document.getElementById("about-toggle-btn");
+  var extra = document.getElementById("about-more");
+  if (!btn || !extra) return;
+  btn.addEventListener("click", function () {
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+    extra.hidden = expanded;
+    btn.querySelector(".label").textContent = expanded ? "Read more" : "Show less";
+  });
+})();
+</script>
 </body>
 </html>

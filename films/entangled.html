@@ -195,6 +195,8 @@
       <p>In recent years, deaths of right whales have spiked while births have fallen sharply. In 2018, no calves were born — an unprecedented observation — while the previous year, a record 17 were found dead. In 2019, 10 right whales died, the second most ever recorded. NOAA officials say the population can’t sustain more than a single premature death a year. At the current rate of decline, scientists say the whales could go extinct within 20 years.</p>
       <p>Now, under pressure from lawsuits by environmental advocates to reduce right whale deaths, the federal government has been considering controversial regulations that pit the region’s politically powerful lobstermen against scientists and environmental advocates trying to save the whales. The proposed regulations, which could reduce lobster lines by half in much of the Gulf of Maine and harm the livelihoods of many lobstermen, has sparked a political backlash. The future of the iconic species hangs in the balance.</p>
       <p>For more than a millennium, people have hunted the North Atlantic right whale. Large and laggardly — they can grow to 60 feet long and weigh more than 250,000 pounds — the whales would feed near shore, making easy targets. With valuable stores of blubber, and a tendency to float after being killed, that’s how they earned their name: They were considered the “right” whale to kill.</p>
+      </div>
+      <div class="film-about-body cols-2 film-about-extra" id="about-more" hidden>
       <p>Basques pursued them in Medieval Times. Early settlers of the United States recorded seeing right whales before landing at Plymouth Rock, with some aboard pining to hunt them. The Pilgrims built an industry out of the whale’s blubber. On one winter day in 1700, for example, 29 right whales were hunted and killed off Cape Cod.</p>
       <p>The oil from right whale blubber lighted homes and brought great wealth to New England. By the time hunting of the mammals was banned in 1935, there were few right whales left. Scientists estimate there was once as many as 20,000 right whales. In 2020, there were estimated to be 336 whales left, with only about 85 reproductive females.</p>
       <p>Risks today include noise, pollution, and large ships. But scientists say the greatest danger to right whales comes from millions of fishing lines — mainly those that run from surface buoys to lobster pots or crab traps at the bottom — creating a lethal obstacle course in their feeding grounds.</p>
@@ -206,6 +208,7 @@
       <p>This 75-minute film has become more urgent in the wake of a landmark report in 2019 by the United Nations that found more than a million species are at risk of extinction by the end of the century. North Atlantic right whales are at the top of that list.</p>
       <p>ENTANGLED was made with support from the <a target="_blank" rel="noopener" href="https://pulitzercenter.org/projects/entangled-race-save-right-whales-extinction" target="_blank" rel="noopener">Pulitzer Center,</a> the <a target="_blank" rel="noopener" href="https://www.lef-foundation.org/MovingImageFund/MovingImageFundGrantsDirectory/tabid/230/g/1369/Default.aspx" target="_blank" rel="noopener">LEF Foundation</a>, the <a target="_blank" rel="noopener" href="https://www.gmri.org/stories/2020-gulf-maine-warming-update/" target="_blank" rel="noopener">Society of Environmental Journalists’</a> <a target="_blank" rel="noopener" href="https://www.gmri.org/stories/2020-gulf-maine-warming-update/" target="_blank" rel="noopener">Fund for Environmental Journalism</a>, and<a target="_blank" rel="noopener" href="https://www.bostonglobe.com/?p1=GN_TodaysGlobe" target="_blank" rel="noopener">The Boston Globe</a>.</p>
       </div>
+      <div class="film-about-toggle-wrap"><button type="button" class="film-about-toggle" id="about-toggle-btn" aria-expanded="false" aria-controls="about-more"><span class="label">Read more</span><span class="arrow" aria-hidden="true">&#9662;</span></button></div>
     </section>
 
     <section class="film-section" id="stills">
@@ -504,5 +507,18 @@
     })();
   </script>
   <script src="../assets/site-search.js" defer></script>
+<script>
+(function () {
+  var btn = document.getElementById("about-toggle-btn");
+  var extra = document.getElementById("about-more");
+  if (!btn || !extra) return;
+  btn.addEventListener("click", function () {
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+    extra.hidden = expanded;
+    btn.querySelector(".label").textContent = expanded ? "Read more" : "Show less";
+  });
+})();
+</script>
 </body>
 </html>

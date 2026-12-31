@@ -196,6 +196,8 @@
       <p>Growing up as the son of owners of what was among the longest-operating small businesses in Penn Station, I was steeped in sensory overload. There was the non-stop symphony of whooshing trains and tinny, incomprehensible announcements; the steady rotation of earnest violinists and aging crooners; the din of bleating cellphones, clacking heels, and aggressive panhandlers. I was intrigued by the commuters who sipped beer through straws — one of the oddities of this subterranean world — and those who found the time to slurp oysters at a raw bar called Tracks before catching the Long Island Rail Road to Ronkonkoma or the Acela to Boston.</p>
       <p>More than anywhere else, perhaps, I felt at home in the decrepit labyrinth of the old Penn Station — before the renovations in recent years made it feel more like a shiny mall filled with chain stores. Every day, hundreds of thousands of people hurried through its dimly lit concourses, making it the busiest transit hub in North America. There were paupers and plutocrats; cops and convicts; vagrants and zealots. And there was a pervasive feeling, within its organized chaos and relentless pulse, that anything could happen at any moment — a track fire or love at first sight, a hold-up or a hefty tip, a terrorist attack or a random act of compassion.</p>
       <p>It was here at my family’s flower shop where I learned about the economics of love and desperation — how time and space could be warped when there was a train leaving and a spouse or sweetheart waiting, especially on Valentine’s Day. We did our best to give our customers what they needed, with haste, like a relay runner quickly but delicately handing off a baton. Coming home empty-handed wasn’t an option for most, making even a single rose priceless.</p>
+      </div>
+      <div class="film-about-body cols-2 film-about-extra" id="about-more" hidden>
       <p>It was on that truth that my parents built a business they called Flowerama, one that endured for decades, through stagflation, crime waves, wars, the attacks on Sept. 11, the Great Recession, Superstorm Sandy, repeated busts and booms — longer, as far as I know, than any other small business in Penn Station. William David Abel, my dad, was an accountant, and when one of his clients, a florist with a nearby shop in the old Statler Hilton Hotel, couldn’t afford to pay his bills, he offered my father an interest in his business. My dad ended up taking over the shop, and soon after, he somehow managed to win a bid to operate the flower concession just across Seventh Avenue in Penn Station.</p>
       <p>I first experienced this epicenter of New York as a child in the Seventies, gawking at the great mulligatawny of humanity that streamed endlessly through the confusing warren of concourses. My dad put me to work in Flowerama’s hub, a shop he called The Petal Pusher, which fed several strategically located kiosks around the station — near entrances to the New Jersey Transit, Amtrak, and the subway. My job included filling buckets with water and removing wilted petals so the roses always looked fresh. When I was older, he taught me how to use a staple gun to wrap bouquets in a sheet of colorful paper while making change for often impatient customers.</p>
       <p>Over the years, I watched thieves swipe bouquets, while others returned after we gave them too much change. I received tips for nothing more than a smile, while others berated me for flowers that died prematurely. Everyone in my family had a story to share, which we did with abandon at late dinners after the big holidays. A cousin recalled how, once, while she was wrapping a bouquet and stapling a plastic square packet of flower food to the paper, the customer began to blush. “Oh no, I don’t need those,” the man told her. “These are for my mother.” She looked at him, smiled, and recalled telling him, “Sir, this is plant food; it’s not condoms.” When his blush turned crimson, especially after my mom started joshing him, she told him there wouldn’t be any charge for the flowers.</p>
@@ -208,6 +210,7 @@
       <p>Now, nearly a decade after Flowerama closed and despite all the changes, this underground world still feels familiar and mysterious; seductive and repulsive; comforting and unsettling. On a recent visit, some of the same musicians — including Sammy C. Davis and his elderly group of crooners who call themselves The Turnstiles — were still there, still singing their wistful ballads across from the old Petal Pusher, still doing their thing after decades of providing a live soundtrack to my upbringing. When I asked Sammie why he still does it after all these years, he said: “This is the biggest stage there is.”</p>
       <p>More than anything, Penn Station continues to feel like a home — a mooring to my family, a beacon of the city’s incomparable diversity, a vault for so many memories.</p>
       </div>
+      <div class="film-about-toggle-wrap"><button type="button" class="film-about-toggle" id="about-toggle-btn" aria-expanded="false" aria-controls="about-more"><span class="label">Read more</span><span class="arrow" aria-hidden="true">&#9662;</span></button></div>
     </section>
 
     <section class="film-section" id="stills">
@@ -412,5 +415,18 @@
     })();
   </script>
   <script src="../assets/site-search.js" defer></script>
+<script>
+(function () {
+  var btn = document.getElementById("about-toggle-btn");
+  var extra = document.getElementById("about-more");
+  if (!btn || !extra) return;
+  btn.addEventListener("click", function () {
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+    extra.hidden = expanded;
+    btn.querySelector(".label").textContent = expanded ? "Read more" : "Show less";
+  });
+})();
+</script>
 </body>
 </html>
