@@ -124,6 +124,18 @@
   border-color: rgba(125, 211, 252, 0.35);
 }
 .poster-btn-link:hover { background: rgba(56, 189, 248, 0.14); color: #ffffff; }
+.poster-btn-gold {
+  background: rgba(232, 214, 176, 0.08);
+  color: #f3e4c3;
+  border-color: rgba(232, 214, 176, 0.42);
+}
+.poster-btn-gold:hover { background: rgba(232, 214, 176, 0.18); border-color: #e8d6b0; color: #ffffff; }
+.poster-btn-muted {
+  background: transparent;
+  color: #cbd5e1;
+  border-color: rgba(148, 163, 184, 0.32);
+}
+.poster-btn-muted:hover { background: rgba(148, 163, 184, 0.14); border-color: #94a3b8; color: #ffffff; }
 
 /* Trailer Modal */
 .trailer-modal {
