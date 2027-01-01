@@ -556,6 +556,9 @@
   width: max-content;
   animation: stillsMarquee 42s linear infinite;
 }
+.stills-carousel-track.is-itw {
+  animation-duration: 105s;
+}
 .stills-carousel-shell:hover .stills-carousel-track { animation-play-state: paused; }
 @keyframes stillsMarquee {
   0% { transform: translateX(0); }
@@ -778,6 +781,7 @@ html, body { max-width: 100%; overflow-x: clip; }
   .filmmaker-grid.count-4 { grid-template-columns: minmax(0, 1fr); }
   .stills-carousel-shell { margin: 0; max-width: 100%; }
   .stills-carousel-track { animation-duration: 95s !important; }
+  .stills-carousel-track.is-itw { animation-duration: 235s !important; }
   .film-still-tile { width: 250px; }
   .carousel-btn { width: 36px; height: 36px; font-size: 1.05rem; }
   .press-list { grid-template-columns: minmax(0, 1fr); }
