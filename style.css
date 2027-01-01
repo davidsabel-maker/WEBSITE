@@ -2812,9 +2812,10 @@ html, body {
 
 /* Subtle Upcoming Screenings Ticker */
 .scr-ticker {
-  max-width: 980px;
+  width: 100%;
   margin: 1.45rem auto 0;
   padding: 0.58rem 0.95rem;
+  box-sizing: border-box;
   background: rgba(15, 20, 30, 0.78);
   border: 1px solid rgba(148, 163, 184, 0.22);
   border-radius: 999px;
