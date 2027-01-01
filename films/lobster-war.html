@@ -238,7 +238,7 @@
       <div class="stills-carousel-shell">
         <button type="button" class="carousel-btn prev" onclick="nudgeCarousel(-360)" aria-label="Scroll left">&#10094;</button>
         <div class="stills-carousel-wrap" id="stills-carousel">
-          <div class="stills-carousel-track" id="stills-track">
+          <div class="stills-carousel-track" id="stills-track" style="animation-duration: 71s;">
         <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1"><img src="../assets/still-lobster-war-01.jpg" alt="Lobster War still 1" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2"><img src="../assets/still-lobster-war-02.jpg" alt="Lobster War still 2" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3"><img src="../assets/still-lobster-war-03.jpg" alt="Lobster War still 3" loading="lazy"></button>
@@ -249,6 +249,13 @@
         <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8"><img src="../assets/still-lobster-war-08.jpg" alt="Lobster War still 8" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9"><img src="../assets/still-lobster-war-09.jpg" alt="Lobster War still 9" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10"><img src="../assets/still-lobster-war-10.jpg" alt="Lobster War still 10" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(17)" aria-label="View still 11"><img src="../assets/still-lobster-war-11.jpg" alt="Lobster War still 11" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(18)" aria-label="View still 12"><img src="../assets/still-lobster-war-12.jpg" alt="Lobster War still 12" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(19)" aria-label="View still 13"><img src="../assets/still-lobster-war-13.jpg" alt="Lobster War still 13" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(13)" aria-label="View still 14"><img src="../assets/still-lobster-war-14.jpg" alt="Lobster War still 14" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(14)" aria-label="View still 15"><img src="../assets/still-lobster-war-15.jpg" alt="Lobster War still 15" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(15)" aria-label="View still 16"><img src="../assets/still-lobster-war-16.jpg" alt="Lobster War still 16" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(16)" aria-label="View still 17"><img src="../assets/still-lobster-war-17.jpg" alt="Lobster War still 17" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(0)" aria-label="View still 1" tabindex="-1"><img src="../assets/still-lobster-war-01.jpg" alt="" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(1)" aria-label="View still 2" tabindex="-1"><img src="../assets/still-lobster-war-02.jpg" alt="" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(2)" aria-label="View still 3" tabindex="-1"><img src="../assets/still-lobster-war-03.jpg" alt="" loading="lazy"></button>
@@ -259,6 +266,13 @@
         <button type="button" class="film-still-tile" onclick="openLightbox(7)" aria-label="View still 8" tabindex="-1"><img src="../assets/still-lobster-war-08.jpg" alt="" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(8)" aria-label="View still 9" tabindex="-1"><img src="../assets/still-lobster-war-09.jpg" alt="" loading="lazy"></button>
         <button type="button" class="film-still-tile" onclick="openLightbox(9)" aria-label="View still 10" tabindex="-1"><img src="../assets/still-lobster-war-10.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(17)" aria-label="View still 11" tabindex="-1"><img src="../assets/still-lobster-war-11.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(18)" aria-label="View still 12" tabindex="-1"><img src="../assets/still-lobster-war-12.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(19)" aria-label="View still 13" tabindex="-1"><img src="../assets/still-lobster-war-13.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(13)" aria-label="View still 14" tabindex="-1"><img src="../assets/still-lobster-war-14.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(14)" aria-label="View still 15" tabindex="-1"><img src="../assets/still-lobster-war-15.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(15)" aria-label="View still 16" tabindex="-1"><img src="../assets/still-lobster-war-16.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="film-still-tile" onclick="openLightbox(16)" aria-label="View still 17" tabindex="-1"><img src="../assets/still-lobster-war-17.jpg" alt="" loading="lazy"></button>
           </div>
         </div>
         <button type="button" class="carousel-btn next" onclick="nudgeCarousel(360)" aria-label="Scroll right">&#10095;</button>
@@ -366,9 +380,9 @@
       </div>
         </div>
       <aside class="scr-photos-aside" aria-label="Screening photos">
-        <img src="../assets/scr-lobster-war-01.jpg" alt="Lobster War screening photo 1" onclick="openLightbox(10)" loading="lazy">
-        <img src="../assets/scr-lobster-war-02.jpg" alt="Lobster War screening photo 2" onclick="openLightbox(11)" loading="lazy">
-        <img src="../assets/scr-lobster-war-03.jpg" alt="Lobster War screening photo 3" onclick="openLightbox(12)" loading="lazy">
+        <img src="../assets/scr-lobster-war-01.jpg" alt="Lobster War screening photo 1" onclick="openLightbox(17)" loading="lazy">
+        <img src="../assets/scr-lobster-war-02.jpg" alt="Lobster War screening photo 2" onclick="openLightbox(18)" loading="lazy">
+        <img src="../assets/scr-lobster-war-03.jpg" alt="Lobster War screening photo 3" onclick="openLightbox(19)" loading="lazy">
       </aside>
       </div>
     </section>
@@ -461,7 +475,7 @@
     <button type="button" class="lb-btn lb-next" onclick="changePhoto(1)" aria-label="Next">&#10095;</button>
   </div>
   <script>
-    const lbImages = ["../assets/still-lobster-war-01.jpg", "../assets/still-lobster-war-02.jpg", "../assets/still-lobster-war-03.jpg", "../assets/still-lobster-war-04.jpg", "../assets/still-lobster-war-05.jpg", "../assets/still-lobster-war-06.jpg", "../assets/still-lobster-war-07.jpg", "../assets/still-lobster-war-08.jpg", "../assets/still-lobster-war-09.jpg", "../assets/still-lobster-war-10.jpg", "../assets/scr-lobster-war-01.jpg", "../assets/scr-lobster-war-02.jpg", "../assets/scr-lobster-war-03.jpg"];
+    const lbImages = ["../assets/still-lobster-war-01.jpg", "../assets/still-lobster-war-02.jpg", "../assets/still-lobster-war-03.jpg", "../assets/still-lobster-war-04.jpg", "../assets/still-lobster-war-05.jpg", "../assets/still-lobster-war-06.jpg", "../assets/still-lobster-war-07.jpg", "../assets/still-lobster-war-08.jpg", "../assets/still-lobster-war-09.jpg", "../assets/still-lobster-war-10.jpg", "../assets/still-lobster-war-11.jpg", "../assets/still-lobster-war-12.jpg", "../assets/still-lobster-war-13.jpg", "../assets/still-lobster-war-14.jpg", "../assets/still-lobster-war-15.jpg", "../assets/still-lobster-war-16.jpg", "../assets/still-lobster-war-17.jpg", "../assets/scr-lobster-war-01.jpg", "../assets/scr-lobster-war-02.jpg", "../assets/scr-lobster-war-03.jpg"];
     let currentIdx = 0;
     const lb = document.getElementById("lightbox");
     const lbImg = document.getElementById("lb-img");
