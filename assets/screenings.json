@@ -1,0 +1,92 @@
+[
+  {
+    "date": "2027-01-10",
+    "displayDate": "1/10/27",
+    "film": "In the Whale",
+    "filmUrl": "films/in-the-whale.html",
+    "venue": "The New Bedford Whaling Museum",
+    "location": "New Bedford, Mass.",
+    "time": "2 p.m.",
+    "url": "https://www.whalingmuseum.org/program/moby-dick-marathon-2027/"
+  },
+  {
+    "date": "2027-01-14",
+    "displayDate": "1/14/27",
+    "film": "Inundation District",
+    "filmUrl": "films/inundation-district.html",
+    "venue": "Point of Pines Fire Station (Rumney Marsh Conservancy)",
+    "location": "Revere, Mass.",
+    "time": "7 p.m.",
+    "url": "https://www.rumneymarshma.org/calendar/inundation-district-free-screening-and-qa-with-filmmaker-david-abel"
+  },
+  {
+    "date": "2027-02-05",
+    "displayDate": "2/5/27",
+    "film": "Inundation District",
+    "filmUrl": "films/inundation-district.html",
+    "venue": "Town of Wellfleet",
+    "location": "Wellfleet, Mass.",
+    "time": "",
+    "url": "https://www.wellfleet-ma.gov/"
+  },
+  {
+    "date": "2027-02-06",
+    "displayDate": "2/6/27",
+    "film": "In the Whale",
+    "filmUrl": "films/in-the-whale.html",
+    "venue": "Falmouth Public Library",
+    "location": "Falmouth, Mass.",
+    "time": "2 p.m.",
+    "url": "https://www.falmouthpubliclibrary.org/"
+  },
+  {
+    "date": "2027-02-21",
+    "displayDate": "2/21/27",
+    "film": "In the Whale",
+    "filmUrl": "films/in-the-whale.html",
+    "venue": "The New Bedford Whaling Museum",
+    "location": "New Bedford, Mass.",
+    "time": "3:30 p.m.",
+    "url": "https://www.whalingmuseum.org/program/in-the-whale-film-screening-2-21-27/"
+  },
+  {
+    "date": "2027-02-27",
+    "displayDate": "2/27/27",
+    "film": "In the Whale",
+    "filmUrl": "films/in-the-whale.html",
+    "venue": "Andover Memorial Hall Library",
+    "location": "Andover, Mass.",
+    "time": "",
+    "url": "https://www.mhl.org/"
+  },
+  {
+    "date": "2027-02-28",
+    "displayDate": "2/28/27",
+    "film": "Inundation District",
+    "filmUrl": "films/inundation-district.html",
+    "venue": "Hull Lifesaving Museum",
+    "location": "Hull, Mass.",
+    "time": "",
+    "url": "https://hulllifesavingmuseum.org/"
+  },
+  {
+    "date": "2027-03-05",
+    "displayDate": "3/5/27",
+    "film": "In the Whale",
+    "filmUrl": "films/in-the-whale.html",
+    "venue": "Sawyer Free Library",
+    "location": "Gloucester, Mass.",
+    "time": "",
+    "url": "https://sawyerfreelibrary.org/calendar/"
+  },
+  {
+    "date": "2027-03-12",
+    "displayDate": "3/12/27",
+    "film": "Entangled",
+    "filmUrl": "films/entangled.html",
+    "venue": "Cotuit Library",
+    "location": "Cotuit, Mass.",
+    "time": "2 p.m.",
+    "url": "https://cotuitlibrary.org/events-calendar"
+  }
+]
