@@ -2822,7 +2822,7 @@ html, body {
   display: flex;
   align-items: center;
   gap: 0.7rem;
-  font-size: 0.86rem;
+  font-size: 0.98rem;
   color: #cbd5e1;
 }
 .scr-ticker[hidden] { display: none; }
@@ -2830,7 +2830,7 @@ html, body {
   flex: 0 0 auto;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   font-weight: 700;
   color: #e8d6b0;
   padding-right: 0.65rem;
@@ -2899,7 +2899,7 @@ html, body {
     padding: 0.65rem 0.85rem;
   }
   .scr-ticker-label { border-right: none; padding-right: 0; }
-  .scr-ticker-body { flex: 1 0 100%; white-space: normal; font-size: 0.84rem; line-height: 1.45; order: 3; }
+  .scr-ticker-body { flex: 1 0 100%; white-space: normal; font-size: 0.95rem; line-height: 1.45; order: 3; }
   .scr-ticker-controls { margin-left: auto; }
 }
 
